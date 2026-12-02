@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://chuiodao5g1ac"]
+
+[ext_resource type="PackedScene" uid="uid://bpdj5njb8nhot" path="res://addons/godot-xr-tools/hands/scenes/highpoly/left_fullglove_hand.tscn" id="1_jvxg0"]
+[ext_resource type="PackedScene" uid="uid://b4ysuy43poobf" path="res://addons/godot-xr-tools/functions/function_pickup.tscn" id="2_mud5u"]
+[ext_resource type="PackedScene" uid="uid://d1tl07geqm5xq" path="res://addons/godot-xr-tools/hands/scenes/highpoly/right_fullglove_hand.tscn" id="3_fvocf"]
+
+[node name="Player" type="Node3D" unique_id=543070390]
+
+[node name="XROrigin3D" type="XROrigin3D" parent="." unique_id=967037547]
+
+[node name="XRCamera3D" type="XRCamera3D" parent="XROrigin3D" unique_id=1176240844]
+
+[node name="Main Gauche" type="XRController3D" parent="XROrigin3D" unique_id=393919379]
+tracker = &"left_hand"
+
+[node name="LeftHand" parent="XROrigin3D/Main Gauche" unique_id=1328076700 instance=ExtResource("1_jvxg0")]
+
+[node name="FunctionPickup" parent="XROrigin3D/Main Gauche/LeftHand" unique_id=251018658 instance=ExtResource("2_mud5u")]
+
+[node name="Main Droite" type="XRController3D" parent="XROrigin3D" unique_id=458326348]
+tracker = &"right_hand"
+
+[node name="RightHand" parent="XROrigin3D/Main Droite" unique_id=346751369 instance=ExtResource("3_fvocf")]
+
+[node name="FunctionPickup" parent="XROrigin3D/Main Droite/RightHand" unique_id=54031535 instance=ExtResource("2_mud5u")]
