@@ -2,9 +2,14 @@
 
 [ext_resource type="PackedScene" uid="uid://clc5dre31iskm" path="res://addons/godot-xr-tools/xr/start_xr.tscn" id="1_xhtwi"]
 [ext_resource type="PackedScene" uid="uid://chuiodao5g1ac" path="res://Scene/Player.tscn" id="2_g6ejq"]
+[ext_resource type="PackedScene" uid="uid://dt3ha4t0xp4gp" path="res://asset/BlockingCorrige.glb" id="3_djkur"]
 
 [node name="Node3D" type="Node3D" unique_id=1145983922]
 
 [node name="StartXR" parent="." unique_id=1646128951 instance=ExtResource("1_xhtwi")]
 
 [node name="Player" parent="." unique_id=543070390 instance=ExtResource("2_g6ejq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.0823812, 3.010797, 0)
+
+[node name="BlockingCorrige" parent="." unique_id=1310829586 instance=ExtResource("3_djkur")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3678019, 0, -2.1549842)
