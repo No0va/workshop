@@ -3,6 +3,8 @@
 [ext_resource type="PackedScene" uid="uid://bpdj5njb8nhot" path="res://addons/godot-xr-tools/hands/scenes/highpoly/left_fullglove_hand.tscn" id="1_jvxg0"]
 [ext_resource type="PackedScene" uid="uid://b4ysuy43poobf" path="res://addons/godot-xr-tools/functions/function_pickup.tscn" id="2_mud5u"]
 [ext_resource type="PackedScene" uid="uid://d1tl07geqm5xq" path="res://addons/godot-xr-tools/hands/scenes/highpoly/right_fullglove_hand.tscn" id="3_fvocf"]
+[ext_resource type="PackedScene" uid="uid://bl2nuu3qhlb5k" path="res://addons/godot-xr-tools/functions/movement_direct.tscn" id="3_mud5u"]
+[ext_resource type="PackedScene" uid="uid://diyu06cw06syv" path="res://addons/godot-xr-tools/player/player_body.tscn" id="5_pmp2f"]
 
 [node name="Player" type="Node3D" unique_id=543070390]
 
@@ -17,9 +19,15 @@ tracker = &"left_hand"
 
 [node name="FunctionPickup" parent="XROrigin3D/Main Gauche/LeftHand" unique_id=251018658 instance=ExtResource("2_mud5u")]
 
+[node name="MovementDirect" parent="XROrigin3D/Main Gauche/LeftHand" unique_id=420281609 instance=ExtResource("3_mud5u")]
+max_speed = 1.0
+strafe = true
+
 [node name="Main Droite" type="XRController3D" parent="XROrigin3D" unique_id=458326348]
 tracker = &"right_hand"
 
 [node name="RightHand" parent="XROrigin3D/Main Droite" unique_id=346751369 instance=ExtResource("3_fvocf")]
 
 [node name="FunctionPickup" parent="XROrigin3D/Main Droite/RightHand" unique_id=54031535 instance=ExtResource("2_mud5u")]
+
+[node name="PlayerBody" parent="XROrigin3D" unique_id=1848365518 instance=ExtResource("5_pmp2f")]

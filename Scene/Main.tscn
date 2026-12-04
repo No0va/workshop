@@ -4,12 +4,41 @@
 [ext_resource type="PackedScene" uid="uid://chuiodao5g1ac" path="res://Scene/Player.tscn" id="2_g6ejq"]
 [ext_resource type="PackedScene" uid="uid://dt3ha4t0xp4gp" path="res://asset/BlockingCorrige.glb" id="3_djkur"]
 
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_djkur"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_h175a"]
+sky_material = SubResource("ProceduralSkyMaterial_djkur")
+
+[sub_resource type="Environment" id="Environment_togfq"]
+background_mode = 2
+sky = SubResource("Sky_h175a")
+glow_enabled = true
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yg13t"]
+size = Vector3(14.556152, 0.8388672, 14.848755)
+
 [node name="Node3D" type="Node3D" unique_id=1145983922]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1621720139]
+environment = SubResource("Environment_togfq")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1713139742]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
 
 [node name="StartXR" parent="." unique_id=1646128951 instance=ExtResource("1_xhtwi")]
 
 [node name="Player" parent="." unique_id=543070390 instance=ExtResource("2_g6ejq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.0823812, 3.010797, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3824287, 2.097142, 0.14147234)
 
-[node name="BlockingCorrige" parent="." unique_id=1310829586 instance=ExtResource("3_djkur")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3678019, 0, -2.1549842)
+[node name="BlockingCorrige" parent="." unique_id=1382352692 instance=ExtResource("3_djkur")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.06228447, 4.7683716e-07, -0.074866295)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="BlockingCorrige" unique_id=240212590]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BlockingCorrige/StaticBody3D" unique_id=128331420]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.029964447, -0.1578319, 0.8030389)
+shape = SubResource("BoxShape3D_yg13t")
+debug_color = Color(0.94231266, 0.18540218, 0.39925843, 0.41960785)
