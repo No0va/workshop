@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://gwpveasjo53w"]
+
+[ext_resource type="PackedScene" uid="uid://c8l60rnugru40" path="res://addons/godot-xr-tools/objects/pickable.tscn" id="1_h0eqk"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_yg13t"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v5agi"]
+albedo_color = Color(0.39063647, 0.60975295, 0.7877238, 1)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_h0eqk"]
+points = PackedVector3Array(-0.5, -0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, -0.5, -0.5, -0.5, -0.5, 0.5, -0.5, 0.5, -0.5)
+
+[node name="Radio" type="Node3D" unique_id=457569223]
+
+[node name="PickableObject" parent="." unique_id=142874775 instance=ExtResource("1_h0eqk")]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="PickableObject" unique_id=138241268]
+transform = Transform3D(0.3, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0, 0)
+mesh = SubResource("BoxMesh_yg13t")
+surface_material_override/0 = SubResource("StandardMaterial3D_v5agi")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="PickableObject" unique_id=1434704865]
+transform = Transform3D(0.3, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_h0eqk")
