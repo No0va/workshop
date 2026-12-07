@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://c82g5en44km28"]
+
+[ext_resource type="PackedScene" uid="uid://c8l60rnugru40" path="res://addons/godot-xr-tools/objects/pickable.tscn" id="1_2rfcy"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_w3ori"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_2rfcy"]
+height = 2.0170898
+
+[node name="tasse" type="Node3D" unique_id=1957086498]
+transform = Transform3D(0.125, 0, 0, 0, 0.125, 0, 0, 0, 0.125, 0, 0, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1741740870]
+mesh = SubResource("CylinderMesh_w3ori")
+
+[node name="PickableObject" parent="." unique_id=1668527490 instance=ExtResource("1_2rfcy")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1905812471]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1463007316]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2628104e-08, 0)
+shape = SubResource("CylinderShape3D_2rfcy")
