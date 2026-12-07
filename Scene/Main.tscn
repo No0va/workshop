@@ -3,7 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://clc5dre31iskm" path="res://addons/godot-xr-tools/xr/start_xr.tscn" id="1_xhtwi"]
 [ext_resource type="PackedScene" uid="uid://chuiodao5g1ac" path="res://Scene/Player.tscn" id="2_g6ejq"]
 [ext_resource type="PackedScene" uid="uid://dt3ha4t0xp4gp" path="res://asset/BlockingCorrige.glb" id="3_djkur"]
-[ext_resource type="PackedScene" uid="uid://c82g5en44km28" path="res://item/tasse.tscn" id="4_h175a"]
+[ext_resource type="PackedScene" uid="uid://be8pnkrv8t7qb" path="res://item/cannette.tscn" id="4_h175a"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_djkur"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -54,5 +54,5 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.857372, 0, 0)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.795154, 1.1438693, 3.446024)
 shape = SubResource("BoxShape3D_w3ori")
 
-[node name="tasse" parent="." unique_id=1957086498 instance=ExtResource("4_h175a")]
-transform = Transform3D(0.12498275, 0, 0.0020764456, 0, 0.125, 0, -0.0020764456, 0, 0.12498275, 3.0813594, 1.3106804, 3.3140242)
+[node name="PickableObject" parent="." unique_id=384406767 instance=ExtResource("4_h175a")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0226405, 1.3158363, 4.1512976)
