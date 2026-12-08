@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://duaoexgdgj33m"
-path="res://.godot/imported/CANETTE.fbx-fd39809281ee4b4323f0440582552a1e.scn"
+path="res://.godot/imported/CANETTE.fbx-8c264a4f0ca37afdfd1a47372b1818b6.scn"
 
 [deps]
 
-source_file="res://item/CANETTE.fbx"
-dest_files=["res://.godot/imported/CANETTE.fbx-fd39809281ee4b4323f0440582552a1e.scn"]
+source_file="res://asset/CANETTE.fbx"
+dest_files=["res://.godot/imported/CANETTE.fbx-8c264a4f0ca37afdfd1a47372b1818b6.scn"]
 
 [params]
 

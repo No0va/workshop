@@ -1,18 +1,19 @@
 [gd_scene format=3 uid="uid://b8jflpgsqi0va"]
 
-[ext_resource type="PackedScene" uid="uid://duaoexgdgj33m" path="res://item/CANETTE.fbx" id="1_biqqi"]
+[ext_resource type="PackedScene" uid="uid://duaoexgdgj33m" path="res://asset/CANETTE.fbx" id="1_biqqi"]
 [ext_resource type="PackedScene" uid="uid://c8l60rnugru40" path="res://addons/godot-xr-tools/objects/pickable.tscn" id="1_ywgse"]
 
-[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_ywgse"]
-points = PackedVector3Array(-0.21418296, -0.94802845, -0.4511285, 0.022731654, 0.9521457, 0.49888662, 0.17148845, 0.9519953, 0.46901843, -0.12593445, 0.9526843, -0.48329136, 0.49966258, -0.95367396, -0.0068888306, -0.3876465, -0.9379602, 0.31565303, -0.48329246, 0.9526857, -0.12593003, 0.37509736, 0.9401282, -0.3298157, 0.17148845, -0.9519953, 0.46901843, 0.14078338, -0.9454848, -0.47957912, 0.4690145, 0.9520113, 0.17149934, -0.3876465, 0.9379602, 0.31565303, -0.48329246, -0.9526857, -0.12593003, -0.18351147, -0.9430759, 0.46469846, 0.40741244, -0.9469937, 0.2889825, 0.37509736, -0.9401282, -0.3298157, -0.39515373, 0.9557608, -0.3055234, -0.479555, 0.9454372, 0.1408799, 0.46469817, 0.94309926, -0.18351227, 0.14078338, 0.9454848, -0.47957912, -0.24320284, 0.9459547, 0.43649116, -0.479555, -0.9454372, 0.1408799, 0.2889712, 0.9469877, 0.4074208, -0.39515373, -0.9557608, -0.3055234, -0.006990604, -0.953641, 0.4996576, 0.49966258, 0.95367396, -0.0068888306, -0.27194828, 0.943071, -0.41921657, 0.46469817, -0.94309926, -0.18351227, -0.12593445, -0.9526843, -0.48329136, 0.31564754, 0.93797344, -0.38765055, 0.4690145, -0.9520113, 0.17149934, 0.40741244, 0.9469937, 0.2889825)
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_yg13t"]
+height = 0.21708679
+radius = 0.03955078
 
 [node name="Canette" type="Node3D" unique_id=1246472491]
 
-[node name="CANETTE" parent="." unique_id=1179226794 instance=ExtResource("1_biqqi")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09684813, 0, -0.5280813)
-
 [node name="PickableObject" parent="." unique_id=1464256680 instance=ExtResource("1_ywgse")]
 
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="PickableObject" unique_id=5774899]
-transform = Transform3D(0.081789926, 0, 0, 0, 0.10347946, 0, 0, 0, 0.089686155, -0.006484039, 0.10487911, -0.00724265)
-shape = SubResource("ConvexPolygonShape3D_ywgse")
+[node name="CANETTE" parent="PickableObject" unique_id=1179226794 instance=ExtResource("1_biqqi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09684813, 0, -0.5280813)
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="PickableObject" unique_id=1296857357]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0023423806, 0.10372162, -0.009358078)
+shape = SubResource("CylinderShape3D_yg13t")
