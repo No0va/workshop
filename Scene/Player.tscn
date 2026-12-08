@@ -17,7 +17,6 @@
 [node name="XRCamera3D" type="XRCamera3D" parent="XROrigin3D" unique_id=1176240844]
 
 [node name="Main Gauche" type="XRController3D" parent="XROrigin3D" unique_id=393919379]
-visible = false
 tracker = &"left_hand"
 
 [node name="LeftHand" parent="XROrigin3D/Main Gauche" unique_id=1328076700 instance=ExtResource("1_jvxg0")]
@@ -32,6 +31,7 @@ strafe = true
 [node name="MovementGrapple" parent="XROrigin3D/Main Gauche/LeftHand" unique_id=751278141 instance=ExtResource("5_3pik8")]
 
 [node name="MovementCrouch" parent="XROrigin3D/Main Gauche/LeftHand" unique_id=2063934852 instance=ExtResource("5_adgam")]
+crouch_type = 1
 
 [node name="Main Droite" type="XRController3D" parent="XROrigin3D" unique_id=458326348]
 tracker = &"right_hand"
@@ -39,14 +39,11 @@ tracker = &"right_hand"
 [node name="RightHand" parent="XROrigin3D/Main Droite" unique_id=346751369 instance=ExtResource("3_fvocf")]
 
 [node name="FunctionPickup" parent="XROrigin3D/Main Droite/RightHand" unique_id=54031535 instance=ExtResource("2_mud5u")]
-visible = false
 grab_distance = 0.7
 
 [node name="MovementGrapple" parent="XROrigin3D/Main Droite/RightHand" unique_id=1379365235 instance=ExtResource("5_3pik8")]
-visible = false
 
 [node name="MovementTurn" parent="XROrigin3D/Main Droite/RightHand" unique_id=231849353 instance=ExtResource("6_3pik8")]
-visible = false
 turn_mode = 2
 
 [node name="montre" parent="XROrigin3D/Main Droite" unique_id=1656499566 instance=ExtResource("8_g1hv4")]
