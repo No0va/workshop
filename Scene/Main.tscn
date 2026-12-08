@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://b8jflpgsqi0va" path="res://item/canette.tscn" id="4_h175a"]
 [ext_resource type="PackedScene" uid="uid://gwpveasjo53w" path="res://item/radio.tscn" id="5_togfq"]
 [ext_resource type="PackedScene" uid="uid://cn7yjk7av8760" path="res://item/wheel_test.tscn" id="6_aan6j"]
+[ext_resource type="PackedScene" uid="uid://b03ktmf02mjst" path="res://asset/MINI_FRIGO.fbx" id="7_h3nmf"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_djkur"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -65,3 +66,6 @@ transform = Transform3D(-3.0660843e-08, 0, -0.6820048, 0, 0.62646586, 0, 0.70143
 
 [node name="Canette2" parent="." unique_id=1246472491 instance=ExtResource("4_h175a")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.852367, 1.3572153, 4.2344155)
+
+[node name="MINI_FRIGO" parent="." unique_id=893953601 instance=ExtResource("7_h3nmf")]
+transform = Transform3D(1, 0, 0, 0, 1.260252, 0, 0, 0, 1.1941931, -2.475605, 1.5296385, -1.0984422)

@@ -43,4 +43,4 @@ shape = SubResource("ConvexPolygonShape3D_dvi2j")
 [node name="Support" type="MeshInstance3D" parent="Hinge Origin/XRToolsInteractableHinge/StaticBody3D3" unique_id=151857209]
 mesh = SubResource("CylinderMesh_yg13t")
 
-[node name="Node3D" parent="Hinge Origin/XRToolsInteractableHinge" unique_id=1946163421 instance=ExtResource("2_jdvhw")]
+[node name="Manivelle" parent="Hinge Origin/XRToolsInteractableHinge" unique_id=1946163421 instance=ExtResource("2_jdvhw")]

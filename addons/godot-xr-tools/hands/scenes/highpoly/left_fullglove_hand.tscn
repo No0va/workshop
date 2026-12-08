@@ -8,34 +8,34 @@
 [ext_resource type="AnimationNodeBlendTree" uid="uid://dl8yf7ipqotd1" path="res://addons/godot-xr-tools/hands/animations/left/hand_blend_tree.tres" id="6"]
 [ext_resource type="PackedScene" uid="uid://bjcxf427un2wp" path="res://addons/godot-xr-tools/player/poke/poke.tscn" id="6_vdyxg"]
 
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_vdyxg"]
+animation = &"Grip"
+
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_wft1a"]
 animation = &"Grip"
 
-[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_srbgq"]
-animation = &"Grip"
-
-[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_6vk4j"]
+[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_srbgq"]
 filter_enabled = true
 filters = ["Armature/Skeleton3D:Little_Distal_L", "Armature/Skeleton3D:Little_Intermediate_L", "Armature/Skeleton3D:Little_Metacarpal_L", "Armature/Skeleton3D:Little_Proximal_L", "Armature/Skeleton3D:Middle_Distal_L", "Armature/Skeleton3D:Middle_Intermediate_L", "Armature/Skeleton3D:Middle_Metacarpal_L", "Armature/Skeleton3D:Middle_Proximal_L", "Armature/Skeleton3D:Ring_Distal_L", "Armature/Skeleton3D:Ring_Intermediate_L", "Armature/Skeleton3D:Ring_Metacarpal_L", "Armature/Skeleton3D:Ring_Proximal_L", "Armature/Skeleton3D:Thumb_Distal_L", "Armature/Skeleton3D:Thumb_Metacarpal_L", "Armature/Skeleton3D:Thumb_Proximal_L", "Armature/Skeleton:Little_Distal_L", "Armature/Skeleton:Little_Intermediate_L", "Armature/Skeleton:Little_Proximal_L", "Armature/Skeleton:Middle_Distal_L", "Armature/Skeleton:Middle_Intermediate_L", "Armature/Skeleton:Middle_Proximal_L", "Armature/Skeleton:Ring_Distal_L", "Armature/Skeleton:Ring_Intermediate_L", "Armature/Skeleton:Ring_Proximal_L", "Armature/Skeleton:Thumb_Distal_L", "Armature/Skeleton:Thumb_Proximal_L"]
 
-[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_su0un"]
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_6vk4j"]
 animation = &"Grip 5"
 
-[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_usmcy"]
+[sub_resource type="AnimationNodeBlend2" id="AnimationNodeBlend2_su0un"]
 filter_enabled = true
 filters = ["Armature/Skeleton3D:Index_Distal_L", "Armature/Skeleton3D:Index_Intermediate_L", "Armature/Skeleton3D:Index_Metacarpal_L", "Armature/Skeleton3D:Index_Proximal_L", "Armature/Skeleton:Index_Distal_L", "Armature/Skeleton:Index_Intermediate_L", "Armature/Skeleton:Index_Proximal_L"]
 
-[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_oq6dn"]
+[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_usmcy"]
 graph_offset = Vector2(-536, 11)
-nodes/ClosedHand1/node = SubResource("AnimationNodeAnimation_wft1a")
+nodes/ClosedHand1/node = SubResource("AnimationNodeAnimation_vdyxg")
 nodes/ClosedHand1/position = Vector2(-600, 300)
-nodes/ClosedHand2/node = SubResource("AnimationNodeAnimation_srbgq")
+nodes/ClosedHand2/node = SubResource("AnimationNodeAnimation_wft1a")
 nodes/ClosedHand2/position = Vector2(-360, 300)
-nodes/Grip/node = SubResource("AnimationNodeBlend2_6vk4j")
+nodes/Grip/node = SubResource("AnimationNodeBlend2_srbgq")
 nodes/Grip/position = Vector2(0, 20)
-nodes/OpenHand/node = SubResource("AnimationNodeAnimation_su0un")
+nodes/OpenHand/node = SubResource("AnimationNodeAnimation_6vk4j")
 nodes/OpenHand/position = Vector2(-600, 100)
-nodes/Trigger/node = SubResource("AnimationNodeBlend2_usmcy")
+nodes/Trigger/node = SubResource("AnimationNodeBlend2_su0un")
 nodes/Trigger/position = Vector2(-360, 20)
 node_connections = [&"output", 0, &"Grip", &"Grip", 0, &"Trigger", &"Grip", 1, &"ClosedHand2", &"Trigger", 0, &"OpenHand", &"Trigger", 1, &"ClosedHand1"]
 
@@ -71,18 +71,47 @@ bones/23/rotation = Quaternion(0.006871769, -0.0035727466, -0.21195254, 0.977249
 [node name="mesh_Hand_L" parent="Hand_L/Armature/Skeleton3D" index="0" unique_id=664500695]
 surface_material_override/0 = ExtResource("4")
 
-[node name="BoneAttachment3D" type="BoneAttachment3D" parent="Hand_L/Armature/Skeleton3D" index="1" unique_id=762323828]
+[node name="Pouce" type="BoneAttachment3D" parent="Hand_L/Armature/Skeleton3D" index="1" unique_id=85410331]
+transform = Transform3D(0.9044401, 0.42473, 0.03990826, -0.13607928, 0.19857545, 0.9705928, 0.40431488, -0.88327384, 0.23739657, 0.039774254, 0.07671471, -0.09618312)
+bone_name = "Thumb_Tip_L"
+bone_idx = 4
+
+[node name="Poke" parent="Hand_L/Armature/Skeleton3D/Pouce" unique_id=240708449 instance=ExtResource("6_vdyxg")]
+
+[node name="Index" type="BoneAttachment3D" parent="Hand_L/Armature/Skeleton3D" index="2" unique_id=762323828]
 transform = Transform3D(0.5408296, 0.8408128, -0.023173608, -0.08262672, 0.08052427, 0.99332196, 0.83706397, -0.5353032, 0.11302349, 0.039901964, 0.040282845, -0.15009598)
 bone_name = "Index_Tip_L"
 bone_idx = 9
 
-[node name="Poke" parent="Hand_L/Armature/Skeleton3D/BoneAttachment3D" unique_id=1579754498 instance=ExtResource("6_vdyxg")]
+[node name="Poke" parent="Hand_L/Armature/Skeleton3D/Index" unique_id=1579754498 instance=ExtResource("6_vdyxg")]
+transform = Transform3D(1, 0, -7.450581e-09, -5.9604645e-08, 1, -3.7252903e-09, 7.450581e-09, -3.7252903e-09, 1, -0.0023212247, -0.0036087483, 9.94578e-05)
+
+[node name="Majeur" type="BoneAttachment3D" parent="Hand_L/Armature/Skeleton3D" index="3" unique_id=488397257]
+transform = Transform3D(0.5970392, 0.8007334, -0.048686232, 0.044374377, 0.0276327, 0.9986326, 0.80098397, -0.5983832, -0.019034237, 0.04280574, -0.004346802, -0.15558302)
+bone_name = "Middle_Tip_L"
+bone_idx = 14
+
+[node name="Poke" parent="Hand_L/Armature/Skeleton3D/Majeur" unique_id=219105638 instance=ExtResource("6_vdyxg")]
+
+[node name="Annulaire" type="BoneAttachment3D" parent="Hand_L/Armature/Skeleton3D" index="4" unique_id=574932092]
+transform = Transform3D(0.60082304, 0.79844266, -0.0387434, 0.11335408, -0.03712091, 0.9928605, 0.79130423, -0.60092527, -0.112809785, 0.04341428, -0.03705104, -0.1430504)
+bone_name = "Ring_Tip_L"
+bone_idx = 19
+
+[node name="Poke" parent="Hand_L/Armature/Skeleton3D/Annulaire" unique_id=1044608194 instance=ExtResource("6_vdyxg")]
+
+[node name="Annulaire2" type="BoneAttachment3D" parent="Hand_L/Armature/Skeleton3D" index="5" unique_id=1516379984]
+transform = Transform3D(0.61041033, 0.7917105, -0.024356594, 0.17191154, -0.10240174, 0.97977567, 0.7732043, -0.6022521, -0.19861147, 0.040454663, -0.05640623, -0.11397195)
+bone_name = "Little_Tip_L"
+bone_idx = 24
+
+[node name="Poke" parent="Hand_L/Armature/Skeleton3D/Annulaire2" unique_id=1925321598 instance=ExtResource("6_vdyxg")]
 
 [node name="AnimationPlayer" parent="Hand_L" unique_id=1009950604 instance=ExtResource("1")]
 
 [node name="AnimationTree" type="AnimationTree" parent="." unique_id=1152216121]
 root_node = NodePath("../Hand_L")
-tree_root = SubResource("AnimationNodeBlendTree_oq6dn")
+tree_root = SubResource("AnimationNodeBlendTree_usmcy")
 anim_player = NodePath("../Hand_L/AnimationPlayer")
 parameters/Grip/blend_amount = 0.0
 parameters/Trigger/blend_amount = 0.0
