@@ -6,7 +6,6 @@
 [ext_resource type="PackedScene" uid="uid://bl2nuu3qhlb5k" path="res://addons/godot-xr-tools/functions/movement_direct.tscn" id="3_mud5u"]
 [ext_resource type="PackedScene" uid="uid://c78tjrtiyqna8" path="res://addons/godot-xr-tools/functions/movement_grapple.tscn" id="5_3pik8"]
 [ext_resource type="PackedScene" uid="uid://diyu06cw06syv" path="res://addons/godot-xr-tools/player/player_body.tscn" id="5_pmp2f"]
-[ext_resource type="PackedScene" uid="uid://b6bk2pj8vbj28" path="res://addons/godot-xr-tools/functions/movement_turn.tscn" id="6_3pik8"]
 
 [node name="Player" type="Node3D" unique_id=543070390]
 
@@ -37,7 +36,5 @@ tracker = &"right_hand"
 grab_distance = 0.7
 
 [node name="MovementGrapple" parent="XROrigin3D/Main Droite/RightHand" unique_id=1379365235 instance=ExtResource("5_3pik8")]
-
-[node name="MovementTurn" parent="XROrigin3D/Main Droite/RightHand" unique_id=299559325 instance=ExtResource("6_3pik8")]
 
 [node name="PlayerBody" parent="XROrigin3D" unique_id=1848365518 instance=ExtResource("5_pmp2f")]
