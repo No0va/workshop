@@ -58,10 +58,10 @@ shape = SubResource("BoxShape3D_w3ori")
 debug_color = Color(0.93949664, 0.194386, 0.3946583, 0.41960785)
 
 [node name="Canette" parent="." unique_id=1246472491 instance=ExtResource("4_h175a")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1.1925399, 0.9404464)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1.1925399, 4.2836905)
 
 [node name="Radio" parent="." unique_id=457569223 instance=ExtResource("5_togfq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.231831, 1.2908362, 0.7286329)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.231831, 1.2908362, 4.6205683)
 
 [node name="ManivelleTest" parent="." unique_id=985942575 instance=ExtResource("6_aan6j")]
 transform = Transform3D(0.066249646, 0, -0.9978031, 0, 1, 0, 0.9978031, 0, 0.066249646, 3.2711334, 1.1855856, 3.1840072)

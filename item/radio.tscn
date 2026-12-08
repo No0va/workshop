@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://gwpveasjo53w"]
 
 [ext_resource type="PackedScene" uid="uid://c8l60rnugru40" path="res://addons/godot-xr-tools/objects/pickable.tscn" id="1_h0eqk"]
+[ext_resource type="PackedScene" uid="uid://cme66uldrjl2i" path="res://addons/godot-xr-tools/interactables/interactable_area_button.tscn" id="2_gvk2t"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_yg13t"]
 
@@ -9,6 +10,14 @@ albedo_color = Color(0.39063647, 0.60975295, 0.7877238, 1)
 
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_h0eqk"]
 points = PackedVector3Array(-0.5, -0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, -0.5, -0.5, -0.5, -0.5, 0.5, -0.5, 0.5, -0.5)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_w3ori"]
+top_radius = 0.025390625
+bottom_radius = 0.025390625
+height = 0.028381348
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_w5rix"]
+points = PackedVector3Array(0.010102805, 0.01390045, 0.023307353, -0.0046757297, -0.014127069, -0.024951883, -0.0077952566, -0.014122548, -0.02416252, 0.0046757297, -0.014127069, 0.024951883, -0.024952024, 0.013949371, 0.004674841, 0.021681959, 0.013851071, -0.013159911, 0.024952024, -0.014127149, 0.004674841, -0.021680634, -0.014031117, 0.013162052, -0.0077952566, 0.013944769, -0.02416252, -0.010102805, 0.01390045, 0.023307353, -0.02330892, -0.01407643, -0.010099528, 0.013163655, -0.014030088, -0.021679642, 0.024163473, 0.013942577, 0.0077925134, -0.020088732, 0.013819531, -0.015448357, 0.0077952566, 0.013944769, -0.02416252, 0.020088732, -0.013997309, 0.015448357, 0.024163473, -0.014120355, -0.0077925134, -0.010102805, -0.014078229, 0.023307353, -0.020088732, 0.013819531, 0.015448357, 0.024952024, 0.013949371, -0.004674841, -0.024952024, -0.014127149, 0.004674841, -0.024952024, 0.013949371, -0.004674841, -0.015452192, -0.01399804, -0.020085854, -0.0046757297, 0.013949291, 0.024951883, 0.020088732, 0.013819531, 0.015448357, 0.013163655, -0.014030088, 0.021679642, 0.0046757297, -0.014127069, -0.024951883, 0.015452192, 0.013820262, -0.020085854, 0.020088732, -0.013997309, -0.015448357, -0.015452192, -0.01399804, 0.020085854, 0.0046757297, 0.013949291, -0.024951883, -0.013163655, 0.013852309, -0.021679642)
 
 [node name="Radio" type="Node3D" unique_id=457569223]
 
@@ -22,3 +31,17 @@ surface_material_override/0 = SubResource("StandardMaterial3D_v5agi")
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="PickableObject" unique_id=1434704865]
 transform = Transform3D(0.3, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0, 0)
 shape = SubResource("ConvexPolygonShape3D_h0eqk")
+
+[node name="button" type="MeshInstance3D" parent="." unique_id=362761930]
+transform = Transform3D(0.9982758, 0.058696873, 0.00024732738, 0, 0.0042136014, -0.99999124, -0.058697388, 0.99826705, 0.004206336, 0, 0.0148091465, 0.10775527)
+mesh = SubResource("CylinderMesh_w3ori")
+
+[node name="InteractableAreaButton" parent="button" unique_id=1654470625 instance=ExtResource("2_gvk2t")]
+transform = Transform3D(0.99999976, 0, 0, 0, 0.99999976, -9.313226e-10, 0, 9.313226e-10, 0.99999976, -0.0026068096, 0.044333987, 0.00018680748)
+button = NodePath("..")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="button/InteractableAreaButton" unique_id=1150988386]
+transform = Transform3D(1.0000002, 1.1175871e-08, 8.731149e-11, -3.7252903e-09, 1.0000002, 0, 2.910383e-11, -4.656613e-10, 1.0000002, 0.00260681, -0.04433401, -0.00018680748)
+shape = SubResource("ConvexPolygonShape3D_w5rix")
+
+[connection signal="button_pressed" from="button/InteractableAreaButton" to="PickableObject" method="_on_interactable_area_button_button_pressed"]
