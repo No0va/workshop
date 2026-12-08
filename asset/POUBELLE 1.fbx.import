@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://bxiw0776n6dcd"
-path="res://.godot/imported/POUBELLE.fbx-68ca000c9e080000949aebffd740edd5.scn"
+uid="uid://lgkjdvrr21xu"
+path="res://.godot/imported/POUBELLE 1.fbx-be6af1a23318dc958c4558b53a315506.scn"
 
 [deps]
 
-source_file="res://asset/POUBELLE.fbx"
-dest_files=["res://.godot/imported/POUBELLE.fbx-68ca000c9e080000949aebffd740edd5.scn"]
+source_file="res://asset/POUBELLE 1.fbx"
+dest_files=["res://.godot/imported/POUBELLE 1.fbx-be6af1a23318dc958c4558b53a315506.scn"]
 
 [params]
 

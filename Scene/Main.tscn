@@ -7,7 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://gwpveasjo53w" path="res://item/radio.tscn" id="5_togfq"]
 [ext_resource type="PackedScene" uid="uid://cn7yjk7av8760" path="res://item/wheel_test.tscn" id="6_aan6j"]
 [ext_resource type="PackedScene" uid="uid://b03ktmf02mjst" path="res://asset/MINI_FRIGO.fbx" id="7_h3nmf"]
-[ext_resource type="PackedScene" uid="uid://dihot41is2mte" path="res://item/poubelle.tscn" id="8_hueuk"]
+[ext_resource type="PackedScene" uid="uid://lgkjdvrr21xu" path="res://asset/POUBELLE 1.fbx" id="8_hueuk"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_djkur"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -71,5 +71,5 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.852367, 1.3572153, 4.234415
 [node name="MINI_FRIGO" parent="." unique_id=893953601 instance=ExtResource("7_h3nmf")]
 transform = Transform3D(1, 0, 0, 0, 1.260252, 0, 0, 0, 1.1941931, -2.475605, 1.5296385, -1.0984422)
 
-[node name="POUBELLE" parent="." unique_id=375348368 instance=ExtResource("8_hueuk")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.2719312, 0, 0.61240387)
+[node name="POUBELLE 1" parent="." unique_id=1036356111 instance=ExtResource("8_hueuk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7708657, 0.26999712, -2.061781)
