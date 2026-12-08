@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://dfx88rsythkc3"]
 
+[ext_resource type="PackedScene" uid="uid://bddj5m7ull6g0" path="res://addons/godot-xr-tools/interactables/interactable_handle.tscn" id="1_rkbts"]
+
 [sub_resource type="BoxMesh" id="BoxMesh_yg13t"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hghb4"]
@@ -71,3 +73,7 @@ surface_material_override/0 = SubResource("StandardMaterial3D_siua1")
 
 [node name="Manivelle Collision" type="CollisionShape3D" parent="Manivelle Mesh" unique_id=1316960404]
 shape = SubResource("ConvexPolygonShape3D_nggw8")
+
+[node name="InteractableHandle" parent="Manivelle Mesh" unique_id=969772218 instance=ExtResource("1_rkbts")]
+snap_distance = 1.0
+picked_up_layer = 1
