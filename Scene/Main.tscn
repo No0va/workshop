@@ -5,7 +5,6 @@
 [ext_resource type="PackedScene" uid="uid://dt3ha4t0xp4gp" path="res://asset/BlockingCorrige.glb" id="3_djkur"]
 [ext_resource type="PackedScene" uid="uid://b8jflpgsqi0va" path="res://item/canette.tscn" id="4_h175a"]
 [ext_resource type="PackedScene" uid="uid://gwpveasjo53w" path="res://item/radio.tscn" id="5_togfq"]
-[ext_resource type="PackedScene" uid="uid://dfx88rsythkc3" path="res://item/manivelle_test.tscn" id="6_aan6j"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_djkur"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -62,6 +61,3 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1.1925399, 4.2836905)
 
 [node name="Radio" parent="." unique_id=457569223 instance=ExtResource("5_togfq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.231831, 1.2908362, 4.6205683)
-
-[node name="ManivelleTest" parent="." unique_id=985942575 instance=ExtResource("6_aan6j")]
-transform = Transform3D(0.066249646, 0, -0.9978031, 0, 1, 0, 0.9978031, 0, 0.066249646, 3.2711334, 1.1855856, 3.1840072)
