@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://d1tl07geqm5xq" path="res://addons/godot-xr-tools/hands/scenes/highpoly/right_fullglove_hand.tscn" id="3_fvocf"]
 [ext_resource type="PackedScene" uid="uid://bl2nuu3qhlb5k" path="res://addons/godot-xr-tools/functions/movement_direct.tscn" id="3_mud5u"]
 [ext_resource type="PackedScene" uid="uid://c78tjrtiyqna8" path="res://addons/godot-xr-tools/functions/movement_grapple.tscn" id="5_3pik8"]
+[ext_resource type="PackedScene" uid="uid://clt88d5d1dje4" path="res://addons/godot-xr-tools/functions/movement_crouch.tscn" id="5_adgam"]
 [ext_resource type="PackedScene" uid="uid://diyu06cw06syv" path="res://addons/godot-xr-tools/player/player_body.tscn" id="5_pmp2f"]
 [ext_resource type="PackedScene" uid="uid://b6bk2pj8vbj28" path="res://addons/godot-xr-tools/functions/movement_turn.tscn" id="6_3pik8"]
 
@@ -27,6 +28,8 @@ max_speed = 1.0
 strafe = true
 
 [node name="MovementGrapple" parent="XROrigin3D/Main Gauche/LeftHand" unique_id=751278141 instance=ExtResource("5_3pik8")]
+
+[node name="MovementCrouch" parent="XROrigin3D/Main Gauche/LeftHand" unique_id=2063934852 instance=ExtResource("5_adgam")]
 
 [node name="Main Droite" type="XRController3D" parent="XROrigin3D" unique_id=458326348]
 tracker = &"right_hand"
