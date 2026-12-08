@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://dfx88rsythkc3"]
 
 [ext_resource type="PackedScene" uid="uid://bddj5m7ull6g0" path="res://addons/godot-xr-tools/interactables/interactable_handle.tscn" id="1_rkbts"]
-[ext_resource type="PackedScene" uid="uid://c8l60rnugru40" path="res://addons/godot-xr-tools/objects/pickable.tscn" id="1_wib5p"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_yg13t"]
 
@@ -67,16 +66,14 @@ surface_material_override/0 = SubResource("StandardMaterial3D_6ci4f")
 [node name="Soutient Manivelle Collision" type="CollisionShape3D" parent="Soutient Manivelle/StaticBody3D" unique_id=1372959886]
 shape = SubResource("ConvexPolygonShape3D_tmrl5")
 
-[node name="PickableObject" parent="." unique_id=832234850 instance=ExtResource("1_wib5p")]
+[node name="Manivelle Mesh" type="MeshInstance3D" parent="." unique_id=386032126]
 transform = Transform3D(0.07874292, 0, 0, 0, -3.3358187e-09, -0.07432333, 0, 0.076314636, -3.248776e-09, 0, 0.58773607, 0.72718644)
-
-[node name="Manivelle Mesh" type="MeshInstance3D" parent="PickableObject" unique_id=386032126]
 mesh = SubResource("CylinderMesh_6ci4f")
 surface_material_override/0 = SubResource("StandardMaterial3D_siua1")
 
-[node name="InteractableHandle" parent="PickableObject/Manivelle Mesh" unique_id=969772218 instance=ExtResource("1_rkbts")]
+[node name="InteractableHandle" parent="Manivelle Mesh" unique_id=969772218 instance=ExtResource("1_rkbts")]
 snap_distance = 1.0
 picked_up_layer = 1
 
-[node name="Manivelle Collision" type="CollisionShape3D" parent="PickableObject/Manivelle Mesh/InteractableHandle" unique_id=1316960404]
+[node name="Manivelle Collision" type="CollisionShape3D" parent="Manivelle Mesh/InteractableHandle" unique_id=1316960404]
 shape = SubResource("ConvexPolygonShape3D_nggw8")
