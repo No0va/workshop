@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://clt88d5d1dje4" path="res://addons/godot-xr-tools/functions/movement_crouch.tscn" id="5_adgam"]
 [ext_resource type="PackedScene" uid="uid://diyu06cw06syv" path="res://addons/godot-xr-tools/player/player_body.tscn" id="5_pmp2f"]
 [ext_resource type="PackedScene" uid="uid://b6bk2pj8vbj28" path="res://addons/godot-xr-tools/functions/movement_turn.tscn" id="6_3pik8"]
+[ext_resource type="PackedScene" uid="uid://ccvhw4lw25riq" path="res://item/montre.fbx" id="8_g1hv4"]
 
 [node name="Player" type="Node3D" unique_id=543070390]
 
@@ -16,6 +17,7 @@
 [node name="XRCamera3D" type="XRCamera3D" parent="XROrigin3D" unique_id=1176240844]
 
 [node name="Main Gauche" type="XRController3D" parent="XROrigin3D" unique_id=393919379]
+visible = false
 tracker = &"left_hand"
 
 [node name="LeftHand" parent="XROrigin3D/Main Gauche" unique_id=1328076700 instance=ExtResource("1_jvxg0")]
@@ -37,11 +39,17 @@ tracker = &"right_hand"
 [node name="RightHand" parent="XROrigin3D/Main Droite" unique_id=346751369 instance=ExtResource("3_fvocf")]
 
 [node name="FunctionPickup" parent="XROrigin3D/Main Droite/RightHand" unique_id=54031535 instance=ExtResource("2_mud5u")]
+visible = false
 grab_distance = 0.7
 
 [node name="MovementGrapple" parent="XROrigin3D/Main Droite/RightHand" unique_id=1379365235 instance=ExtResource("5_3pik8")]
+visible = false
 
 [node name="MovementTurn" parent="XROrigin3D/Main Droite/RightHand" unique_id=231849353 instance=ExtResource("6_3pik8")]
+visible = false
 turn_mode = 2
+
+[node name="montre" parent="XROrigin3D/Main Droite" unique_id=1656499566 instance=ExtResource("8_g1hv4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.010097459, -7.450581e-09, 0.056140244)
 
 [node name="PlayerBody" parent="XROrigin3D" unique_id=1848365518 instance=ExtResource("5_pmp2f")]
