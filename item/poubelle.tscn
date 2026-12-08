@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dihot41is2mte"]
 
 [ext_resource type="PackedScene" uid="uid://bxiw0776n6dcd" path="res://asset/POUBELLE.fbx" id="1_mcs3b"]
-[ext_resource type="PackedScene" uid="uid://bnvxqb33lltmj" path="res://addons/godot-xr-tools/interactables/interactable_hinge.tscn" id="2_i32yr"]
+[ext_resource type="Script" uid="uid://jeeqtkcsy7ou" path="res://addons/godot-xr-tools/interactables/interactable_handle_driven.gd" id="2_i32yr"]
 [ext_resource type="PackedScene" uid="uid://bddj5m7ull6g0" path="res://addons/godot-xr-tools/interactables/interactable_handle.tscn" id="3_i32yr"]
 
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_xsqg1"]
@@ -12,18 +12,19 @@ points = PackedVector3Array(0.005365208, 0.005725397, 0.0047252527, -0.0394823, 
 
 [node name="POUBELLE" unique_id=375348368 instance=ExtResource("1_mcs3b")]
 
-[node name="POUBELLE" parent="." index="0" unique_id=899171029]
+[node name="POUBELLE" parent="." index="0" unique_id=349674309]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.4651409)
 
-[node name="InteractableHinge" parent="POUBELLE/BASE/Poubelle" parent_id_path=PackedInt32Array(421073340) index="0" unique_id=1342652118 instance=ExtResource("2_i32yr")]
+[node name="BASE" parent="POUBELLE" index="0" unique_id=1513914226]
+script = ExtResource("2_i32yr")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="POUBELLE/BASE/Poubelle" parent_id_path=PackedInt32Array(421073340) index="1" unique_id=578380761]
+[node name="StaticBody3D" type="StaticBody3D" parent="POUBELLE/BASE/Poubelle" parent_id_path=PackedInt32Array(305377205) index="0" unique_id=578380761]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="POUBELLE/BASE/Poubelle/StaticBody3D" index="0" unique_id=456733198]
 transform = Transform3D(1, 0, 0, 0, 1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0)
 shape = SubResource("ConcavePolygonShape3D_xsqg1")
 
-[node name="InteractableHandle" parent="POUBELLE/Ouverture/ouverture" parent_id_path=PackedInt32Array(307760837) index="0" unique_id=1793376022 instance=ExtResource("3_i32yr")]
+[node name="InteractableHandle" parent="POUBELLE/Ouverture/ouverture" parent_id_path=PackedInt32Array(122832949) index="0" unique_id=1793376022 instance=ExtResource("3_i32yr")]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="POUBELLE/Ouverture/ouverture/InteractableHandle" index="0" unique_id=1909676768]
 transform = Transform3D(1, 0, 0, 0, 1.0000002, 0, 0, 0, 1, 0, 0, 0)
