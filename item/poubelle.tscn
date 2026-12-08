@@ -23,11 +23,10 @@ transform = Transform3D(0.062193647, 0, 0, 0, 0.02083736, 0, 0, 0, 0.02083736, 0
 transform = Transform3D(1, 0, 0, 0, 1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0)
 shape = SubResource("ConcavePolygonShape3D_xsqg1")
 
-[node name="InteractableHinge" parent="POUBELLE/Ouverture/Poignet" parent_id_path=PackedInt32Array(1527738867) index="0" unique_id=722882617 instance=ExtResource("2_i32yr")]
-transform = Transform3D(1, 0, 0, 0, 0.54334426, 0, 0, 0, 0.04817844, 0.02874813, -0.5292038, -0.06990005)
+[node name="InteractableHinge" parent="POUBELLE/Ouverture/ouverture" parent_id_path=PackedInt32Array(122832949) index="0" unique_id=674079018 instance=ExtResource("2_i32yr")]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="POUBELLE/Ouverture/Poignet" parent_id_path=PackedInt32Array(1527738867) index="1" unique_id=1597878700]
+[node name="StaticBody3D" type="StaticBody3D" parent="POUBELLE/Ouverture/ouverture" parent_id_path=PackedInt32Array(122832949) index="1" unique_id=1945724881]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="POUBELLE/Ouverture/Poignet/StaticBody3D" index="0" unique_id=378357522]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="POUBELLE/Ouverture/ouverture/StaticBody3D" index="0" unique_id=1909676768]
 transform = Transform3D(1, 0, 0, 0, 1.0000002, 0, 0, 0, 1, 0, 0, 0)
 shape = SubResource("ConvexPolygonShape3D_mcs3b")
