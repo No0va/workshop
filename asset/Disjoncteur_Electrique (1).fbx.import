@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://lgkjdvrr21xu"
-path="res://.godot/imported/POUBELLE 1.fbx-be6af1a23318dc958c4558b53a315506.scn"
+uid="uid://b0nnu1pj3umhk"
+path="res://.godot/imported/Disjoncteur_Electrique (1).fbx-e2aca80aadddbb2bbfd9fd1f59820e1a.scn"
 
 [deps]
 
-source_file="res://asset/POUBELLE 1.fbx"
-dest_files=["res://.godot/imported/POUBELLE 1.fbx-be6af1a23318dc958c4558b53a315506.scn"]
+source_file="res://asset/Disjoncteur_Electrique (1).fbx"
+dest_files=["res://.godot/imported/Disjoncteur_Electrique (1).fbx-e2aca80aadddbb2bbfd9fd1f59820e1a.scn"]
 
 [params]
 
