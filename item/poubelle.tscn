@@ -200,18 +200,17 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0
 [node name="InteractableHinge" parent="." unique_id=126467698 instance=ExtResource("1_7i8ju")]
 hinge_limit_min = 0.0
 hinge_limit_max = 0.0
-default_on_release = true
 
 [node name="poignet" type="Node3D" parent="InteractableHinge" unique_id=1003642023]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.21926928, 0.7518033, 1.4767647)
 
 [node name="InteractableHandle" parent="InteractableHinge/poignet" unique_id=359821154 instance=ExtResource("2_e0baj")]
-transform = Transform3D(0.9997265, 0.023386914, -1.19548815e-11, -0.023386914, 0.9997265, -1.0222745e-09, -1.19548815e-11, 1.0222745e-09, 1, 0, 0, 0)
 rotation_order = 0
+axis_lock_linear_x = true
 axis_lock_linear_y = true
 axis_lock_linear_z = true
+axis_lock_angular_x = true
 axis_lock_angular_y = true
-axis_lock_angular_z = true
 can_sleep = false
 lock_rotation = true
 release_mode = 1
@@ -241,7 +240,7 @@ transform = Transform3D(1, 0, 0, 0, 1.0000001, 0, 0, 0, 1.0000001, -9.313226e-10
 shape = SubResource("ConvexPolygonShape3D_mcs3b")
 
 [node name="reacteur1" type="MeshInstance3D" parent="Poubelle" unique_id=727619988]
-transform = Transform3D(-0.7847494, 0, 1.7069828e-08, 0, 0.57099503, 0, -6.860497e-08, 0, -0.19525607, -0.00019746274, -0.0030768523, 0.005931272)
+transform = Transform3D(-0.7847494, 0, -5.889847e-16, 0, 0.57099503, 0, 2.657197e-16, 0, -0.19525607, -0.00019746274, -0.0030768523, 0.005931272)
 mesh = SubResource("ArrayMesh_6w14m")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Poubelle/reacteur1" unique_id=309071242]
