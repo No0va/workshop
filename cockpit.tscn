@@ -1852,7 +1852,7 @@ shadow_mesh = SubResource("ArrayMesh_l213x")
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_3hv5m"]
 resource_local_to_scene = true
-radius = 0.0012670234
+radius = 0.001
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_wo5xv"]
 _surfaces = [{
@@ -4016,6 +4016,7 @@ collision_mask = 65540
 script = ExtResource("2_3hv5m")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Serrure_GRP/C_Serrure_001_HI/C_Serrure_002_HI/SnapZone" unique_id=1833883012]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0001470996, 0, 0)
 shape = SubResource("SphereShape3D_3hv5m")
 
 [node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Serrure_GRP/C_Serrure_001_HI/C_Serrure_002_HI/SnapZone" unique_id=1128908872]
