@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://dab72mitfp2sy"
-path="res://.godot/imported/Export_Cockpit_Siege 2.fbx-466fab2be50620c1df94ef928fe516d7.scn"
+uid="uid://biuyid23yl1ph"
+path="res://.godot/imported/Export_Cockpit_Siege 3.fbx-9f57eda161ecf395c0d425fc948a2784.scn"
 
 [deps]
 
-source_file="res://asset/Export_Cockpit_Siege 2.fbx"
-dest_files=["res://.godot/imported/Export_Cockpit_Siege 2.fbx-466fab2be50620c1df94ef928fe516d7.scn"]
+source_file="res://asset/Export_Cockpit_Siege 3.fbx"
+dest_files=["res://.godot/imported/Export_Cockpit_Siege 3.fbx-9f57eda161ecf395c0d425fc948a2784.scn"]
 
 [params]
 
