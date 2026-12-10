@@ -4290,3 +4290,7 @@ mesh = SubResource("ArrayMesh_k51ec")
 [node name="C_Fenetres_001_HI" type="MeshInstance3D" parent="Export_Cockpit_Siege 2/GEO/C_Fenetre_GRP" unique_id=741500602]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.004112666, 0.012422268, -0.018898388)
 mesh = SubResource("ArrayMesh_ha86s")
+
+[connection signal="button_pressed" from="Export_Cockpit_Siege 2/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Boutons_GRP/bouton_carte_h/InteractableAreaButton" to="Export_Cockpit_Siege 2/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Boutons_GRP/bouton_carte_h/InteractableAreaButton" method="_on_button_pressed"]
+[connection signal="button_pressed" from="Export_Cockpit_Siege 2/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Boutons_GRP/bouton_carte_d/InteractableAreaButton" to="Export_Cockpit_Siege 2/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Boutons_GRP/bouton_carte_h/InteractableAreaButton" method="_on_interactable_area_button_button_pressed"]
+[connection signal="button_pressed" from="Export_Cockpit_Siege 2/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Boutons_GRP/bouton_carte_v/InteractableAreaButton" to="Export_Cockpit_Siege 2/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Boutons_GRP/bouton_carte_h/InteractableAreaButton" method="button_is_presed"]
