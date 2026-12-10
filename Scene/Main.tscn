@@ -8,7 +8,6 @@
 [ext_resource type="PackedScene" uid="uid://b8jflpgsqi0va" path="res://item/canette.tscn" id="4_h175a"]
 [ext_resource type="PackedScene" uid="uid://c78tjrtiyqna8" path="res://addons/godot-xr-tools/functions/movement_grapple.tscn" id="5_hmjy8"]
 [ext_resource type="PackedScene" uid="uid://gwpveasjo53w" path="res://item/radio.tscn" id="5_togfq"]
-[ext_resource type="PackedScene" uid="uid://cn7yjk7av8760" path="res://item/wheel_test.tscn" id="6_aan6j"]
 [ext_resource type="PackedScene" uid="uid://clt88d5d1dje4" path="res://addons/godot-xr-tools/functions/movement_crouch.tscn" id="6_e6irg"]
 [ext_resource type="PackedScene" uid="uid://ce0cjrlseh0qa" path="res://item/poubelle.tscn" id="7_h3nmf"]
 [ext_resource type="PackedScene" uid="uid://d1tl07geqm5xq" path="res://addons/godot-xr-tools/hands/scenes/highpoly/right_fullglove_hand.tscn" id="7_uq86q"]
@@ -16,8 +15,7 @@
 [ext_resource type="PackedScene" uid="uid://ccvhw4lw25riq" path="res://item/montre.fbx" id="9_bf81u"]
 [ext_resource type="PackedScene" uid="uid://diyu06cw06syv" path="res://addons/godot-xr-tools/player/player_body.tscn" id="10_iab34"]
 [ext_resource type="PackedScene" uid="uid://543xymrb8l8h" path="res://croc_monsieur.tscn" id="16_58uq4"]
-[ext_resource type="PackedScene" uid="uid://dwuh8qa1whsry" path="res://joysitck.tscn" id="17_kp1vv"]
-[ext_resource type="PackedScene" uid="uid://buydpydsd8dbb" path="res://cockpit.tscn" id="18_4w0o7"]
+[ext_resource type="PackedScene" uid="uid://cje5jaooco7dw" path="res://Frigo.tscn" id="16_gclda"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_djkur"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -38,15 +36,6 @@ size = Vector3(13.720459, 0.8388672, 14.848755)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_w3ori"]
 size = Vector3(0.7553711, 0.093933105, 3.1450195)
-
-[sub_resource type="Animation" id="Animation_oxqsr"]
-resource_name = "Take 001"
-length = 4.04
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_x3ibt"]
-_data = {
-&"Take 001": SubResource("Animation_oxqsr")
-}
 
 [node name="Node3D" type="Node3D" unique_id=1145983922]
 
@@ -130,28 +119,16 @@ debug_color = Color(0.93949664, 0.194386, 0.3946583, 0.41960785)
 [node name="Radio" parent="." unique_id=457569223 instance=ExtResource("5_togfq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.231831, 1.2908362, 4.6205683)
 
-[node name="Wheel Test" parent="." unique_id=1382356379 instance=ExtResource("6_aan6j")]
-transform = Transform3D(-3.0660843e-08, 0, -0.6820048, 0, 0.62646586, 0, 0.70143825, 0, -2.981138e-08, 3, 1.1742258, 3)
-
 [node name="Canette2" parent="." unique_id=1246472491 instance=ExtResource("4_h175a")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.852367, 1.3572153, 4.2344155)
-
-[node name="MINI_FRIGO" type="Node3D" parent="." unique_id=893953601]
-transform = Transform3D(1, 0, 0, 0, 1.260252, 0, 0, 0, 1.1941931, -2.475605, 1.5296385, -1.0984422)
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="MINI_FRIGO" unique_id=1022455308]
-libraries/ = SubResource("AnimationLibrary_x3ibt")
 
 [node name="croc_monsieur" parent="." unique_id=1787143989 instance=ExtResource("16_58uq4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.0092392, 1.2121708, 2.1560528)
 
-[node name="Node3D" parent="." unique_id=296994983 instance=ExtResource("17_kp1vv")]
-transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, -2.393245, 1.4682674, -1.4647251)
-
 [node name="poubelle" parent="." unique_id=2124133636 instance=ExtResource("7_h3nmf")]
 transform = Transform3D(0.9999762, 0, -0.0068955645, 0, 1, 0, 0.0068955645, 0, 0.9999762, -2.350637, 1.4120754, -0.5338274)
 
-[node name="Node3D2" parent="." unique_id=1203657920 instance=ExtResource("18_4w0o7")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08277607, -0.11583233, -0.6315069)
+[node name="Node3D" parent="." unique_id=1885429659 instance=ExtResource("16_gclda")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5597577, 1.4087467, -1.4414797)
 
 [connection signal="body_entered" from="Player/XROrigin3D/XRCamera3D/Area3D" to="croc_monsieur" method="_on_area_3d_body_entered"]
