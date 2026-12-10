@@ -2,24 +2,39 @@
 
 [ext_resource type="PackedScene" uid="uid://du32t1mb2kd7x" path="res://addons/godot-xr-tools/interactables/interactable_joystick.tscn" id="1_e2pnw"]
 
-[sub_resource type="BoxMesh" id="BoxMesh_w3ori"]
-size = Vector3(0.5362549, 0.21728516, 1)
-
 [sub_resource type="CylinderMesh" id="CylinderMesh_w3ori"]
 top_radius = 0.04296875
 bottom_radius = 0.04296875
 height = 1.1782227
 
-[node name="Node3D" type="Node3D" unique_id=296994983]
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_e2pnw"]
+points = PackedVector3Array(0.059858732, 0.5984508, 0.022448232, -0.052350797, -0.5984508, -0.033645548, -0.052350797, -0.5984508, 0.041153483, -0.052350797, 0.5984508, -0.033645548, 0.041153483, -0.5984508, -0.052350797, 0.022448232, -0.5984508, 0.059858732, -0.014929313, 0.5984508, 0.059858732, 0.041153483, 0.5984508, -0.052350797, 0.059858732, -0.5984508, 0.022448232, -0.052350797, 0.5984508, 0.041153483, -0.033645548, 0.5984508, -0.052350797, -0.033645548, -0.5984508, -0.052350797, 0.022448232, 0.5984508, 0.059858732, 0.059858732, -0.5984508, -0.014929313, -0.014929313, -0.5984508, 0.059858732, 0.059858732, 0.5984508, -0.014929313)
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1413759403]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.031392813, 0.062475324, 0)
-mesh = SubResource("BoxMesh_w3ori")
+[sub_resource type="BoxMesh" id="BoxMesh_w3ori"]
+size = Vector3(0.5362549, 0.21728516, 1)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_kkw7w"]
+points = PackedVector3Array(-0.25751796, -0.1086, -0.47407407, 0.27951908, 0.12155874, 0.50793654, 0.26100054, -0.1086, 0.47407407, 0.27951908, 0.12155874, -0.50793654, -0.2760365, 0.12155874, 0.50793654, -0.2760365, 0.12155874, -0.50793654, 0.26100054, -0.1086, -0.47407407, -0.25751796, -0.1086, 0.47407407)
+
+[node name="Joystick" type="Node3D" unique_id=296994983]
 
 [node name="InteractableJoystick" parent="." unique_id=1286312526 instance=ExtResource("1_e2pnw")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.023875475)
 default_on_release = true
 
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="InteractableJoystick" unique_id=1447312724]
 transform = Transform3D(1, 0, 0, 0, 0.84949595, 0.52759516, 0, -0.52759516, 0.84949595, 0, 0.50794035, -0.32684445)
 mesh = SubResource("CylinderMesh_w3ori")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractableJoystick" unique_id=707042382]
+transform = Transform3D(1, 0, 0, 0, 0.84949595, 0.52759516, 0, -0.52759516, 0.84949595, 0, 0.50794035, -0.32684445)
+shape = SubResource("ConvexPolygonShape3D_e2pnw")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=784321435]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=1413759403]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.031392813, 0.062475324, 0)
+mesh = SubResource("BoxMesh_w3ori")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=377165596]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.031392813, 0.062475324, 0)
+shape = SubResource("ConvexPolygonShape3D_kkw7w")
