@@ -190,6 +190,7 @@ func _initial_object_check() -> void:
 
 # Called when a body enters the snap zone
 func _on_snap_zone_body_entered(target: Node3D) -> void:
+	print("ok")
 	# Ignore objects already known about
 	if _object_in_grab_area.find(target) >= 0:
 		return
