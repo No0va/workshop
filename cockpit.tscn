@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://buydpydsd8dbb"]
 
 [ext_resource type="PackedScene" uid="uid://cme66uldrjl2i" path="res://addons/godot-xr-tools/interactables/interactable_area_button.tscn" id="1_dlc2r"]
+[ext_resource type="Script" uid="uid://cquqe4f1m1sw6" path="res://addons/godot-xr-tools/objects/snap_zone.gd" id="2_3hv5m"]
 [ext_resource type="PackedScene" uid="uid://b0r6edl74ddo7" path="res://addons/godot-xr-tools/interactables/interactable_slider.tscn" id="2_ch6fn"]
 [ext_resource type="PackedScene" uid="uid://bddj5m7ull6g0" path="res://addons/godot-xr-tools/interactables/interactable_handle.tscn" id="3_3hv5m"]
 [ext_resource type="PackedScene" uid="uid://c8l60rnugru40" path="res://addons/godot-xr-tools/objects/pickable.tscn" id="4_0uwqg"]
@@ -1848,6 +1849,9 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_t05jy")
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_0uwqg"]
+points = PackedVector3Array(-0.000524482, -0.00040700956, 0.00037990024, 0.00030069466, 2.611171e-05, 0.0007103175, 0.0002800133, 2.611171e-05, 0.0007103175, 0.00011495818, 0.0003149582, -0.00061031745, -0.00042137204, 0.0005006947, 0.00050387136, 0.00021816709, -0.00030389958, -0.00050702976, 3.2430602e-05, -0.0005102185, 0.00060690055, -0.0007102185, -3.563553e-05, 0.00037990024, 0.00021816709, 0.0004181671, 0.00060690055, 7.369439e-05, -0.000118163094, -0.00058963406, 0.00021816709, 0.0003149582, -0.00050702976, 0.00030069466, -0.00024195443, 0.0005864757, -0.0003388445, -0.0005102185, 0.00050387136, -0.000524482, 0.00039748574, 0.00037990024, 5.3111988e-05, 0.0005006947, 0.00060690055, 7.369439e-05, -0.00030389958, -0.00048647565, 0.00021816709, -0.00040700956, 0.00060690055, 0.00030069466, 0.000253112, 0.0005864757, -0.00042137204, -0.00036574577, 0.00050387136, 7.369439e-05, 0.0003149582, -0.00058963406, -0.0007102185, 2.611171e-05, 0.00040058364, -0.00015320693, 0.0005006947, 0.00048318796, -9.136074e-05, -0.0005102185, 0.00048318796, -0.0007102185, 2.611171e-05, 0.00037990024, -0.00042137204, 0.0005006947, 0.00046250457, -2.941559e-05, -0.0005102185, 0.00060690055, -2.941559e-05, 0.0005006947, 0.00060690055, -0.0003388445, -0.0005102185, 0.00048318796, 0.00011495818, -0.000118163094, -0.00061031745, 0.00030069466, -3.563553e-05, 0.0007103175, 0.00019748573, -0.00042769092, 0.0005864757, -0.00048321823, -0.00042769092, 0.00044182118)
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_dhbh3"]
 _surfaces = [{
@@ -4009,6 +4013,17 @@ mesh = SubResource("ArrayMesh_a0pwr")
 [node name="C_Serrure_002_HI" type="MeshInstance3D" parent="Export_Cockpit_Siege 2/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Serrure_GRP/C_Serrure_001_HI" unique_id=1319884190]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00015607942, -7.7256e-05, -0.0005737245)
 mesh = SubResource("ArrayMesh_wo0sm")
+
+[node name="XRToolsSnapZone" type="Area3D" parent="Export_Cockpit_Siege 2/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Serrure_GRP/C_Serrure_001_HI/C_Serrure_002_HI" unique_id=801388179]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.011103534, -0.010086235, 0.009009663)
+script = ExtResource("2_3hv5m")
+snap_mode = 1
+snap_require = "clef"
+metadata/_custom_type_script = "uid://cquqe4f1m1sw6"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Export_Cockpit_Siege 2/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Serrure_GRP/C_Serrure_001_HI/C_Serrure_002_HI/XRToolsSnapZone" unique_id=2040058650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.011103535, 0.010086235, -0.009009663)
+shape = SubResource("ConvexPolygonShape3D_0uwqg")
 
 [node name="C_BoiteaGant_Enigme_001_HI" type="MeshInstance3D" parent="Export_Cockpit_Siege 2/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI" unique_id=1064229878]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00863603, -0.0073750084, 0.0026564046)
