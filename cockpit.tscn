@@ -4232,7 +4232,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.012417987, 0.006895917, -0.
 mesh = SubResource("ArrayMesh_by7ds")
 
 [node name="InteractableSlider" parent="Export_Cockpit_Siege 2/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP" unique_id=121528135 instance=ExtResource("2_ch6fn")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.010966305, 0.008111311, -0.006829982)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.010994021, 0.008342388, -0.0034451014)
+slider_steps = 1.0
 default_on_release = true
 
 [node name="InteractableHandle" parent="Export_Cockpit_Siege 2/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/InteractableSlider" unique_id=1670127348 instance=ExtResource("3_3hv5m")]
