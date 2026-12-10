@@ -137,3 +137,7 @@ func _on_interactable_area_button_button_pressed(button: Variant) -> void:
 
 func button_is_presed(button: Variant) -> void:
 	print("ok3")
+
+
+func _on_button_pressed_2(button: Variant) -> void:
+	print("ok")
