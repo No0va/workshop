@@ -32,7 +32,6 @@ tracker = &"left_hand"
 [node name="LeftHand" parent="XROrigin3D/Main Gauche" unique_id=1328076700 instance=ExtResource("1_jvxg0")]
 
 [node name="FunctionPickup" parent="XROrigin3D/Main Gauche/LeftHand" unique_id=251018658 instance=ExtResource("2_mud5u")]
-grab_distance = 0.7
 
 [node name="MovementDirect" parent="XROrigin3D/Main Gauche/LeftHand" unique_id=420281609 instance=ExtResource("3_mud5u")]
 max_speed = 1.0
@@ -49,7 +48,6 @@ tracker = &"right_hand"
 [node name="RightHand" parent="XROrigin3D/Main Droite" unique_id=346751369 instance=ExtResource("3_fvocf")]
 
 [node name="FunctionPickup" parent="XROrigin3D/Main Droite/RightHand" unique_id=54031535 instance=ExtResource("2_mud5u")]
-grab_distance = 0.7
 
 [node name="MovementGrapple" parent="XROrigin3D/Main Droite/RightHand" unique_id=1379365235 instance=ExtResource("5_3pik8")]
 

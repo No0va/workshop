@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://c8l60rnugru40" path="res://addons/godot-xr-tools/objects/pickable.tscn" id="1_0f7ab"]
 [ext_resource type="PackedScene" uid="uid://ce7vysyvondf8" path="res://addons/godot-xr-tools/objects/snap_zone.tscn" id="2_6otse"]
+[ext_resource type="PackedScene" uid="uid://dh8grd7s3n8kg" path="res://addons/godot-xr-tools/objects/grab_points/grab_point_snap.tscn" id="3_63ywa"]
 
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_0f7ab"]
 points = PackedVector3Array(-0.00045396824, -0.00023809524, -0.003453968, 0.00040952378, 0.00030158728, 0.003453968, 0.00040952378, -0.00023809524, 0.003453968, 0.00040952378, 0.00030158728, -0.003453968, -0.00045396824, 0.00019365078, 0.003453968, -0.00023809524, 0.00040952378, -0.003453968, 0.00019365078, -0.00045396824, -0.003453968, -0.00023809524, -0.00045396824, 0.003453968, 0.00030158728, 0.00040952378, 0.003453968, 0.00040952378, -0.00023809524, -0.003453968, -0.00023809524, 0.00040952378, 0.003453968, 0.00019365078, -0.00045396824, 0.003453968, -0.00045396824, -0.00023809524, 0.003453968, -0.00023809524, -0.00045396824, -0.003453968, -0.00045396824, 0.00019365078, -0.003453968, 0.00030158728, 0.00040952378, -0.003453968)
@@ -1523,7 +1524,7 @@ transform = Transform3D(1.0000005, 0, 0, 0, 1.0000006, -2.842171e-14, 0, 2.84217
 transform = Transform3D(1, 0, 0, 0, 1.0000001, 2.1316282e-14, 0, -2.1316282e-14, 1.0000001, 0, 0, 0)
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_3/PickableObject" unique_id=263342623]
-transform = Transform3D(0.99999976, 0, 0, 0, 0.9999997, 4.973799e-14, 0, -4.973799e-14, 0.9999997, -0.0020519756, 0.0022698073, -0.0004965961)
+transform = Transform3D(0.99999976, 0, 0, 0, 0.9999997, 4.973799e-14, 0, -4.973799e-14, 0.9999997, -0.0020519756, 0.0022698063, 0.007501442)
 shape = SubResource("ConvexPolygonShape3D_0f7ab")
 
 [node name="Tuyau_Enigme_005" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_3/PickableObject/CollisionShape3D2" unique_id=1982193147]
@@ -1531,7 +1532,7 @@ transform = Transform3D(1, 0, 0, 0, 1, -1.4210855e-14, 0, 1.4210855e-14, 1, 0, -
 mesh = SubResource("ArrayMesh_oobat")
 
 [node name="CollisionShape3D3" type="CollisionShape3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_3/PickableObject" unique_id=149562737]
-transform = Transform3D(0.99999976, 0, 0, 0, 0.9999997, 4.973799e-14, 0, -4.973799e-14, 0.9999997, -0.0020519756, 0.0030151864, -0.0004965961)
+transform = Transform3D(0.99999976, 0, 0, 0, 0.9999997, 4.973799e-14, 0, -4.973799e-14, 0.9999997, -0.0020519756, 0.0030151857, 0.007501442)
 shape = SubResource("ConvexPolygonShape3D_tfl0x")
 
 [node name="Tuyau_Enigme_006" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_3/PickableObject/CollisionShape3D3" unique_id=170580189]
@@ -1539,7 +1540,7 @@ transform = Transform3D(1, 0, 0, 0, 1, -1.4210855e-14, 0, 1.4210855e-14, 1, 0, -
 mesh = SubResource("ArrayMesh_4hntr")
 
 [node name="CollisionShape3D4" type="CollisionShape3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_3/PickableObject" unique_id=1016319612]
-transform = Transform3D(0.99999976, 0, 0, 0, 0.9999997, 4.973799e-14, 0, -4.973799e-14, 0.9999997, -0.0020519784, 0.0026424937, 0.003583502)
+transform = Transform3D(0.99999976, 0, 0, 0, 0.9999997, 4.973799e-14, 0, -4.973799e-14, 0.9999997, -0.0020519784, 0.0026424928, 0.011581544)
 shape = SubResource("ConvexPolygonShape3D_gxdr4")
 
 [node name="Petit_Carre_003" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_3/PickableObject/CollisionShape3D4" unique_id=1504981077]
@@ -1547,7 +1548,7 @@ transform = Transform3D(1, 0, 0, 0, 1, -1.4210855e-14, 0, 1.4210855e-14, 1, 0, 0
 mesh = SubResource("ArrayMesh_saqod")
 
 [node name="CollisionShape3D5" type="CollisionShape3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_3/PickableObject" unique_id=493214144]
-transform = Transform3D(0.99999976, 0, 0, 0, 0.9999997, 4.973799e-14, 0, -4.973799e-14, 0.9999997, -0.0020519765, 0.00265165, -0.004576683)
+transform = Transform3D(0.99999976, 0, 0, 0, 0.9999997, 4.973799e-14, 0, -4.973799e-14, 0.9999997, -0.0020519765, 0.002651649, 0.0034213588)
 shape = SubResource("ConvexPolygonShape3D_wfa3j")
 
 [node name="Embout_Cable_003" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_3/PickableObject/CollisionShape3D5" unique_id=588105506]
@@ -1555,7 +1556,7 @@ transform = Transform3D(1, 0, 0, 0, 1, -1.4210855e-14, 0, 1.4210855e-14, 1, 0, -
 mesh = SubResource("ArrayMesh_ypmqi")
 
 [node name="CollisionShape3D6" type="CollisionShape3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_3/PickableObject" unique_id=734894478]
-transform = Transform3D(0.99999976, 0, 0, 0, 0.9999997, 4.973799e-14, 0, -4.973799e-14, 0.9999997, -0.0020519765, 0.0026424958, 0.003583502)
+transform = Transform3D(0.99999976, 0, 0, 0, 0.9999997, 4.973799e-14, 0, -4.973799e-14, 0.9999997, -0.0020519765, 0.0026424946, 0.011581544)
 shape = SubResource("ConvexPolygonShape3D_o0gy5")
 
 [node name="Embout_Cable_006" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_3/PickableObject/CollisionShape3D6" unique_id=1664621397]
@@ -1563,7 +1564,7 @@ transform = Transform3D(1, 0, 0, 0, 1, -1.4210855e-14, 0, 1.4210855e-14, 1, 0, 0
 mesh = SubResource("ArrayMesh_i6clt")
 
 [node name="CollisionShape3D7" type="CollisionShape3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_3/PickableObject" unique_id=1608821272]
-transform = Transform3D(0.99999976, 0, 0, 0, 0.9999997, 4.973799e-14, 0, -4.973799e-14, 0.9999997, 0, 0, 0)
+transform = Transform3D(0.99999976, 0, 0, 0, 0.9999997, 4.973799e-14, 0, -4.973799e-14, 0.9999997, 0, -9.313226e-10, 0.007998038)
 shape = SubResource("ConvexPolygonShape3D_qxxt7")
 
 [node name="Prise_003" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_3/PickableObject/CollisionShape3D7" unique_id=653885011]
@@ -1571,7 +1572,7 @@ transform = Transform3D(1, 0, 0, 0, 1, -1.4210855e-14, 0, 1.4210855e-14, 1, 0, 0
 mesh = SubResource("ArrayMesh_q4lgm")
 
 [node name="CollisionShape3D8" type="CollisionShape3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_3/PickableObject" unique_id=1800275417]
-transform = Transform3D(0.99999976, 0, 0, 0, 0.9999997, 4.973799e-14, 0, -4.973799e-14, 0.9999997, 0, 0, 0)
+transform = Transform3D(0.99999976, 0, 0, 0, 0.9999997, 4.973799e-14, 0, -4.973799e-14, 0.9999997, 0, -9.313226e-10, 0.007998038)
 shape = SubResource("ConvexPolygonShape3D_83qud")
 
 [node name="Prise_006" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_3/PickableObject/CollisionShape3D8" unique_id=700167186]
@@ -1579,110 +1580,110 @@ transform = Transform3D(1, 0, 0, 0, 1, -1.4210855e-14, 0, 1.4210855e-14, 1, 0, 0
 mesh = SubResource("ArrayMesh_f32wg")
 
 [node name="tuyau_1" type="Node3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty" unique_id=39182032]
-transform = Transform3D(1.0000002, 0, 0, 0, 1.0000002, -2.842171e-14, 0, 2.842171e-14, 1.0000002, 0, 0.021952357, 3.7252903e-09)
+transform = Transform3D(1.0000004, 0, 0, 0, 1.0000004, -2.842171e-14, 0, 2.842171e-14, 1.0000004, -0.009071023, 0.021952357, 3.7252903e-09)
 
 [node name="PickableObject" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_1" unique_id=468174774 instance=ExtResource("1_0f7ab")]
 transform = Transform3D(1, 0, 0, 0, 0.99999994, -7.1054274e-15, 0, 7.1054274e-15, 0.99999994, 0, 0, 0)
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_1/PickableObject" unique_id=1140339650]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 2.1316282e-14, 0, -2.1316282e-14, 1, 0, 0, 0)
+transform = Transform3D(0.9999998, 0, 0, 0, 0.99999994, 7.1054274e-15, 0, -7.1054274e-15, 0.99999994, 0, -1.8626451e-09, 0.007998042)
 shape = SubResource("ConvexPolygonShape3D_6otse")
 
 [node name="Prise_004" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_1/PickableObject/CollisionShape3D2" unique_id=1434785373]
 mesh = SubResource("ArrayMesh_vgv0i")
 
 [node name="CollisionShape3D3" type="CollisionShape3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_1/PickableObject" unique_id=1298654193]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 2.1316282e-14, 0, -2.1316282e-14, 1, -0.0020519765, -0.002727497, 0.003583502)
+transform = Transform3D(0.9999998, 0, 0, 0, 0.99999994, 7.1054274e-15, 0, -7.1054274e-15, 0.99999994, -0.0020519765, -0.0027274974, 0.011581548)
 shape = SubResource("ConvexPolygonShape3D_spm7t")
 
 [node name="Embout_Cable_004" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_1/PickableObject/CollisionShape3D3" unique_id=116418722]
 mesh = SubResource("ArrayMesh_2nqcn")
 
 [node name="CollisionShape3D4" type="CollisionShape3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_1/PickableObject" unique_id=1188099648]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 2.1316282e-14, 0, -2.1316282e-14, 1, -0.0020519765, -0.0027183457, -0.0045766905)
+transform = Transform3D(0.9999998, 0, 0, 0, 0.99999994, 7.1054274e-15, 0, -7.1054274e-15, 0.99999994, -0.0020519765, -0.0027183471, 0.003421355)
 shape = SubResource("ConvexPolygonShape3D_17ir8")
 
 [node name="Embout_Cable_001" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_1/PickableObject/CollisionShape3D4" unique_id=1586119476]
 mesh = SubResource("ArrayMesh_4754h")
 
 [node name="CollisionShape3D5" type="CollisionShape3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_1/PickableObject" unique_id=291927039]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 2.1316282e-14, 0, -2.1316282e-14, 1, -0.0020519784, -0.0027274988, 0.0035834983)
+transform = Transform3D(0.9999998, 0, 0, 0, 0.99999994, 7.1054274e-15, 0, -7.1054274e-15, 0.99999994, -0.0020519784, -0.0027274992, 0.01158154)
 shape = SubResource("ConvexPolygonShape3D_8ce4l")
 
 [node name="Petit_Carre_001" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_1/PickableObject/CollisionShape3D5" unique_id=2016405740]
 mesh = SubResource("ArrayMesh_qe808")
 
 [node name="CollisionShape3D6" type="CollisionShape3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_1/PickableObject" unique_id=787475662]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 2.1316282e-14, 0, -2.1316282e-14, 1, 0, 0, 0)
+transform = Transform3D(0.9999998, 0, 0, 0, 0.99999994, 7.1054274e-15, 0, -7.1054274e-15, 0.99999994, 0, -1.8626451e-09, 0.007998042)
 shape = SubResource("ConvexPolygonShape3D_mr8j1")
 
 [node name="Prise_001" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_1/PickableObject/CollisionShape3D6" unique_id=1767562529]
 mesh = SubResource("ArrayMesh_mlde8")
 
 [node name="CollisionShape3D7" type="CollisionShape3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_1/PickableObject" unique_id=342905012]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 2.1316282e-14, 0, -2.1316282e-14, 1, -0.0020519756, -0.003100187, -0.0004965961)
+transform = Transform3D(0.9999998, 0, 0, 0, 0.99999994, 7.1054274e-15, 0, -7.1054274e-15, 0.99999994, -0.0020519753, -0.0031001875, 0.0075014457)
 shape = SubResource("ConvexPolygonShape3D_7nffa")
 
 [node name="Tuyau_Enigme_001" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_1/PickableObject/CollisionShape3D7" unique_id=2059257025]
 mesh = SubResource("ArrayMesh_1oy7w")
 
 [node name="CollisionShape3D8" type="CollisionShape3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_1/PickableObject" unique_id=483106530]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 2.1316282e-14, 0, -2.1316282e-14, 1, -0.0020519756, -0.002354805, -0.0004965961)
+transform = Transform3D(0.9999998, 0, 0, 0, 0.99999994, 7.1054274e-15, 0, -7.1054274e-15, 0.99999994, -0.0020519753, -0.0023548054, 0.0075014457)
 shape = SubResource("ConvexPolygonShape3D_x02mf")
 
 [node name="Tuyau_Enigme_002" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_1/PickableObject/CollisionShape3D8" unique_id=790193035]
 mesh = SubResource("ArrayMesh_tadw7")
 
 [node name="tuyau_2" type="Node3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty" unique_id=856372651]
-transform = Transform3D(1.0000002, 0, 0, 0, 1.0000002, -2.842171e-14, 0, 2.842171e-14, 1.0000002, 0, 0.017281253, 0)
+transform = Transform3D(1.0000004, 0, 0, 0, 1.0000004, -2.842171e-14, 0, 2.842171e-14, 1.0000004, -0.011995389, 0.017281257, -3.7252903e-09)
 
 [node name="PickableObject" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_2" unique_id=1966177813 instance=ExtResource("1_0f7ab")]
 transform = Transform3D(1, 0, 0, 0, 0.99999994, -7.1054274e-15, 0, 7.1054274e-15, 0.99999994, 0, 0, 0)
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_2/PickableObject" unique_id=534119908]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 2.1316282e-14, 0, -2.1316282e-14, 1, -0.0020519765, -4.7076494e-05, -0.0045766886)
+transform = Transform3D(0.9999998, 0, 0, 0, 0.99999994, 7.1054274e-15, 0, -7.1054274e-15, 0.99999994, -0.0020519767, -4.7078356e-05, 0.003421355)
 shape = SubResource("ConvexPolygonShape3D_armo6")
 
 [node name="Embout_Cable_002" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_2/PickableObject/CollisionShape3D2" unique_id=1367460442]
 mesh = SubResource("ArrayMesh_5i58d")
 
 [node name="CollisionShape3D3" type="CollisionShape3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_2/PickableObject" unique_id=2009202099]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 2.1316282e-14, 0, -2.1316282e-14, 1, -0.0020519784, -4.7079753e-05, -0.0045766886)
+transform = Transform3D(0.9999998, 0, 0, 0, 0.99999994, 7.1054274e-15, 0, -7.1054274e-15, 0.99999994, -0.0020519786, -4.708208e-05, 0.003421355)
 shape = SubResource("ConvexPolygonShape3D_wfdfc")
 
 [node name="Petit_Carre_002" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_2/PickableObject/CollisionShape3D3" unique_id=1505277894]
 mesh = SubResource("ArrayMesh_i18n3")
 
 [node name="CollisionShape3D4" type="CollisionShape3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_2/PickableObject" unique_id=1445566155]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 2.1316282e-14, 0, -2.1316282e-14, 1, 0, 0, 0)
+transform = Transform3D(0.9999998, 0, 0, 0, 0.99999994, 7.1054274e-15, 0, -7.1054274e-15, 0.99999994, 0, -9.313226e-10, 0.0079980455)
 shape = SubResource("ConvexPolygonShape3D_x34ln")
 
 [node name="Prise_002" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_2/PickableObject/CollisionShape3D4" unique_id=53015515]
 mesh = SubResource("ArrayMesh_lb18q")
 
 [node name="CollisionShape3D5" type="CollisionShape3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_2/PickableObject" unique_id=1845630856]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 2.1316282e-14, 0, -2.1316282e-14, 1, 0, 0, 0)
+transform = Transform3D(0.9999998, 0, 0, 0, 0.99999994, 7.1054274e-15, 0, -7.1054274e-15, 0.99999994, 0, -9.313226e-10, 0.0079980455)
 shape = SubResource("ConvexPolygonShape3D_qxqmp")
 
 [node name="Prise_005" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_2/PickableObject/CollisionShape3D5" unique_id=200094585]
 mesh = SubResource("ArrayMesh_k8u5m")
 
 [node name="CollisionShape3D6" type="CollisionShape3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_2/PickableObject" unique_id=498700529]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 2.1316282e-14, 0, -2.1316282e-14, 1, -0.0020519765, -2.8769486e-05, 0.003583502)
+transform = Transform3D(0.9999998, 0, 0, 0, 0.99999994, 7.1054274e-15, 0, -7.1054274e-15, 0.99999994, -0.0020519767, -2.8771348e-05, 0.011581544)
 shape = SubResource("ConvexPolygonShape3D_4a7yt")
 
 [node name="Embout_Cable_005" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_2/PickableObject/CollisionShape3D6" unique_id=585804288]
 mesh = SubResource("ArrayMesh_5emmj")
 
 [node name="CollisionShape3D7" type="CollisionShape3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_2/PickableObject" unique_id=1610971412]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 2.1316282e-14, 0, -2.1316282e-14, 1, -0.0020519756, -0.00040146057, -0.0004965961)
+transform = Transform3D(0.9999998, 0, 0, 0, 0.99999994, 7.1054274e-15, 0, -7.1054274e-15, 0.99999994, -0.0020519756, -0.00040146243, 0.0075014494)
 shape = SubResource("ConvexPolygonShape3D_cc7e6")
 
 [node name="Tuyau_Enigme_003" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_2/PickableObject/CollisionShape3D7" unique_id=1885254585]
 mesh = SubResource("ArrayMesh_o35kx")
 
 [node name="CollisionShape3D8" type="CollisionShape3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_2/PickableObject" unique_id=1673333611]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 2.1316282e-14, 0, -2.1316282e-14, 1, -0.0020519756, 0.00034391973, -0.0004965961)
+transform = Transform3D(0.9999998, 0, 0, 0, 0.99999994, 7.1054274e-15, 0, -7.1054274e-15, 0.99999994, -0.0020519756, 0.0003439188, 0.0075014494)
 shape = SubResource("ConvexPolygonShape3D_7qf6h")
 
 [node name="Tuyau_Enigme_004" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_2/PickableObject/CollisionShape3D8" unique_id=976464851]
@@ -1771,16 +1772,34 @@ transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, -1.4210855e-14, 0, 1.4210
 mesh = SubResource("ArrayMesh_3a5p7")
 
 [node name="SnapZone" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor/Support_Ondule_Haut" unique_id=1681020606 instance=ExtResource("2_6otse")]
-transform = Transform3D(1, 0, 0, 0, 0.9999998, -1.1368684e-13, 0, 1.1368684e-13, 0.9999998, -0.0041780756, 0.0027190538, 0.004044816)
+transform = Transform3D(1, 0, 0, 0, 0.9999998, -1.2789769e-13, 0, 1.2789769e-13, 0.9999998, -0.0041780756, 0.0027190545, -0.0017512403)
 grab_distance = 0.001
+initial_object = NodePath("../../../tuyau_1")
+
+[node name="GrabPointSnap" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor/Support_Ondule_Haut/SnapZone" unique_id=250057833 instance=ExtResource("3_63ywa")]
+transform = Transform3D(1, 0, 0, 0, 1.0000005, -2.1316282e-14, 0, 2.1316282e-14, 1.0000005, 0, 0, -0.00012712926)
+visible = true
+gizmo_extents = 0.0
 
 [node name="SnapZone2" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor/Support_Ondule_Haut" unique_id=1209891792 instance=ExtResource("2_6otse")]
-transform = Transform3D(1, 0, 0, 0, 1.0000005, -1.9184654e-13, 0, 1.9184654e-13, 1.0000005, -0.0038802484, -3.559375e-05, 0.004101604)
+transform = Transform3D(1, 0, 0, 0, 1.0000005, -2.060574e-13, 0, 2.060574e-13, 1.0000005, -0.0038802489, -3.559282e-05, -0.0018003508)
 grab_distance = 0.001
+initial_object = NodePath("../../../tuyau_2")
 
-[node name="SnapZone2" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor/Support_Ondule_Haut/SnapZone2" unique_id=1401146573 instance=ExtResource("2_6otse")]
-transform = Transform3D(0.9999996, 0, 0, 0, 1.0000004, -1.7763568e-13, 0, 1.7763568e-13, 1.0000004, 7.3257834e-06, -0.0027049216, 3.8146973e-05)
+[node name="GrabPointSnap" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor/Support_Ondule_Haut/SnapZone2" unique_id=651047325 instance=ExtResource("3_63ywa")]
+transform = Transform3D(0.9999996, 0, 0, 0, 0.9999998, 2.1316282e-14, 0, -2.1316282e-14, 0.9999998, 2.6883092e-05, 0, -0.0001364015)
+visible = true
+gizmo_extents = 0.0
+
+[node name="SnapZone3" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor/Support_Ondule_Haut" unique_id=1401146573 instance=ExtResource("2_6otse")]
+transform = Transform3D(0.99999964, 0, 0, 0, 1.0000008, -3.9790393e-13, 0, 3.9790393e-13, 1.0000008, -0.0038729236, -0.0027405159, -0.0017317645)
 grab_distance = 0.001
+initial_object = NodePath("../../../tuyau_3")
+
+[node name="GrabPointSnap" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor/Support_Ondule_Haut/SnapZone3" unique_id=267470217 instance=ExtResource("3_63ywa")]
+transform = Transform3D(1, 0, 0, 0, 0.9999998, -5.684342e-14, 0, 5.684342e-14, 0.9999998, 0.0015564943, 0, -0.00023568422)
+visible = true
+gizmo_extents = 0.0
 
 [node name="Tuyau_Fond" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor" unique_id=1175429211]
 transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, -1.4210855e-14, 0, 1.4210855e-14, 1.0000001, 0, -9.313226e-10, 0)
