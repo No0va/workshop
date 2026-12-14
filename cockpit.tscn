@@ -3954,8 +3954,8 @@ button = NodePath("..")
 transform = Transform3D(1, 0, 0, 0, -0.78604627, 0.61816746, 0, -0.61816746, -0.78604627, -4.7194771e-07, -0.000100911595, -6.968551e-05)
 shape = SubResource("CylinderShape3D_1jp4n")
 
-[node name="texte_vaiseau" type="Label3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Boutons_GRP/bouton_mois" unique_id=615876758]
-transform = Transform3D(0.24599998, 0, 0, 0, 0.14798307, 0.1448296, 0, -0.16414018, 0.1305733, 0.0004309318, 0.00131734, -0.0015832937)
+[node name="texte_vaiseau" type="Label3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Boutons_GRP" unique_id=615876758]
+transform = Transform3D(0.24599998, 0, 0, 0, 0.14798307, 0.1448296, 0, -0.16414018, 0.1305733, -0.0049093035, 0.016757337, -0.008768039)
 pixel_size = 0.0001
 text = "test"
 uppercase = true
