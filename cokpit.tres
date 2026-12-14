@@ -1,0 +1,23 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://m32uiiw81dit"]
+
+[ext_resource type="Texture2D" uid="uid://cfqd0ufkgfe75" path="res://texture/MTL_Commande_Base_color_ACES - ACEScg.exr" id="1_gysva"]
+[ext_resource type="Texture2D" uid="uid://ersd37g2pmuq" path="res://texture/MTL_Commande_Height_Utility - Raw.exr" id="2_mwphq"]
+[ext_resource type="Texture2D" uid="uid://c6omovkhnvare" path="res://texture/MTL_Commande_Metallic_Utility - Raw.exr" id="3_5vjf4"]
+[ext_resource type="Texture2D" uid="uid://di6maqhivpovy" path="res://texture/MTL_Commande_Normal_OpenGL_Utility - Raw.exr" id="4_bdeil"]
+[ext_resource type="Texture2D" uid="uid://dhde7ckflhfk7" path="res://texture/MTL_Commande_Roughness_Utility - Raw.exr" id="5_1q8p3"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_dpumj"]
+load_path = "res://.godot/imported/Export_commande_MTL_Commande_Emissive_ACES - ACEScg.1001.exr-86609a99a2e2f8d4030f160ebdf5b9a2.bptc.ctex"
+
+[resource]
+albedo_texture = ExtResource("1_gysva")
+metallic = 1.0
+metallic_texture = ExtResource("3_5vjf4")
+roughness_texture = ExtResource("5_1q8p3")
+emission_enabled = true
+emission_texture = SubResource("CompressedTexture2D_dpumj")
+normal_enabled = true
+normal_texture = ExtResource("4_bdeil")
+heightmap_texture = ExtResource("2_mwphq")
+uv1_scale = Vector3(1, -1, 1)
+uv1_offset = Vector3(0, 1, 0)

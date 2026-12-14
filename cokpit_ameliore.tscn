@@ -1,5 +1,6 @@
 [gd_scene format=4 uid="uid://4mmkeu6fwq6e"]
 
+[ext_resource type="Material" uid="uid://m32uiiw81dit" path="res://cokpit.tres" id="1_excgc"]
 [ext_resource type="PackedScene" uid="uid://cme66uldrjl2i" path="res://addons/godot-xr-tools/interactables/interactable_area_button.tscn" id="1_hwb4t"]
 [ext_resource type="PackedScene" uid="uid://c8l60rnugru40" path="res://addons/godot-xr-tools/objects/pickable.tscn" id="2_excgc"]
 
@@ -3785,7 +3786,8 @@ transform = Transform3D(100, 0, 0, 0, 100, 0, 0, 0, 100, 0, 0, 0)
 [node name="C_TableaudeBord_GRP" type="Node3D" parent="Maureen_WSVR_Cockpit_Siege_Cle_Texture_1/GEO/C_Consoledecommande_GRP" unique_id=1598559087]
 
 [node name="C_TableaudeBord_HI" type="MeshInstance3D" parent="Maureen_WSVR_Cockpit_Siege_Cle_Texture_1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP" unique_id=856548832]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0033542654, 0.016282523, -0.010348103)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0033542658, 0.016282523, -0.010348103)
+material_override = ExtResource("1_excgc")
 mesh = SubResource("ArrayMesh_4mklk")
 
 [node name="C_Ecrans_GRP" type="Node3D" parent="Maureen_WSVR_Cockpit_Siege_Cle_Texture_1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI" unique_id=916406277]
@@ -4058,6 +4060,7 @@ mesh = SubResource("ArrayMesh_m6lh3")
 
 [node name="C_SupportEcran_002_HI" type="MeshInstance3D" parent="Maureen_WSVR_Cockpit_Siege_Cle_Texture_1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/C_SupportEcran_GRP" unique_id=491620301]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.017312288, 0.015405922, -0.0021559352)
+material_override = ExtResource("1_excgc")
 mesh = SubResource("ArrayMesh_m8t6l")
 
 [node name="C_SupportEcran_001_HI" type="MeshInstance3D" parent="Maureen_WSVR_Cockpit_Siege_Cle_Texture_1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/C_SupportEcran_GRP" unique_id=1268718296]
@@ -4198,6 +4201,8 @@ shape = SubResource("CylinderShape3D_3cgxv")
 [node name="R_Bouton_003_HI" type="MeshInstance3D" parent="Maureen_WSVR_Cockpit_Siege_Cle_Texture_1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP" unique_id=489151527]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.01306637, 0.0072048088, -0.0057334043)
 mesh = SubResource("ArrayMesh_8s4fp")
+
+[node name="InteractableAreaButton" parent="Maureen_WSVR_Cockpit_Siege_Cle_Texture_1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/R_Bouton_003_HI" unique_id=937171502 instance=ExtResource("1_hwb4t")]
 
 [node name="R_Bouton_004_HI" type="MeshInstance3D" parent="Maureen_WSVR_Cockpit_Siege_Cle_Texture_1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP" unique_id=1351636116]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0136226015, 0.0072048088, -0.0057334043)
