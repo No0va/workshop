@@ -223,6 +223,35 @@ mesh = SubResource("ArrayMesh_uff5n")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Poubelle/reacteur/StaticBody3D" unique_id=992150775]
 shape = SubResource("ConvexPolygonShape3D_xsqg1")
 
+[node name="Poubelle2" type="MeshInstance3D" parent="." unique_id=1753060734]
+transform = Transform3D(16.078814, 0, 0, 0, 47.99073, 0, 0, 0, 47.99073, 0.0027824184, 0.28522384, 0.019558186)
+mesh = SubResource("ArrayMesh_byguo")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Poubelle2" unique_id=1058024230]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 9.313226e-10, 0, -2.910383e-10)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Poubelle2/StaticBody3D" unique_id=337112317]
+transform = Transform3D(1, 0, 0, 0, 1.0000001, 0, 0, 0, 1.0000001, -9.313226e-10, 0, 3.2014214e-10)
+shape = SubResource("ConvexPolygonShape3D_mcs3b")
+
+[node name="reacteur1" type="MeshInstance3D" parent="Poubelle2" unique_id=1456012843]
+transform = Transform3D(-0.7847494, 0, -5.889847e-16, 0, 0.57099503, 0, 2.657197e-16, 0, -0.19525607, -0.00019746274, -0.0030768523, 0.005931272)
+mesh = SubResource("ArrayMesh_6w14m")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Poubelle2/reacteur1" unique_id=248006223]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Poubelle2/reacteur1/StaticBody3D" unique_id=711023545]
+shape = SubResource("ConvexPolygonShape3D_i32yr")
+
+[node name="reacteur" type="MeshInstance3D" parent="Poubelle2" unique_id=75052180]
+transform = Transform3D(0.7847494, 0, 0, 0, 0.57099503, 0, 0, 0, 0.19525607, -0.00019746367, -0.0030768523, -0.0059751635)
+mesh = SubResource("ArrayMesh_uff5n")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Poubelle2/reacteur" unique_id=2110085847]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Poubelle2/reacteur/StaticBody3D" unique_id=1546332315]
+shape = SubResource("ConvexPolygonShape3D_xsqg1")
+
 [node name="ouverture" type="MeshInstance3D" parent="." unique_id=1758720303]
 transform = Transform3D(1, 0, 0, 0, 31.266157, 0, 0, 0, 37.87205, 0.08817956, 0.2504182, 0.020122414)
 mesh = SubResource("ArrayMesh_oty04")
