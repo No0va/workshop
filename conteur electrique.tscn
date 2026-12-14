@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://bkwwaq3o6gdch"]
 
 [ext_resource type="PackedScene" uid="uid://c8l60rnugru40" path="res://addons/godot-xr-tools/objects/pickable.tscn" id="1_0f7ab"]
+[ext_resource type="PackedScene" uid="uid://ce7vysyvondf8" path="res://addons/godot-xr-tools/objects/snap_zone.tscn" id="2_6otse"]
 
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_0f7ab"]
 points = PackedVector3Array(-0.00045396824, -0.00023809524, -0.003453968, 0.00040952378, 0.00030158728, 0.003453968, 0.00040952378, -0.00023809524, 0.003453968, 0.00040952378, 0.00030158728, -0.003453968, -0.00045396824, 0.00019365078, 0.003453968, -0.00023809524, 0.00040952378, -0.003453968, 0.00019365078, -0.00045396824, -0.003453968, -0.00023809524, -0.00045396824, 0.003453968, 0.00030158728, 0.00040952378, 0.003453968, 0.00040952378, -0.00023809524, -0.003453968, -0.00023809524, 0.00040952378, 0.003453968, 0.00019365078, -0.00045396824, 0.003453968, -0.00045396824, -0.00023809524, 0.003453968, -0.00023809524, -0.00045396824, -0.003453968, -0.00045396824, 0.00019365078, -0.003453968, 0.00030158728, 0.00040952378, -0.003453968)
@@ -1200,6 +1201,9 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_rwoob")
 
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_kdxfp"]
+points = PackedVector3Array(-0.0024705124, 0.003174106, -0.004947619, -0.005263492, -0.0040634917, -0.0059634917, -0.005135725, -0.0040634917, -0.0059634917, -0.005263492, 0.0040634917, -0.0059634917, -0.00018512108, 0.0040634917, -0.0052016866, -0.004881682, -0.0040634917, -0.004947619, -0.00018512108, -0.0040634917, -0.005074603, -0.004881682, 0.0040634917, -0.004947619, -0.0043740934, -0.0030476188, -0.0059634917, -0.00018512108, -0.0040634917, -0.0052016866, -0.0043740934, 0.003174106, -0.0059634917, -0.00018512108, 0.0040634917, -0.005074603, -0.0024705124, -0.0030476188, -0.004947619, -0.005263492, 0.0040634917, -0.005709424, -0.0050089518, -0.0040634917, -0.005074603, -0.005263492, -0.0040634917, -0.005709424, -0.0050089518, 0.0040634917, -0.005074603, -0.005135725, 0.0040634917, -0.0059634917, -0.0042468235, -0.0040634917, -0.004947619, -0.0042468235, 0.0040634917, -0.004947619, -0.0045008664, 0.0034278752, -0.0059634917, -0.0045008664, -0.0033013881, -0.0059634917, -0.002724058, -0.0033013881, -0.004947619, -0.0025972852, 0.0033013881, -0.004947619, -0.0031043766, 0.0035551577, -0.004947619)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_np6q1"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_hqtge"]
@@ -1513,7 +1517,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.047298312, 0, -0.058743715
 transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, 1.1899437, 3.4559977, 0.6385248)
 
 [node name="tuyau_3" type="Node3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty" unique_id=352999696]
-transform = Transform3D(1.0000002, 0, 0, 0, 1.0000002, -2.842171e-14, 0, 2.842171e-14, 1.0000002, 0, 0, 0)
+transform = Transform3D(1.0000005, 0, 0, 0, 1.0000006, -2.842171e-14, 0, 2.842171e-14, 1.0000006, -0.010213952, 0.007901464, 0)
 
 [node name="PickableObject" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_3" unique_id=1157082105 instance=ExtResource("1_0f7ab")]
 transform = Transform3D(1, 0, 0, 0, 1.0000001, 2.1316282e-14, 0, -2.1316282e-14, 1.0000001, 0, 0, 0)
@@ -1575,7 +1579,7 @@ transform = Transform3D(1, 0, 0, 0, 1, -1.4210855e-14, 0, 1.4210855e-14, 1, 0, 0
 mesh = SubResource("ArrayMesh_f32wg")
 
 [node name="tuyau_1" type="Node3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty" unique_id=39182032]
-transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, -1.4210855e-14, 0, 1.4210855e-14, 1.0000001, 0, 0, 0)
+transform = Transform3D(1.0000002, 0, 0, 0, 1.0000002, -2.842171e-14, 0, 2.842171e-14, 1.0000002, 0, 0.021952357, 3.7252903e-09)
 
 [node name="PickableObject" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_1" unique_id=468174774 instance=ExtResource("1_0f7ab")]
 transform = Transform3D(1, 0, 0, 0, 0.99999994, -7.1054274e-15, 0, 7.1054274e-15, 0.99999994, 0, 0, 0)
@@ -1630,7 +1634,7 @@ shape = SubResource("ConvexPolygonShape3D_x02mf")
 mesh = SubResource("ArrayMesh_tadw7")
 
 [node name="tuyau_2" type="Node3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty" unique_id=856372651]
-transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, -1.4210855e-14, 0, 1.4210855e-14, 1.0000001, 0, 0, 0)
+transform = Transform3D(1.0000002, 0, 0, 0, 1.0000002, -2.842171e-14, 0, 2.842171e-14, 1.0000002, 0, 0.017281253, 0)
 
 [node name="PickableObject" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_2" unique_id=1966177813 instance=ExtResource("1_0f7ab")]
 transform = Transform3D(1, 0, 0, 0, 0.99999994, -7.1054274e-15, 0, 7.1054274e-15, 0.99999994, 0, 0, 0)
@@ -1756,9 +1760,27 @@ mesh = SubResource("ArrayMesh_31vuj")
 transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, -1.4210855e-14, 0, 1.4210855e-14, 1.0000001, 0, 0, 0)
 mesh = SubResource("ArrayMesh_6d74n")
 
+[node name="StaticBody3D" type="StaticBody3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor/Support_Ondule_Bas" unique_id=1503033650]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor/Support_Ondule_Bas/StaticBody3D" unique_id=224386422]
+transform = Transform3D(1, 0, 0, 0, 0.99999994, -7.1054274e-15, 0, 7.1054274e-15, 0.99999994, 0, 0, 0)
+shape = SubResource("ConvexPolygonShape3D_kdxfp")
+
 [node name="Support_Ondule_Haut" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor" unique_id=601258566]
 transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, -1.4210855e-14, 0, 1.4210855e-14, 1.0000001, 0, 0, 0)
 mesh = SubResource("ArrayMesh_3a5p7")
+
+[node name="SnapZone" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor/Support_Ondule_Haut" unique_id=1681020606 instance=ExtResource("2_6otse")]
+transform = Transform3D(1, 0, 0, 0, 0.9999998, -1.1368684e-13, 0, 1.1368684e-13, 0.9999998, -0.0041780756, 0.0027190538, 0.004044816)
+grab_distance = 0.001
+
+[node name="SnapZone2" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor/Support_Ondule_Haut" unique_id=1209891792 instance=ExtResource("2_6otse")]
+transform = Transform3D(1, 0, 0, 0, 1.0000005, -1.9184654e-13, 0, 1.9184654e-13, 1.0000005, -0.0038802484, -3.559375e-05, 0.004101604)
+grab_distance = 0.001
+
+[node name="SnapZone2" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor/Support_Ondule_Haut/SnapZone2" unique_id=1401146573 instance=ExtResource("2_6otse")]
+transform = Transform3D(0.9999996, 0, 0, 0, 1.0000004, -1.7763568e-13, 0, 1.7763568e-13, 1.0000004, 7.3257834e-06, -0.0027049216, 3.8146973e-05)
+grab_distance = 0.001
 
 [node name="Tuyau_Fond" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor" unique_id=1175429211]
 transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, -1.4210855e-14, 0, 1.4210855e-14, 1.0000001, 0, -9.313226e-10, 0)
