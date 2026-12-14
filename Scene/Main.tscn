@@ -17,7 +17,7 @@
 [ext_resource type="PackedScene" uid="uid://543xymrb8l8h" path="res://croc_monsieur.tscn" id="16_58uq4"]
 [ext_resource type="PackedScene" uid="uid://dwuh8qa1whsry" path="res://joysitck.tscn" id="17_kp1vv"]
 [ext_resource type="PackedScene" uid="uid://bkwwaq3o6gdch" path="res://conteur electrique.tscn" id="18_4w0o7"]
-[ext_resource type="PackedScene" uid="uid://buydpydsd8dbb" path="res://cockpit.tscn" id="18_hmjy8"]
+[ext_resource type="PackedScene" uid="uid://4mmkeu6fwq6e" path="res://cokpit_ameliore.tscn" id="18_hmjy8"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_djkur"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -1660,7 +1660,7 @@ shape = SubResource("ConvexPolygonShape3D_uuoxe")
 transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, 0, 0, 0)
 mesh = SubResource("ArrayMesh_sl36n")
 
-[node name="Node3D3" parent="." unique_id=1089910849 instance=ExtResource("18_hmjy8")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45102978, -0.36827624, -5.3745546)
+[node name="Node3D3" parent="." unique_id=1909006778 instance=ExtResource("18_hmjy8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1579715, -0.36353353, -5.296362)
 
 [connection signal="body_entered" from="Player/XROrigin3D/XRCamera3D/Area3D" to="croc_monsieur" method="_on_area_3d_body_entered"]

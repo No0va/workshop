@@ -50,6 +50,7 @@ enum SnapMode {
 ## Initial object in snap zone
 @export var initial_object : NodePath
 
+@export var cConteur : int = 0
 
 # Public fields
 var closest_object : Node3D = null
@@ -190,7 +191,11 @@ func _initial_object_check() -> void:
 
 # Called when a body enters the snap zone
 func _on_snap_zone_body_entered(target: Node3D) -> void:
-	print("ok")
+	cConteur = cConteur + 1
+	
+	if cConteur == 3:
+		print("nique ta grand mère")
+		
 	# Ignore objects already known about
 	if _object_in_grab_area.find(target) >= 0:
 		return

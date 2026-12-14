@@ -1697,16 +1697,19 @@ mesh = SubResource("ArrayMesh_3a5p7")
 transform = Transform3D(1, 0, 0, 0, 0.9999998, -1.7763568e-13, 0, 1.7763568e-13, 0.9999998, -0.0026953705, 0.002603774, -0.00038846582)
 monitorable = false
 grab_distance = 0.001
+cConteur = null
 
 [node name="SnapZone2" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor/Support_Ondule_Haut" unique_id=345854949 instance=ExtResource("2_6otse")]
 transform = Transform3D(1, 0, 0, 0, 0.9999998, -3.907985e-13, 0, 3.907985e-13, 0.9999998, -0.002676405, 8.335104e-05, -0.0010744669)
 monitorable = false
 grab_distance = 0.001
+cConteur = null
 
 [node name="SnapZone3" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor/Support_Ondule_Haut" unique_id=1587947236 instance=ExtResource("2_6otse")]
 transform = Transform3D(1, 0, 0, 0, 0.9999998, -2.2026825e-13, 0, 2.2026825e-13, 0.9999998, -0.0035271384, -0.002340036, -0.0006976351)
 monitorable = false
 grab_distance = 0.001
+cConteur = null
 
 [node name="Tuyau_Fond" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor" unique_id=1175429211]
 transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, -1.4210855e-14, 0, 1.4210855e-14, 1.0000001, 0, -9.313226e-10, 0)
