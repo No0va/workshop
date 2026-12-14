@@ -1579,6 +1579,9 @@ shape = SubResource("ConvexPolygonShape3D_83qud")
 transform = Transform3D(1, 0, 0, 0, 1, -1.4210855e-14, 0, 1.4210855e-14, 1, 0, 0, 0)
 mesh = SubResource("ArrayMesh_f32wg")
 
+[node name="GrabPointSnap" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_3/PickableObject" unique_id=327990544 instance=ExtResource("3_63ywa")]
+transform = Transform3D(0.9999998, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0032615094, 0.0072810017)
+
 [node name="tuyau_1" type="Node3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty" unique_id=39182032]
 transform = Transform3D(1.0000004, 0, 0, 0, 1.0000004, -2.842171e-14, 0, 2.842171e-14, 1.0000004, -0.009071023, 0.021952357, 3.7252903e-09)
 
@@ -1634,6 +1637,9 @@ shape = SubResource("ConvexPolygonShape3D_x02mf")
 [node name="Tuyau_Enigme_002" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_1/PickableObject/CollisionShape3D8" unique_id=790193035]
 mesh = SubResource("ArrayMesh_tadw7")
 
+[node name="GrabPointSnap" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_1/PickableObject" unique_id=740080489 instance=ExtResource("3_63ywa")]
+transform = Transform3D(1, 0, 0, 0, 0.99999964, -2.842171e-14, 0, 2.842171e-14, 0.99999964, -0.0019945744, -0.0027692625, 0.007652849)
+
 [node name="tuyau_2" type="Node3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty" unique_id=856372651]
 transform = Transform3D(1.0000004, 0, 0, 0, 1.0000004, -2.842171e-14, 0, 2.842171e-14, 1.0000004, -0.011995389, 0.017281257, -3.7252903e-09)
 
@@ -1688,6 +1694,9 @@ shape = SubResource("ConvexPolygonShape3D_7qf6h")
 
 [node name="Tuyau_Enigme_004" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_2/PickableObject/CollisionShape3D8" unique_id=976464851]
 mesh = SubResource("ArrayMesh_fepub")
+
+[node name="GrabPointSnap" parent="Disjoncteur_Electrique/Disjoncteur_Empty/tuyau_2/PickableObject" unique_id=1454004965 instance=ExtResource("3_63ywa")]
+transform = Transform3D(1, 0, 0, 0, 0.9999995, -2.842171e-14, 0, 2.842171e-14, 0.9999995, -0.001983574, 0.00013308041, 0.0070989244)
 
 [node name="Boite" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty" unique_id=1430847024]
 mesh = SubResource("ArrayMesh_pkw4v")
@@ -1774,32 +1783,23 @@ mesh = SubResource("ArrayMesh_3a5p7")
 [node name="SnapZone" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor/Support_Ondule_Haut" unique_id=1681020606 instance=ExtResource("2_6otse")]
 transform = Transform3D(1, 0, 0, 0, 0.9999998, -1.2789769e-13, 0, 1.2789769e-13, 0.9999998, -0.0041780756, 0.0027190545, -0.0017512403)
 grab_distance = 0.001
+snap_require = "tuyau"
+grab_require = "tuyau"
 initial_object = NodePath("../../../tuyau_1")
-
-[node name="GrabPointSnap" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor/Support_Ondule_Haut/SnapZone" unique_id=250057833 instance=ExtResource("3_63ywa")]
-transform = Transform3D(1, 0, 0, 0, 1.0000005, -2.1316282e-14, 0, 2.1316282e-14, 1.0000005, 0, 0, -0.00012712926)
-visible = true
-gizmo_extents = 0.0
 
 [node name="SnapZone2" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor/Support_Ondule_Haut" unique_id=1209891792 instance=ExtResource("2_6otse")]
 transform = Transform3D(1, 0, 0, 0, 1.0000005, -2.060574e-13, 0, 2.060574e-13, 1.0000005, -0.0038802489, -3.559282e-05, -0.0018003508)
 grab_distance = 0.001
+snap_require = "tuyau"
+grab_require = "tuyau"
 initial_object = NodePath("../../../tuyau_2")
-
-[node name="GrabPointSnap" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor/Support_Ondule_Haut/SnapZone2" unique_id=651047325 instance=ExtResource("3_63ywa")]
-transform = Transform3D(0.9999996, 0, 0, 0, 0.9999998, 2.1316282e-14, 0, -2.1316282e-14, 0.9999998, 2.6883092e-05, 0, -0.0001364015)
-visible = true
-gizmo_extents = 0.0
 
 [node name="SnapZone3" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor/Support_Ondule_Haut" unique_id=1401146573 instance=ExtResource("2_6otse")]
 transform = Transform3D(0.99999964, 0, 0, 0, 1.0000008, -3.9790393e-13, 0, 3.9790393e-13, 1.0000008, -0.0038729236, -0.0027405159, -0.0017317645)
 grab_distance = 0.001
+snap_require = "tuyau"
+grab_require = "tuyau"
 initial_object = NodePath("../../../tuyau_3")
-
-[node name="GrabPointSnap" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor/Support_Ondule_Haut/SnapZone3" unique_id=267470217 instance=ExtResource("3_63ywa")]
-transform = Transform3D(1, 0, 0, 0, 0.9999998, -5.684342e-14, 0, 5.684342e-14, 0.9999998, 0.0015564943, 0, -0.00023568422)
-visible = true
-gizmo_extents = 0.0
 
 [node name="Tuyau_Fond" type="MeshInstance3D" parent="Disjoncteur_Electrique/Disjoncteur_Empty/decor" unique_id=1175429211]
 transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, -1.4210855e-14, 0, 1.4210855e-14, 1.0000001, 0, -9.313226e-10, 0)
