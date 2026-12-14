@@ -1,5 +1,6 @@
 [gd_scene format=4 uid="uid://buydpydsd8dbb"]
 
+[ext_resource type="Script" uid="uid://ciimnro6j3hb6" path="res://ecran_donne.gd" id="1_ch6fn"]
 [ext_resource type="PackedScene" uid="uid://cme66uldrjl2i" path="res://addons/godot-xr-tools/interactables/interactable_area_button.tscn" id="1_dlc2r"]
 [ext_resource type="PackedScene" uid="uid://ce7vysyvondf8" path="res://addons/godot-xr-tools/objects/snap_zone.tscn" id="2_1jp4n"]
 [ext_resource type="PackedScene" uid="uid://c8l60rnugru40" path="res://addons/godot-xr-tools/objects/pickable.tscn" id="4_0uwqg"]
@@ -2997,9 +2998,6 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_rnc0k")
 
-[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_1jp4n"]
-data = PackedVector3Array(0.0002, 0.0001, 0.0002, -0.0002, 0.0001, 0.0002, -0.0002, 0.0002, 0.0002, -0.0002, 0.0002, 0.0002, 0.0002, 0.0002, 0.0002, 0.0002, 0.0001, 0.0002, 0.0002, 0.0001, -0.0002, 0.0002, 0.0001, 0.0002, 0.0002, 0.0002, 0.0002, 0.0002, 0.0002, 0.0002, 0.0002, 0.0002, -0.0002, 0.0002, 0.0001, -0.0002, 0.0002, 0.0002, -0.0002, 0.0002, 0.0002, 0.0002, -0.0002, 0.0002, 0.0002, -0.0002, 0.0002, 0.0002, -0.0002, 0.0002, -0.0002, 0.0002, 0.0002, -0.0002, 0.0002, 0.0001, -0.0002, 0.0002, 0.0002, -0.0002, -0.0002, 0.0002, -0.0002, -0.0002, 0.0002, -0.0002, -0.0002, 0.0001, -0.0002, 0.0002, 0.0001, -0.0002, -0.0002, 0.0002, -0.0002, -0.0002, 0.0002, 0.0002, -0.0002, 0.0001, 0.0002, -0.0002, 0.0001, 0.0002, -0.0002, 0.0001, -0.0002, -0.0002, 0.0002, -0.0002, 0.0002, 0.0001, 0.0002, 0.00029999999, 0.0001, 0.00029999999, -0.00029999999, 0.0001, 0.00029999999, -0.00029999999, 0.0001, 0.00029999999, -0.0002, 0.0001, 0.0002, 0.0002, 0.0001, 0.0002, -0.00029999999, -0.0002, 0.00029999999, -0.00029999999, 0.0001, 0.00029999999, 0.00029999999, 0.0001, 0.00029999999, 0.00029999999, 0.0001, 0.00029999999, 0.00029999999, -0.0002, 0.00029999999, -0.00029999999, -0.0002, 0.00029999999, 0.00029999999, -0.0002, -0.00029999999, 0.00029999999, 0.0001, -0.00029999999, -0.00029999999, 0.0001, -0.00029999999, -0.00029999999, 0.0001, -0.00029999999, -0.00029999999, -0.0002, -0.00029999999, 0.00029999999, -0.0002, -0.00029999999, -0.00029999999, 0.0001, -0.00029999999, 0.00029999999, 0.0001, -0.00029999999, 0.0002, 0.0001, -0.0002, 0.0002, 0.0001, -0.0002, -0.0002, 0.0001, -0.0002, -0.00029999999, 0.0001, -0.00029999999, 0.00029999999, 0.0001, -0.00029999999, 0.00029999999, -0.0002, -0.00029999999, 0.00029999999, -0.0002, 0.00029999999, 0.00029999999, -0.0002, 0.00029999999, 0.00029999999, 0.0001, 0.00029999999, 0.00029999999, 0.0001, -0.00029999999, 0.0002, 0.0001, -0.0002, 0.00029999999, 0.0001, -0.00029999999, 0.00029999999, 0.0001, 0.00029999999, 0.00029999999, 0.0001, 0.00029999999, 0.0002, 0.0001, 0.0002, 0.0002, 0.0001, -0.0002, -0.00029999999, 0.0001, 0.00029999999, -0.00029999999, -0.0002, 0.00029999999, -0.00029999999, -0.0002, -0.00029999999, -0.00029999999, -0.0002, -0.00029999999, -0.00029999999, 0.0001, -0.00029999999, -0.00029999999, 0.0001, 0.00029999999, -0.00029999999, 0.0001, 0.00029999999, -0.00029999999, 0.0001, -0.00029999999, -0.0002, 0.0001, -0.0002, -0.0002, 0.0001, -0.0002, -0.0002, 0.0001, 0.0002, -0.00029999999, 0.0001, 0.00029999999)
-
 [sub_resource type="ArrayMesh" id="ArrayMesh_0jk4a"]
 _surfaces = [{
 "aabb": AABB(-0.00027081234, -0.00020451617, -0.00027081338, 0.000541625, 0.00037489412, 0.000541625),
@@ -3786,9 +3784,11 @@ mesh = SubResource("ArrayMesh_fu2ox")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0022073607, 0.016317794, -0.0116228)
 mesh = SubResource("ArrayMesh_r8pgt")
 
-[node name="C_PetitEcran_001_HI" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP" unique_id=1093283652]
+[node name="ecran_date_heure" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP" unique_id=1093283652]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.004418805, 0.016432978, -0.00912372)
 mesh = SubResource("ArrayMesh_c8ug1")
+
+[node name="Node3D" type="Node3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/ecran_date_heure" unique_id=88065304]
 
 [node name="C_Ecran_Enigme_001_HI" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP" unique_id=1171798935]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.012642329, 0.011521047, -0.0080156475)
@@ -3943,16 +3943,23 @@ mesh = SubResource("ArrayMesh_0ru1m")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014278545, 0.015653351, -0.007842845)
 mesh = SubResource("ArrayMesh_l7axq")
 
-[node name="C_Bouton_001_HI" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Boutons_GRP" unique_id=1173601361]
+[node name="bouton_mois" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Boutons_GRP" unique_id=1173601361]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0053402353, 0.015439997, -0.0071847457)
 mesh = SubResource("ArrayMesh_tti7t")
 
-[node name="InteractableAreaButton" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Boutons_GRP/C_Bouton_001_HI" unique_id=374119771 instance=ExtResource("1_dlc2r")]
+[node name="InteractableAreaButton" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Boutons_GRP/bouton_mois" unique_id=374119771 instance=ExtResource("1_dlc2r")]
 button = NodePath("..")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Boutons_GRP/C_Bouton_001_HI/InteractableAreaButton" unique_id=1548202926]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Boutons_GRP/bouton_mois/InteractableAreaButton" unique_id=1548202926]
 transform = Transform3D(1, 0, 0, 0, -0.78604627, 0.61816746, 0, -0.61816746, -0.78604627, -4.7194771e-07, -0.000100911595, -6.968551e-05)
 shape = SubResource("CylinderShape3D_1jp4n")
+
+[node name="texte_vaiseau" type="Label3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Boutons_GRP/bouton_mois" unique_id=615876758]
+transform = Transform3D(0.24599998, 0, 0, 0, 0.14798307, 0.1448296, 0, -0.16414018, 0.1305733, 0.0004309318, 0.00131734, -0.0015832937)
+pixel_size = 0.0001
+text = "test"
+uppercase = true
+script = ExtResource("1_ch6fn")
 
 [node name="C_Bouton_002_HI" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Boutons_GRP" unique_id=367702589]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.003189046, 0.015448823, -0.0072266124)
@@ -4174,12 +4181,6 @@ mesh = SubResource("ArrayMesh_m83bd")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.012510067, 0.0072048088, -0.0057334043)
 mesh = SubResource("ArrayMesh_sqpk1")
 
-[node name="InteractableAreaButton" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/digicode/digicode_7" unique_id=1659137231 instance=ExtResource("1_dlc2r")]
-button = NodePath("..")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/digicode/digicode_7/InteractableAreaButton" unique_id=633726575]
-shape = SubResource("ConcavePolygonShape3D_1jp4n")
-
 [node name="digicode_8" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/digicode" unique_id=2044484955]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.01306637, 0.0072048088, -0.0057334043)
 mesh = SubResource("ArrayMesh_8hdok")
@@ -4281,3 +4282,5 @@ mesh = SubResource("ArrayMesh_rdoos")
 [node name="C_Fenetres_001_HI" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Fenetre_GRP" unique_id=540807320]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.004112666, 0.012422268, -0.018898388)
 mesh = SubResource("ArrayMesh_pdjbl")
+
+[connection signal="button_pressed" from="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Boutons_GRP/bouton_mois/InteractableAreaButton" to="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/ecran_date_heure" method="_on_interactable_area_button_button_pressed"]
