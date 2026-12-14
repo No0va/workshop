@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://buydpydsd8dbb"]
 
 [ext_resource type="PackedScene" uid="uid://cme66uldrjl2i" path="res://addons/godot-xr-tools/interactables/interactable_area_button.tscn" id="1_dlc2r"]
-[ext_resource type="Script" uid="uid://cquqe4f1m1sw6" path="res://addons/godot-xr-tools/objects/snap_zone.gd" id="2_3hv5m"]
+[ext_resource type="PackedScene" uid="uid://ce7vysyvondf8" path="res://addons/godot-xr-tools/objects/snap_zone.tscn" id="2_1jp4n"]
 [ext_resource type="PackedScene" uid="uid://c8l60rnugru40" path="res://addons/godot-xr-tools/objects/pickable.tscn" id="4_0uwqg"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yoggd"]
@@ -1850,8 +1850,7 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_l213x")
 
-[sub_resource type="SphereShape3D" id="SphereShape3D_3hv5m"]
-resource_local_to_scene = true
+[sub_resource type="SphereShape3D" id="SphereShape3D_dlc2r"]
 radius = 0.001
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_wo5xv"]
@@ -2930,6 +2929,40 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_hj1j2")
 
+[sub_resource type="ArrayMesh" id="ArrayMesh_aktqs"]
+_surfaces = [{
+"aabb": AABB(-0.00070277153, -0.00010358982, -0.00030642448, 0.0014055442, 0.0002071792, 0.00061285135),
+"format": 34359742465,
+"index_count": 228,
+"index_data": PackedByteArray("FQAWABcAFwAWAAIACQAWABUAAgAWAAkAFwALABUAAgAYABcAGQAXABgACwAXABkADwAYAAIACQARAAIAAgARAA8AFQAIAAkAEQAJAAoACgAJAAgACgASABEAEQASABoAGgAPABEAAwASAAoAGgASAAMACgATAAMADwAaABAAAwAbABoAEAAaABsAHAAbAAMAAwATABwAGwAAABAAAAAbABwAEAAAAB0AHAAdAAAAEAAdAB4AHgAdABwAEAAfAA8AHwAQAB4AIAAcABMAHAAgAB4AEwAhACAAEwAKABQAFAAhABMACAAUAAoAIAAhAAcABwAhABQAHgAgACIABwAiACAAIgAEAB4AHwAeAAQAIwAiAAcABAAiACMAFAAOAAcADgAUAAgABwAOACMACAAkAA4ADAAjAA4ADgAkAAwAIwANAAQAHwAEAA0ADQAjAAwABQAkAAgADAAkAAUACAAVAAUABQAVAAsABQAlAAwACwAlAAUADAAmAA0AJgAMACUAHwANACYABgAlAAsAJQAGACYACwAnAAYAGQAnAAsAGQAGACcAAQAfACYAAQAmAAYAGQABAAYADwAfAAEAGAABABkAAQAYAA8A"),
+"lods": [0.0001151105, PackedByteArray("AgALAAUACwACAAEABgAFAAsAAQAGAAsABgAMAAUADAAGAA0AAQANAAYADgAFAAwADQAOAAwAAQAEAA0ADgANAAQAAQACAA8ACAAFAA4AEAABAA8AAQAQAAQABAAHAA4ACQACAAUABQAIAAkAAgARAA8ACQARAAIAEgAPABEADwASABAAEQAJAAoACgAJAAgACgASABEAEAAAAAQAEAASAAMAAwAAABAAAwASAAoABAAAABMAAAADABMAEwAHAAQACgATAAMAFAAHABMAEwAKABQACAAUAAoAFAAOAAcADgAUAAgA"), 0.00025639878, PackedByteArray("BQAIAAkACgAJAAgACAAHAAoACAAFAAcAAgAJAAoACQACAAUACgADAAIAAwAKAAcAAgADAAAAAwAHAAQABAAHAAUABAAAAAMAAAABAAIAAQAAAAQABQACAAEAAQAEAAYABQAGAAQAAQAGAAUA"), 0.00038459818, PackedByteArray("AAABAAIAAgADAAAAAQAAAAQABAAAAAMABQACAAEAAwACAAUAAQAEAAYAAQAGAAUABQAGAAQAAwAHAAQABAAHAAUABQAHAAMA")],
+"name": "standardSurface1",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 40,
+"vertex_data": PackedByteArray("XDYzulw+2bjhJpe54XkzOlw+2bhH5ZW561oxOqQhojgoq5G5UhkxuqQhojjr6JK54nkzulw+2bia5ZU5UhkxOqQhojg+6ZI5XDYzOlw+2bgqJ5c511oxuqQhojhxq5E5cLYnOh8+2TikEoA5pO8nOh8+2Tjgyn25hbYnuh8+2ThcEoC5FAE4OgHSLTg+IYA5Ka8nOgHSLTjsp6A57PYnulw+2bj2ep85w/QnuqQRszjs75U56/YnOgHSLTi4ep+5Ka8nulw+2biZp6C5wvQnOqQRsziZ75W5UrEnuqQRsziPHJe5kDszuqQRszitHIC5pO8nuh8+2Thyy305jzszOqQRszj2HIA5rnQzOqQRszg8tn25Rzo4OgHSLTitrX254XkzOgHSLThH5ZW5Rzo4Olw+2bitrX25Ka8nugHSLTiZp6C5XDYzugHSLTjhJpe5FQE4ugHSLTj1IIC5FQE4ulw+2bj1IIC5Mzo4ulw+2bg/rn056/YnOlw+2bi4ep+5Mzo4ugHSLTg/rn05w3QzuqQRszjOtn054nkzugHSLTia5ZU57PYnugHSLTj2ep85UrEnOqQRszjYHJc5XDYzOgHSLTgqJ5c5Ka8nOlw+2bjsp6A5FAE4Olw+2bg+IYA5")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_m83bd"]
+resource_name = "R_Bouton_012_HI"
+_surfaces = [{
+"aabb": AABB(-0.00070277153, -0.00010358982, -0.00030642448, 0.0014055442, 0.0002071792, 0.00061285135),
+"attribute_data": PackedByteArray("AAAgPwAAgD8AAMA+AACAPwAAwD4AAEA/AAAgPwAAQD8AAMA+AAAAPwAAID8AAAA/AAAgPwAAQD8AAMA+AABAPwAAID8AAIA+AAAgPwAAAD8AAMA+AAAAPwAAwD4AAIA+AABgPwAAgD8AACA/AACAPwAAID8AAEA/AABgPwAAQD8AAMA+AACAPwAAAD4AAIA/AAAAPgAAQD8AAMA+AABAPwAAwD4AAAAAAAAgPwAAAAAAACA/AACAPgAAwD4AAIA+vqnFPoiDBj++qcU+cHw5PyIrHT9wfDk/IA4aPrYyUz+VVx0/Dk//PtdQxT52WEA/lVcdP3ZYQD8AACA/Xyw7PyIrHT+IgwY/vqnFPrYyUz/XUMU+dlhAPyIrHT8AAIA/lVcdP3ZYQD+h0yQ/AABAP76pxT6Umtk+IisdPwAAgD6VVx0/Dk//PiIrHT8AAIA0IisdPwAAgD6EThM+AABAP75Ytj4AAEA/4PiyPrYyUz/Qx74+jg5TP+D4sj4AAIA/IA4aPgAAgD8AAAA+mblMPwAAwD6h0wQ/AADAPl8sOz/XUMU+DE//PgAAID+h0wQ/0Me+Po4OUz++qcU+AACAPyIrHT+2MlM/GZwgP44OUz94fFk/tjJTP5CDJj+2MlM/XyxbPwAAQD8AAGA/mblMPxmcID+ODlM/kIMmPwAAgD94fFk/AACAP76pxT4AAIA+AADAPs6M5j7XUMU+DE//PiIrHT+Umtk+AAAgP86M5j6+qcU+AACANAAAID/g8WU+vqnFPgAAgD4AACA/AHLQPAAAwD4ActA8AADAPuDxZT4="),
+"format": 34359742487,
+"index_count": 228,
+"index_data": PackedByteArray("KwAsAC0ALQAsABMAEwAuAC0ALwAtAC4ALgAQAC8ALQAbACsAGwAtAC8AEgArABsALwAwABsAGwAxABIAGwAwABEAEQAxABsAMgAYABkAGQAzADIABwAzABkAGAAyAAQAGQAdAAcABAA0ABgAGAA0ABwAHQAZABoAGgAZABgAGgAeAB0ABgAeABoAGgAfAAYAHAAgABgAGAAgABoAHwAaACAAIAAcAAUAIAA1AB8ABQA1ACAAAQA2ACEAIQA2AAIAIQA3AAEAAgAiACEAIwA3ACEAOAAhACIAIQA4ACMAIgAkADgAOAAkAAMAAwA5ADgAIwA4ADkAOQAAACMAOgA7ACUAJQA8ADoAOgA8AA8ADgAlADsADwA9ADoAOwA+AA4ADQA+ADsAOwA/AA0AQAA/ADsAOwA6AEAAQAA6AD0APQAMAEAAQQAmAEIAQgALAEEACgBCACYAJgBDAAoAJgBBACcAKABDACYAJwBEACYAJgBEACgARAAnAAgACQAoAEQACABFAEQARABFAAkARgBHABYARgAWACoARgAqAEgARgApAEcAKQBJAEcAKQAVAEkAFABGAEgAFABIABcASgAUABcASgAXAEsA"),
+"lods": [0.0001151105, PackedByteArray("EwAbABIAEQASABsAGwATABAAEAARABsABAAYABkAGQAHAAQAGAAEABwAGQAdAAcAHQAZABoAGgAZABgAGgAeAB0ABgAeABoAGgAfAAYAHAAgABgAGAAgABoAHwAaACAAIAAcAAUAIAAFAB8AAQACACEAAgAiACEAIwABACEAJAAhACIAIQAkACMAIwAkAAMAAwAAACMADQAOACUADAANACUAJQAPAAwACwAmAAoAJgALACcAKAAKACYAJwAoACYAKAAnAAgACAAJACgAKQAVABYAFAApABYAFAAWACoAFAAqABcA"), 0.00025639878, PackedByteArray("BAAYABkAGAAEAAUAGQAHAAQAGAAFABoAGgAZABgABwAZABoABgAaAAUAGgAGAAcAAAABAAIAAgADAAAACAAJAAoACgALAAgADAANAA4ADgAPAAwAEAARABIAEgATABAAFAAVABYAFAAWABcA"), 0.00038459818, PackedByteArray("AAABAAIAAgADAAAABAAFAAYABgAHAAQACAAJAAoACgALAAgADAANAA4ADgAPAAwAEAARABIAEgATABAAFAAVABYAFAAWABcA")],
+"material": SubResource("StandardMaterial3D_yoggd"),
+"name": "standardSurface1",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 76,
+"vertex_data": PackedByteArray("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")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_aktqs")
+
 [sub_resource type="ArrayMesh" id="ArrayMesh_rnc0k"]
 _surfaces = [{
 "aabb": AABB(-0.00027081193, -0.00020451617, -0.00027081338, 0.0005416238, 0.00037489412, 0.000541625),
@@ -2963,6 +2996,9 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_rnc0k")
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_1jp4n"]
+data = PackedVector3Array(0.0002, 0.0001, 0.0002, -0.0002, 0.0001, 0.0002, -0.0002, 0.0002, 0.0002, -0.0002, 0.0002, 0.0002, 0.0002, 0.0002, 0.0002, 0.0002, 0.0001, 0.0002, 0.0002, 0.0001, -0.0002, 0.0002, 0.0001, 0.0002, 0.0002, 0.0002, 0.0002, 0.0002, 0.0002, 0.0002, 0.0002, 0.0002, -0.0002, 0.0002, 0.0001, -0.0002, 0.0002, 0.0002, -0.0002, 0.0002, 0.0002, 0.0002, -0.0002, 0.0002, 0.0002, -0.0002, 0.0002, 0.0002, -0.0002, 0.0002, -0.0002, 0.0002, 0.0002, -0.0002, 0.0002, 0.0001, -0.0002, 0.0002, 0.0002, -0.0002, -0.0002, 0.0002, -0.0002, -0.0002, 0.0002, -0.0002, -0.0002, 0.0001, -0.0002, 0.0002, 0.0001, -0.0002, -0.0002, 0.0002, -0.0002, -0.0002, 0.0002, 0.0002, -0.0002, 0.0001, 0.0002, -0.0002, 0.0001, 0.0002, -0.0002, 0.0001, -0.0002, -0.0002, 0.0002, -0.0002, 0.0002, 0.0001, 0.0002, 0.00029999999, 0.0001, 0.00029999999, -0.00029999999, 0.0001, 0.00029999999, -0.00029999999, 0.0001, 0.00029999999, -0.0002, 0.0001, 0.0002, 0.0002, 0.0001, 0.0002, -0.00029999999, -0.0002, 0.00029999999, -0.00029999999, 0.0001, 0.00029999999, 0.00029999999, 0.0001, 0.00029999999, 0.00029999999, 0.0001, 0.00029999999, 0.00029999999, -0.0002, 0.00029999999, -0.00029999999, -0.0002, 0.00029999999, 0.00029999999, -0.0002, -0.00029999999, 0.00029999999, 0.0001, -0.00029999999, -0.00029999999, 0.0001, -0.00029999999, -0.00029999999, 0.0001, -0.00029999999, -0.00029999999, -0.0002, -0.00029999999, 0.00029999999, -0.0002, -0.00029999999, -0.00029999999, 0.0001, -0.00029999999, 0.00029999999, 0.0001, -0.00029999999, 0.0002, 0.0001, -0.0002, 0.0002, 0.0001, -0.0002, -0.0002, 0.0001, -0.0002, -0.00029999999, 0.0001, -0.00029999999, 0.00029999999, 0.0001, -0.00029999999, 0.00029999999, -0.0002, -0.00029999999, 0.00029999999, -0.0002, 0.00029999999, 0.00029999999, -0.0002, 0.00029999999, 0.00029999999, 0.0001, 0.00029999999, 0.00029999999, 0.0001, -0.00029999999, 0.0002, 0.0001, -0.0002, 0.00029999999, 0.0001, -0.00029999999, 0.00029999999, 0.0001, 0.00029999999, 0.00029999999, 0.0001, 0.00029999999, 0.0002, 0.0001, 0.0002, 0.0002, 0.0001, -0.0002, -0.00029999999, 0.0001, 0.00029999999, -0.00029999999, -0.0002, 0.00029999999, -0.00029999999, -0.0002, -0.00029999999, -0.00029999999, -0.0002, -0.00029999999, -0.00029999999, 0.0001, -0.00029999999, -0.00029999999, 0.0001, 0.00029999999, -0.00029999999, 0.0001, 0.00029999999, -0.00029999999, 0.0001, -0.00029999999, -0.0002, 0.0001, -0.0002, -0.0002, 0.0001, -0.0002, -0.0002, 0.0001, 0.0002, -0.00029999999, 0.0001, 0.00029999999)
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_0jk4a"]
 _surfaces = [{
@@ -3269,40 +3305,6 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_dg1kq")
-
-[sub_resource type="ArrayMesh" id="ArrayMesh_aktqs"]
-_surfaces = [{
-"aabb": AABB(-0.00070277153, -0.00010358982, -0.00030642448, 0.0014055442, 0.0002071792, 0.00061285135),
-"format": 34359742465,
-"index_count": 228,
-"index_data": PackedByteArray("FQAWABcAFwAWAAIACQAWABUAAgAWAAkAFwALABUAAgAYABcAGQAXABgACwAXABkADwAYAAIACQARAAIAAgARAA8AFQAIAAkAEQAJAAoACgAJAAgACgASABEAEQASABoAGgAPABEAAwASAAoAGgASAAMACgATAAMADwAaABAAAwAbABoAEAAaABsAHAAbAAMAAwATABwAGwAAABAAAAAbABwAEAAAAB0AHAAdAAAAEAAdAB4AHgAdABwAEAAfAA8AHwAQAB4AIAAcABMAHAAgAB4AEwAhACAAEwAKABQAFAAhABMACAAUAAoAIAAhAAcABwAhABQAHgAgACIABwAiACAAIgAEAB4AHwAeAAQAIwAiAAcABAAiACMAFAAOAAcADgAUAAgABwAOACMACAAkAA4ADAAjAA4ADgAkAAwAIwANAAQAHwAEAA0ADQAjAAwABQAkAAgADAAkAAUACAAVAAUABQAVAAsABQAlAAwACwAlAAUADAAmAA0AJgAMACUAHwANACYABgAlAAsAJQAGACYACwAnAAYAGQAnAAsAGQAGACcAAQAfACYAAQAmAAYAGQABAAYADwAfAAEAGAABABkAAQAYAA8A"),
-"lods": [0.0001151105, PackedByteArray("AgALAAUACwACAAEABgAFAAsAAQAGAAsABgAMAAUADAAGAA0AAQANAAYADgAFAAwADQAOAAwAAQAEAA0ADgANAAQAAQACAA8ACAAFAA4AEAABAA8AAQAQAAQABAAHAA4ACQACAAUABQAIAAkAAgARAA8ACQARAAIAEgAPABEADwASABAAEQAJAAoACgAJAAgACgASABEAEAAAAAQAEAASAAMAAwAAABAAAwASAAoABAAAABMAAAADABMAEwAHAAQACgATAAMAFAAHABMAEwAKABQACAAUAAoAFAAOAAcADgAUAAgA"), 0.00025639878, PackedByteArray("BQAIAAkACgAJAAgACAAHAAoACAAFAAcAAgAJAAoACQACAAUACgADAAIAAwAKAAcAAgADAAAAAwAHAAQABAAHAAUABAAAAAMAAAABAAIAAQAAAAQABQACAAEAAQAEAAYABQAGAAQAAQAGAAUA"), 0.00038459818, PackedByteArray("AAABAAIAAgADAAAAAQAAAAQABAAAAAMABQACAAEAAwACAAUAAQAEAAYAAQAGAAUABQAGAAQAAwAHAAQABAAHAAUABQAHAAMA")],
-"name": "standardSurface1",
-"primitive": 3,
-"uv_scale": Vector4(0, 0, 0, 0),
-"vertex_count": 40,
-"vertex_data": PackedByteArray("XDYzulw+2bjhJpe54XkzOlw+2bhH5ZW561oxOqQhojgoq5G5UhkxuqQhojjr6JK54nkzulw+2bia5ZU5UhkxOqQhojg+6ZI5XDYzOlw+2bgqJ5c511oxuqQhojhxq5E5cLYnOh8+2TikEoA5pO8nOh8+2Tjgyn25hbYnuh8+2ThcEoC5FAE4OgHSLTg+IYA5Ka8nOgHSLTjsp6A57PYnulw+2bj2ep85w/QnuqQRszjs75U56/YnOgHSLTi4ep+5Ka8nulw+2biZp6C5wvQnOqQRsziZ75W5UrEnuqQRsziPHJe5kDszuqQRszitHIC5pO8nuh8+2Thyy305jzszOqQRszj2HIA5rnQzOqQRszg8tn25Rzo4OgHSLTitrX254XkzOgHSLThH5ZW5Rzo4Olw+2bitrX25Ka8nugHSLTiZp6C5XDYzugHSLTjhJpe5FQE4ugHSLTj1IIC5FQE4ulw+2bj1IIC5Mzo4ulw+2bg/rn056/YnOlw+2bi4ep+5Mzo4ugHSLTg/rn05w3QzuqQRszjOtn054nkzugHSLTia5ZU57PYnugHSLTj2ep85UrEnOqQRszjYHJc5XDYzOgHSLTgqJ5c5Ka8nOlw+2bjsp6A5FAE4Olw+2bg+IYA5")
-}]
-blend_shape_mode = 0
-
-[sub_resource type="ArrayMesh" id="ArrayMesh_m83bd"]
-resource_name = "R_Bouton_012_HI"
-_surfaces = [{
-"aabb": AABB(-0.00070277153, -0.00010358982, -0.00030642448, 0.0014055442, 0.0002071792, 0.00061285135),
-"attribute_data": PackedByteArray("AAAgPwAAgD8AAMA+AACAPwAAwD4AAEA/AAAgPwAAQD8AAMA+AAAAPwAAID8AAAA/AAAgPwAAQD8AAMA+AABAPwAAID8AAIA+AAAgPwAAAD8AAMA+AAAAPwAAwD4AAIA+AABgPwAAgD8AACA/AACAPwAAID8AAEA/AABgPwAAQD8AAMA+AACAPwAAAD4AAIA/AAAAPgAAQD8AAMA+AABAPwAAwD4AAAAAAAAgPwAAAAAAACA/AACAPgAAwD4AAIA+vqnFPoiDBj++qcU+cHw5PyIrHT9wfDk/IA4aPrYyUz+VVx0/Dk//PtdQxT52WEA/lVcdP3ZYQD8AACA/Xyw7PyIrHT+IgwY/vqnFPrYyUz/XUMU+dlhAPyIrHT8AAIA/lVcdP3ZYQD+h0yQ/AABAP76pxT6Umtk+IisdPwAAgD6VVx0/Dk//PiIrHT8AAIA0IisdPwAAgD6EThM+AABAP75Ytj4AAEA/4PiyPrYyUz/Qx74+jg5TP+D4sj4AAIA/IA4aPgAAgD8AAAA+mblMPwAAwD6h0wQ/AADAPl8sOz/XUMU+DE//PgAAID+h0wQ/0Me+Po4OUz++qcU+AACAPyIrHT+2MlM/GZwgP44OUz94fFk/tjJTP5CDJj+2MlM/XyxbPwAAQD8AAGA/mblMPxmcID+ODlM/kIMmPwAAgD94fFk/AACAP76pxT4AAIA+AADAPs6M5j7XUMU+DE//PiIrHT+Umtk+AAAgP86M5j6+qcU+AACANAAAID/g8WU+vqnFPgAAgD4AACA/AHLQPAAAwD4ActA8AADAPuDxZT4="),
-"format": 34359742487,
-"index_count": 228,
-"index_data": PackedByteArray("KwAsAC0ALQAsABMAEwAuAC0ALwAtAC4ALgAQAC8ALQAbACsAGwAtAC8AEgArABsALwAwABsAGwAxABIAGwAwABEAEQAxABsAMgAYABkAGQAzADIABwAzABkAGAAyAAQAGQAdAAcABAA0ABgAGAA0ABwAHQAZABoAGgAZABgAGgAeAB0ABgAeABoAGgAfAAYAHAAgABgAGAAgABoAHwAaACAAIAAcAAUAIAA1AB8ABQA1ACAAAQA2ACEAIQA2AAIAIQA3AAEAAgAiACEAIwA3ACEAOAAhACIAIQA4ACMAIgAkADgAOAAkAAMAAwA5ADgAIwA4ADkAOQAAACMAOgA7ACUAJQA8ADoAOgA8AA8ADgAlADsADwA9ADoAOwA+AA4ADQA+ADsAOwA/AA0AQAA/ADsAOwA6AEAAQAA6AD0APQAMAEAAQQAmAEIAQgALAEEACgBCACYAJgBDAAoAJgBBACcAKABDACYAJwBEACYAJgBEACgARAAnAAgACQAoAEQACABFAEQARABFAAkARgBHABYARgAWACoARgAqAEgARgApAEcAKQBJAEcAKQAVAEkAFABGAEgAFABIABcASgAUABcASgAXAEsA"),
-"lods": [0.0001151105, PackedByteArray("EwAbABIAEQASABsAGwATABAAEAARABsABAAYABkAGQAHAAQAGAAEABwAGQAdAAcAHQAZABoAGgAZABgAGgAeAB0ABgAeABoAGgAfAAYAHAAgABgAGAAgABoAHwAaACAAIAAcAAUAIAAFAB8AAQACACEAAgAiACEAIwABACEAJAAhACIAIQAkACMAIwAkAAMAAwAAACMADQAOACUADAANACUAJQAPAAwACwAmAAoAJgALACcAKAAKACYAJwAoACYAKAAnAAgACAAJACgAKQAVABYAFAApABYAFAAWACoAFAAqABcA"), 0.00025639878, PackedByteArray("BAAYABkAGAAEAAUAGQAHAAQAGAAFABoAGgAZABgABwAZABoABgAaAAUAGgAGAAcAAAABAAIAAgADAAAACAAJAAoACgALAAgADAANAA4ADgAPAAwAEAARABIAEgATABAAFAAVABYAFAAWABcA"), 0.00038459818, PackedByteArray("AAABAAIAAgADAAAABAAFAAYABgAHAAQACAAJAAoACgALAAgADAANAA4ADgAPAAwAEAARABIAEgATABAAFAAVABYAFAAWABcA")],
-"material": SubResource("StandardMaterial3D_yoggd"),
-"name": "standardSurface1",
-"primitive": 3,
-"uv_scale": Vector4(0, 0, 0, 0),
-"vertex_count": 76,
-"vertex_data": PackedByteArray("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")
-}]
-blend_shape_mode = 0
-shadow_mesh = SubResource("ArrayMesh_aktqs")
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_p7vaj"]
 _surfaces = [{
@@ -4010,19 +4012,11 @@ mesh = SubResource("ArrayMesh_sxwb1")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00015607942, -7.7256e-05, -0.00057372457)
 mesh = SubResource("ArrayMesh_ivcqr")
 
-[node name="SnapZone" type="Area3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Serrure_GRP/C_Serrure_001_HI/C_Serrure_002_HI" unique_id=1670799753]
-collision_layer = 4
-collision_mask = 65540
-script = ExtResource("2_3hv5m")
+[node name="SnapZone" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Serrure_GRP/C_Serrure_001_HI/C_Serrure_002_HI" unique_id=364726901 instance=ExtResource("2_1jp4n")]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Serrure_GRP/C_Serrure_001_HI/C_Serrure_002_HI/SnapZone" unique_id=1833883012]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0001470996, 0, 0)
-shape = SubResource("SphereShape3D_3hv5m")
-
-[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Serrure_GRP/C_Serrure_001_HI/C_Serrure_002_HI/SnapZone" unique_id=1128908872]
-unit_size = 3.0
-max_db = 1.0
-max_distance = 100.0
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Serrure_GRP/C_Serrure_001_HI/C_Serrure_002_HI/SnapZone" unique_id=1176602140]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00015973672, 8.5122883e-07, 5.0504867e-05)
+shape = SubResource("SphereShape3D_dlc2r")
 
 [node name="C_BoiteaGant_Enigme_001_HI" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI" unique_id=661096753]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00863603, -0.0073750084, 0.0026564046)
@@ -4166,55 +4160,61 @@ mesh = SubResource("ArrayMesh_ir4tk")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0066362517, 0.008673245, -0.0109651275)
 mesh = SubResource("ArrayMesh_0gelv")
 
-[node name="R_Boutons_GRP" type="Node3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP" unique_id=123880055]
+[node name="digicode" type="Node3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP" unique_id=123880055]
 
-[node name="R_Bouton_001_HI" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP" unique_id=2116684924]
+[node name="moteur_1" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/digicode" unique_id=2116684924]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.012417986, 0.006989854, -0.0014094285)
 mesh = SubResource("ArrayMesh_xy6m6")
 
-[node name="R_Bouton_002_HI" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP" unique_id=1524808248]
+[node name="moteur_2" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/digicode" unique_id=609848107]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.012417987, 0.006989854, -0.00013175607)
+mesh = SubResource("ArrayMesh_m83bd")
+
+[node name="digicode_7" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/digicode" unique_id=1524808248]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.012510067, 0.0072048088, -0.0057334043)
 mesh = SubResource("ArrayMesh_sqpk1")
 
-[node name="R_Bouton_003_HI" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP" unique_id=2044484955]
+[node name="InteractableAreaButton" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/digicode/digicode_7" unique_id=1659137231 instance=ExtResource("1_dlc2r")]
+button = NodePath("..")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/digicode/digicode_7/InteractableAreaButton" unique_id=633726575]
+shape = SubResource("ConcavePolygonShape3D_1jp4n")
+
+[node name="digicode_8" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/digicode" unique_id=2044484955]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.01306637, 0.0072048088, -0.0057334043)
 mesh = SubResource("ArrayMesh_8hdok")
 
-[node name="R_Bouton_004_HI" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP" unique_id=677385606]
+[node name="digicode_9" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/digicode" unique_id=677385606]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0136226015, 0.0072048088, -0.0057334043)
 mesh = SubResource("ArrayMesh_1mx57")
 
-[node name="R_Bouton_005_HI" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP" unique_id=929939946]
+[node name="digicode_6" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/digicode" unique_id=929939946]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0136226015, 0.0072048088, -0.0051888344)
 mesh = SubResource("ArrayMesh_u1h4r")
 
-[node name="R_Bouton_006_HI" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP" unique_id=1841535530]
+[node name="digicode_5" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/digicode" unique_id=1841535530]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.01306637, 0.0072048088, -0.0051888344)
 mesh = SubResource("ArrayMesh_vqjia")
 
-[node name="R_Bouton_007_HI" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP" unique_id=938404956]
+[node name="digicode_4" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/digicode" unique_id=938404956]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.012510067, 0.0072048088, -0.0051888344)
 mesh = SubResource("ArrayMesh_p24io")
 
-[node name="R_Bouton_008_HI" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP" unique_id=581945384]
+[node name="digocode_3" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/digicode" unique_id=581945384]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0136226015, 0.0072048088, -0.004636432)
 mesh = SubResource("ArrayMesh_1rmiy")
 
-[node name="R_Bouton_009_HI" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP" unique_id=917571609]
+[node name="digicode_2" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/digicode" unique_id=917571609]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.01306637, 0.0072048088, -0.004636432)
 mesh = SubResource("ArrayMesh_8eyr6")
 
-[node name="R_Bouton_010_HI" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP" unique_id=1276880897]
+[node name="digicode_1" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/digicode" unique_id=1276880897]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.012510067, 0.0072048088, -0.004636432)
 mesh = SubResource("ArrayMesh_ang3t")
 
-[node name="R_Bouton_011_HI" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP" unique_id=1164664413]
+[node name="digicode_0" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/digicode" unique_id=1164664413]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.01306637, 0.0072048088, -0.0041112243)
 mesh = SubResource("ArrayMesh_g1hem")
-
-[node name="R_Bouton_012_HI" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP" unique_id=609848107]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.012417986, 0.006989854, -0.00013175608)
-mesh = SubResource("ArrayMesh_m83bd")
 
 [node name="R_Levier_HI" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP" unique_id=385146791]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.010966306, 0.008111311, -0.005247467)
@@ -4281,6 +4281,3 @@ mesh = SubResource("ArrayMesh_rdoos")
 [node name="C_Fenetres_001_HI" type="MeshInstance3D" parent="Export_Cockpit_Siege 3/GEO/C_Fenetre_GRP" unique_id=540807320]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.004112666, 0.012422268, -0.018898388)
 mesh = SubResource("ArrayMesh_pdjbl")
-
-[connection signal="body_entered" from="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Serrure_GRP/C_Serrure_001_HI/C_Serrure_002_HI/SnapZone" to="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Serrure_GRP/C_Serrure_001_HI/C_Serrure_002_HI/SnapZone" method="_on_snap_zone_body_entered"]
-[connection signal="body_exited" from="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Serrure_GRP/C_Serrure_001_HI/C_Serrure_002_HI/SnapZone" to="Export_Cockpit_Siege 3/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Serrure_GRP/C_Serrure_001_HI/C_Serrure_002_HI/SnapZone" method="_on_snap_zone_body_exited"]
