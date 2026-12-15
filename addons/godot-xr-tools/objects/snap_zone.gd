@@ -22,6 +22,9 @@ enum SnapMode {
 	RANGE,		## Snap whenever an object is in range
 }
 
+var v_snap = false
+var r_snap = false
+var b_snap = false
 
 ## Enable or disable snap-zone
 @export var enabled : bool = true: set = _set_enabled
@@ -338,14 +341,19 @@ func _on_target_dropped(target: Node3D) -> void:
 		pick_up_object(target)
 
 func _on_snap_zone_r_has_picked_up(what: Variant) -> void:
-	print("nique")
+	r_snap = true
 
 func _on_snap_zone_v_has_picked_up(what: Variant) -> void:
-	print("ta")
+	v_snap = true
 
 func _on_snap_zone_b_has_picked_up(what: Variant) -> void:
-	print("mère")
-
+	b_snap = true
 
 func _on_snap_zone_r_has_dropped() -> void:
-	print("nique retirer")
+	r_snap = false
+
+func _on_snap_zone_v_has_dropped() -> void:
+	v_snap = false
+
+func _on_snap_zone_b_has_dropped() -> void:
+	b_snap = false

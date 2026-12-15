@@ -3579,5 +3579,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.43266153, -0.23243892, -7.
 
 [connection signal="has_dropped" from="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_r" to="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_v" method="_on_snap_zone_r_has_dropped"]
 [connection signal="has_picked_up" from="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_r" to="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_v" method="_on_snap_zone_r_has_picked_up"]
+[connection signal="has_dropped" from="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_v" to="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_r" method="_on_snap_zone_v_has_dropped"]
 [connection signal="has_picked_up" from="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_v" to="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_r" method="_on_snap_zone_v_has_picked_up"]
+[connection signal="has_dropped" from="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_b" to="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_r" method="_on_snap_zone_b_has_dropped"]
 [connection signal="has_picked_up" from="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_b" to="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_r" method="_on_snap_zone_b_has_picked_up"]
