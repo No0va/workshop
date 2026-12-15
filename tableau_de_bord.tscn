@@ -3484,7 +3484,7 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_w5tkg")
 
-[node name="Node3D" type="Node3D" unique_id=1065244151]
+[node name="Node3D2" type="Node3D" unique_id=1065244151]
 
 [node name="Export_Cockpit 1" type="Node3D" parent="." unique_id=669641794]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.52004814, 0, 1.2038164)
@@ -3726,7 +3726,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2411458, -0.014236918, -0.6
 mesh = SubResource("ArrayMesh_ittop")
 
 [node name="SnapZone" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_PorteBoutons_GRP" unique_id=1681020606 instance=ExtResource("4_4ne24")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3844092, -0.10531902, -0.6522453)
+transform = Transform3D(0.9985181, -0.04448624, 0.031349912, -0.030640813, 0.016532768, 0.9993939, -0.044977568, -0.9988733, 0.01514517, 1.3844092, -0.07788944, -0.6522453)
 grab_distance = 0.095
 
 [node name="R_Tuyaux_GRP" type="Node3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP" unique_id=1601793985]
@@ -4036,5 +4036,5 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1234434, -0.95477086, -1.00
 mesh = SubResource("ArrayMesh_mougs")
 
 [node name="SnapZone" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/serrure" unique_id=1829330993 instance=ExtResource("4_4ne24")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0967075, -0.851468, -1.0105586)
+transform = Transform3D(-0.004351177, 0.9570101, 0.29002243, -0.0069573047, 0.28998917, -0.9570048, -0.9999663, -0.006181869, 0.005396415, 1.126306, -0.8525336, -1.0003496)
 grab_distance = 0.05
