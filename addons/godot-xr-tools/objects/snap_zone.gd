@@ -345,3 +345,7 @@ func _on_snap_zone_v_has_picked_up(what: Variant) -> void:
 
 func _on_snap_zone_b_has_picked_up(what: Variant) -> void:
 	print("mère")
+
+
+func _on_snap_zone_r_has_dropped() -> void:
+	print("nique retirer")
