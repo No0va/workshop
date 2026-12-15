@@ -38,7 +38,7 @@ ranged_angle = 0.3
 ranged_collision_mask = 7
 
 [node name="MovementDirect" parent="XROrigin3D/Main Gauche/LeftHand" unique_id=420281609 instance=ExtResource("3_mud5u")]
-max_speed = 23.0
+max_speed = 2.0
 strafe = true
 
 [node name="MovementGrapple" parent="XROrigin3D/Main Gauche/LeftHand" unique_id=751278141 instance=ExtResource("5_3pik8")]

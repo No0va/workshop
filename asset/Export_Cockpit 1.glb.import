@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://csnkhgas57jje"
-path="res://.godot/imported/Clotilde_WSVR_Canette_Modelisation_01.fbx-03336e787e8b4b8192ad62f1adf6f202.scn"
+uid="uid://crd48t45jd77u"
+path="res://.godot/imported/Export_Cockpit 1.glb-17b7ffffcc66531062f30b6b6e535761.scn"
 
 [deps]
 
-source_file="res://asset/Clotilde_WSVR_Canette_Modelisation_01.fbx"
-dest_files=["res://.godot/imported/Clotilde_WSVR_Canette_Modelisation_01.fbx-03336e787e8b4b8192ad62f1adf6f202.scn"]
+source_file="res://asset/Export_Cockpit 1.glb"
+dest_files=["res://.godot/imported/Export_Cockpit 1.glb-17b7ffffcc66531062f30b6b6e535761.scn"]
 
 [params]
 
@@ -32,7 +32,7 @@ meshes/force_disable_compression=false
 skins/use_named_skins=true
 animation/import=true
 animation/fps=30
-animation/trimming=true
+animation/trimming=false
 animation/remove_immutable_tracks=true
 animation/import_rest_as_RESET=false
 import_script/path=""
@@ -40,7 +40,6 @@ materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
 _subresources={}
-fbx/importer=0
-fbx/allow_geometry_helper_nodes=false
-fbx/embedded_image_handling=1
-fbx/naming_version=2
+gltf/naming_version=2
+gltf/embedded_image_handling=1
+gltf/texture_map_mode=1

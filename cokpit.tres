@@ -7,7 +7,6 @@
 [ext_resource type="Texture2D" uid="uid://dhde7ckflhfk7" path="res://texture/MTL_Commande_Roughness_Utility - Raw.exr" id="5_1q8p3"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_dpumj"]
-load_path = "res://.godot/imported/Export_commande_MTL_Commande_Emissive_ACES - ACEScg.1001.exr-86609a99a2e2f8d4030f160ebdf5b9a2.bptc.ctex"
 
 [resource]
 albedo_texture = ExtResource("1_gysva")

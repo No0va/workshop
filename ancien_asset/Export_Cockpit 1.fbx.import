@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://duaoexgdgj33m"
-path="res://.godot/imported/CANETTE.fbx-8c264a4f0ca37afdfd1a47372b1818b6.scn"
+uid="uid://bm12s3w4ga252"
+path="res://.godot/imported/Export_Cockpit 1.fbx-8b7db115c2ec1d5ee50cd39110b18fc6.scn"
 
 [deps]
 
-source_file="res://asset/CANETTE.fbx"
-dest_files=["res://.godot/imported/CANETTE.fbx-8c264a4f0ca37afdfd1a47372b1818b6.scn"]
+source_file="res://ancien_asset/Export_Cockpit 1.fbx"
+dest_files=["res://.godot/imported/Export_Cockpit 1.fbx-8b7db115c2ec1d5ee50cd39110b18fc6.scn"]
 
 [params]
 

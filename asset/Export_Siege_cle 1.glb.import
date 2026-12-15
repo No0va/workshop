@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://dt3ha4t0xp4gp"
-path="res://.godot/imported/BlockingCorrige.glb-cb0e255af332c65f17b2a5a03f598105.scn"
+uid="uid://ddb3ma2f2gcpn"
+path="res://.godot/imported/Export_Siege_cle 1.glb-cc954ea8f2fe76a4674c56fefafa8629.scn"
 
 [deps]
 
-source_file="res://asset/BlockingCorrige.glb"
-dest_files=["res://.godot/imported/BlockingCorrige.glb-cb0e255af332c65f17b2a5a03f598105.scn"]
+source_file="res://asset/Export_Siege_cle 1.glb"
+dest_files=["res://.godot/imported/Export_Siege_cle 1.glb-cc954ea8f2fe76a4674c56fefafa8629.scn"]
 
 [params]
 
