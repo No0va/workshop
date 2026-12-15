@@ -4095,7 +4095,6 @@ shape = SubResource("ConvexPolygonShape3D_rb4xc")
 shape = SubResource("ConvexPolygonShape3D_oo3a5")
 
 [node name="Plafond" type="MeshInstance3D" parent="PourNosGDDAmour 1/environement_salle" unique_id=1079691049]
-visible = false
 mesh = SubResource("ArrayMesh_3y72t")
 
 [node name="Export_Siege_cle 1" type="Node3D" parent="." unique_id=1533400138]
