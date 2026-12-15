@@ -19,17 +19,16 @@
 [ext_resource type="PackedScene" uid="uid://bkwwaq3o6gdch" path="res://conteur electrique.tscn" id="18_4w0o7"]
 [ext_resource type="PackedScene" uid="uid://dyx84kc12j6v6" path="res://vaiseau_complet.tscn" id="18_hmjy8"]
 
-[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_djkur"]
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_4w0o7"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 
-[sub_resource type="Sky" id="Sky_h175a"]
-sky_material = SubResource("ProceduralSkyMaterial_djkur")
+[sub_resource type="Sky" id="Sky_hmjy8"]
+sky_material = SubResource("ProceduralSkyMaterial_4w0o7")
 
-[sub_resource type="Environment" id="Environment_togfq"]
-background_mode = 2
-sky = SubResource("Sky_h175a")
-glow_enabled = true
+[sub_resource type="Environment" id="Environment_e6irg"]
+background_mode = 1
+sky = SubResource("Sky_hmjy8")
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_w3ori"]
 
@@ -42,14 +41,12 @@ _data = {
 &"Take 001": SubResource("Animation_oxqsr")
 }
 
+[sub_resource type="PlaneMesh" id="PlaneMesh_kd4pp"]
+
 [node name="Node3D2" type="Node3D" unique_id=1145983922]
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1621720139]
-environment = SubResource("Environment_togfq")
-
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1713139742]
-transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
-shadow_enabled = true
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=465793059]
+environment = SubResource("Environment_e6irg")
 
 [node name="StartXR" parent="." unique_id=1646128951 instance=ExtResource("1_xhtwi")]
 
@@ -140,6 +137,98 @@ transform = Transform3D(-0.7594907, 0, 0.6505181, 0, 1, 0, -0.6505181, 0, -0.759
 visible = false
 
 [node name="Node3D3" parent="." unique_id=1250687821 instance=ExtResource("18_hmjy8")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82896185, 0, 1.1315846)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.96270156, -0.0056033134, 0.93742895)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Node3D3" unique_id=357365499]
+transform = Transform3D(1.4149864, 0.05929027, 0.005165698, 0, 0.09083804, -0.99820584, -0.08237575, 1.0184424, 0.088732354, 0.4952029, 0.5398739, -7.6696787)
+mesh = SubResource("PlaneMesh_kd4pp")
+
+[node name="Lumiere_Ambiance_01" type="AreaLight3D" parent="." unique_id=1200058537]
+transform = Transform3D(0.6327645, 0.0029494495, -0.77433866, 0.773883, -0.036922585, 0.63225144, -0.026725793, -0.9993138, -0.02564583, -1.9497765, 1.822577, -0.40202639)
+light_color = Color(0.86, 0.72455, 0.47300002, 1)
+light_energy = 0.294
+light_indirect_energy = 3.667
+light_volumetric_fog_energy = 1.911
+light_specular = 7.309
+area_range = 0.713
+area_attenuation = 0.334
+area_size = Vector2(0.0071187913, 0.019632459)
+
+[node name="Lumiere_Ambiance_02" type="AreaLight3D" parent="." unique_id=430519077]
+transform = Transform3D(0.99954563, -0.027072184, 0.013255874, -0.009718861, -0.70571613, -0.708428, 0.02853358, 0.7079773, -0.70565856, 1.2564495, 1.4592285, -7.520463)
+light_color = Color(0.85882354, 0.7254902, 0.4745098, 1)
+light_energy = 0.534
+light_indirect_energy = 3.667
+light_volumetric_fog_energy = 1.911
+light_specular = 7.309
+area_range = 2.179
+area_size = Vector2(3.5011787, 0.012149811)
+
+[node name="Lumiere_Ambiance_05" type="AreaLight3D" parent="." unique_id=1170052913]
+transform = Transform3D(0.99954563, -0.027072184, 0.013255874, -0.009718861, -0.70571613, -0.708428, 0.02853358, 0.7079773, -0.70565856, 1.2564495, 0.17307782, -7.6172256)
+light_color = Color(0.85882354, 0.7254902, 0.4745098, 1)
+light_energy = 0.229
+light_indirect_energy = 3.667
+light_volumetric_fog_energy = 1.911
+light_specular = 7.309
+area_range = 2.179
+area_size = Vector2(3.5011787, 0.012149811)
+
+[node name="Lumiere_Ext" type="SpotLight3D" parent="." unique_id=1372832712]
+transform = Transform3D(0.98646176, 0.09028083, 0.13690373, 0.028209217, -0.915794, 0.40065646, 0.16154721, -0.39137024, -0.90594256, 1.6089857, 4.108824, -9.077105)
+shadow_bias = 8.463
+shadow_normal_bias = 2.992
+shadow_transmittance_bias = -3.02
+shadow_opacity = 0.41
+spot_range = 15.718
+spot_attenuation = 0.68
+spot_angle = 31.81
+spot_angle_attenuation = 1.148699
+
+[node name="Lumiere_Ambiance_04" type="AreaLight3D" parent="." unique_id=1394861054]
+transform = Transform3D(-0.99369913, -0.00912461, -0.11170853, -0.1113998, -0.029277252, 0.9933443, -0.012334398, 0.99952966, 0.0280763, -2.4293036, 2.7296598, -4.0500903)
+light_color = Color(0.5292, 0.61488, 0.63, 1)
+light_energy = 0.839
+light_indirect_energy = 3.667
+light_volumetric_fog_energy = 1.911
+light_specular = 7.309
+area_range = 2.256
+area_attenuation = 0.42
+area_size = Vector2(1.0873551, 0.8248925)
+
+[node name="Lumiere_Ambiance_03" type="AreaLight3D" parent="." unique_id=1004406161]
+transform = Transform3D(0.03575368, 0.9938034, -0.10524547, 0.003549927, 0.105185844, 0.9944463, 0.99935436, -0.035928726, 0.00023285155, -2.8668456, 2.6016257, 1.5189176)
+light_color = Color(0.5292, 0.61488, 0.63, 1)
+light_energy = 0.164
+light_indirect_energy = 3.667
+light_volumetric_fog_energy = 1.911
+light_specular = 7.309
+area_range = 2.252
+area_attenuation = -2.023
+area_size = Vector2(0.0071187913, 0.019632459)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=61235733]
+transform = Transform3D(1, 0, 0, 0, -0.64743435, 0.7621213, 0, -0.7621213, -0.64743435, 1.2994974, 4.0874147, -8.359028)
+light_energy = 9.195
+light_indirect_energy = 2.431
+light_specular = 0.37
+spot_range = 4.00961
+spot_angle = 43.59375
+
+[node name="AreaLight3D" type="AreaLight3D" parent="." unique_id=1430779290]
+transform = Transform3D(1, 0, 0, 0, -0.029388294, -0.9995681, 0, 0.9995681, -0.029388294, 1.1935198, -0.64831495, -1.4875268)
+light_color = Color(0.62, 1, 0.791, 1)
+area_range = 5.525
+area_attenuation = 1.65
+area_size = Vector2(1.1710281, 1.0177212)
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="." unique_id=53626891]
+transform = Transform3D(-0.38473994, -0.8041523, 0.45311624, -0.16726388, 0.54351693, 0.8225644, -0.90774333, 0.24068338, -0.34361833, 6.7793765, 6.956675, -4.8815765)
+light_color = Color(0.8988249, 0.92778265, 0.97737306, 1)
+light_energy = 2.756
+light_indirect_energy = 1.325
+spot_range = 9.036
+spot_attenuation = 1.16
+spot_angle = 35.04
 
 [connection signal="body_entered" from="Player/XROrigin3D/XRCamera3D/Area3D" to="croc_monsieur" method="_on_area_3d_body_entered"]
