@@ -191,11 +191,7 @@ func _initial_object_check() -> void:
 
 # Called when a body enters the snap zone
 func _on_snap_zone_body_entered(target: Node3D) -> void:
-	cConteur = cConteur + 1
-	
-	if cConteur == 3:
-		print("nique ta grand mère")
-		
+
 	# Ignore objects already known about
 	if _object_in_grab_area.find(target) >= 0:
 		return
@@ -340,3 +336,12 @@ func _on_target_dropped(target: Node3D) -> void:
 	# Pick up the target if we can
 	if target.can_pick_up(self):
 		pick_up_object(target)
+
+func _on_snap_zone_r_has_picked_up(what: Variant) -> void:
+	print("nique")
+
+func _on_snap_zone_v_has_picked_up(what: Variant) -> void:
+	print("ta")
+
+func _on_snap_zone_b_has_picked_up(what: Variant) -> void:
+	print("mère")

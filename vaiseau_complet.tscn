@@ -3576,3 +3576,7 @@ transform = Transform3D(0.9937277, 0, -0.111826956, 0, 1, 0, 0.111826956, 0, 0.9
 
 [node name="Node3D" parent="." unique_id=1065244151 instance=ExtResource("37_c7bjx")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.43266153, -0.23243892, -7.479987)
+
+[connection signal="has_picked_up" from="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_r" to="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_v" method="_on_snap_zone_r_has_picked_up"]
+[connection signal="has_picked_up" from="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_v" to="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_r" method="_on_snap_zone_v_has_picked_up"]
+[connection signal="has_picked_up" from="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_b" to="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_r" method="_on_snap_zone_b_has_picked_up"]
