@@ -3746,6 +3746,8 @@ shape = SubResource("ConcavePolygonShape3D_onw5s")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0966306, -0.5247467, -0.81113106)
 
 [node name="InteractableHandle" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/InteractableHinge/levier" unique_id=1276365895 instance=ExtResource("5_0jkr4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.29812312, 0)
+snap_distance = 0.1
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/InteractableHinge/levier/InteractableHandle" unique_id=2015035882]
 shape = SubResource("ConcavePolygonShape3D_xaonw")
