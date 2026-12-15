@@ -4,6 +4,8 @@
 [ext_resource type="Texture2D" uid="uid://g8eu5llxcmdo" path="res://asset/Export_Cockpit 1_MTL_Commande_Metallic_Utility - Raw-MTL_Commande_Roughness_Utility - Raw.png" id="2_4ne24"]
 [ext_resource type="PackedScene" uid="uid://cme66uldrjl2i" path="res://addons/godot-xr-tools/interactables/interactable_area_button.tscn" id="3_onw5s"]
 [ext_resource type="PackedScene" uid="uid://ce7vysyvondf8" path="res://addons/godot-xr-tools/objects/snap_zone.tscn" id="4_4ne24"]
+[ext_resource type="PackedScene" uid="uid://bnvxqb33lltmj" path="res://addons/godot-xr-tools/interactables/interactable_hinge.tscn" id="4_isdoj"]
+[ext_resource type="PackedScene" uid="uid://bddj5m7ull6g0" path="res://addons/godot-xr-tools/interactables/interactable_handle.tscn" id="5_0jkr4"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_an7ix"]
 resource_name = "MTL_Commande"
@@ -712,6 +714,9 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_rphfk")
 
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_4ne24"]
+data = PackedVector3Array(0.0703, -0.0242, -0.0041, 0.068399996, 0.0244, -0.0084999995, 0.0685, -0.0242, -0.0084999995, 0.0685, -0.0242, -0.0084999995, 0.0685, -0.0286, -0.0041, 0.0703, -0.0242, -0.0041, 0.0685, -0.0242, -0.0084999995, 0.0677, -0.0278, -0.0077, 0.0685, -0.0286, -0.0041, 0.0685, -0.0286, -0.0041, 0.0703, -0.0242, 0.0104, 0.0703, -0.0242, -0.0041, 0.0685, -0.0286, -0.0041, 0.0685, -0.0286, 0.0104, 0.0703, -0.0242, 0.0104, 0.070199996, 0.0244, -0.0041, 0.0703, -0.0242, -0.0041, 0.0703, -0.0242, 0.0104, 0.0703, -0.0242, -0.0041, 0.070199996, 0.0244, -0.0041, 0.068399996, 0.0244, -0.0084999995, 0.070199996, 0.0244, -0.0041, 0.0703, -0.0242, 0.0104, 0.070199996, 0.0244, 0.0104, 0.070199996, 0.0244, -0.0041, 0.070199996, 0.0244, 0.0104, 0.068399996, 0.0288, 0.0104, 0.070199996, 0.0244, -0.0041, 0.068399996, 0.0288, 0.0104, 0.068399996, 0.0288, -0.0041, 0.068399996, 0.0288, -0.0041, 0.068399996, 0.0244, -0.0084999995, 0.070199996, 0.0244, -0.0041, 0.068399996, 0.0288, -0.0041, 0.0676, 0.027999999, -0.0077, 0.068399996, 0.0244, -0.0084999995, 0.0685, -0.0242, -0.0084999995, 0.063999996, 0.0244, -0.0104, 0.0641, -0.0242, -0.0104, 0.0685, -0.0242, -0.0084999995, 0.068399996, 0.0244, -0.0084999995, 0.063999996, 0.0244, -0.0104, 0.068399996, 0.0244, -0.0084999995, 0.063999996, 0.0288, -0.0084999995, 0.063999996, 0.0244, -0.0104, 0.068399996, 0.0244, -0.0084999995, 0.0676, 0.027999999, -0.0077, 0.063999996, 0.0288, -0.0084999995, 0.063999996, 0.0288, -0.0084999995, -0.0641, 0.0242, -0.0104, 0.063999996, 0.0244, -0.0104, 0.0641, -0.0242, -0.0104, 0.063999996, 0.0244, -0.0104, -0.0641, 0.0242, -0.0104, 0.063999996, 0.0288, -0.0084999995, -0.0641, 0.0286, -0.0084999995, -0.0641, 0.0242, -0.0104, 0.0641, -0.0286, -0.0084999995, 0.0685, -0.0242, -0.0084999995, 0.0641, -0.0242, -0.0104, 0.0641, -0.0286, -0.0084999995, 0.0677, -0.0278, -0.0077, 0.0685, -0.0242, -0.0084999995, 0.0641, -0.0242, -0.0104, -0.063999996, -0.0288, -0.0084999995, 0.0641, -0.0286, -0.0084999995, -0.0641, 0.0286, -0.0084999995, -0.0685, 0.0242, -0.0084999995, -0.0641, 0.0242, -0.0104, -0.0641, 0.0286, -0.0084999995, -0.0677, 0.0278, -0.0077, -0.0685, 0.0242, -0.0084999995, 0.0641, -0.0242, -0.0104, -0.0641, 0.0242, -0.0104, -0.063999996, -0.0244, -0.0104, -0.063999996, -0.0244, -0.0104, -0.0641, 0.0242, -0.0104, -0.0685, 0.0242, -0.0084999995, 0.0641, -0.0242, -0.0104, -0.063999996, -0.0244, -0.0104, -0.063999996, -0.0288, -0.0084999995, -0.063999996, -0.0244, -0.0104, -0.0685, 0.0242, -0.0084999995, -0.068399996, -0.0244, -0.0084999995, -0.068399996, -0.0244, -0.0084999995, -0.063999996, -0.0288, -0.0084999995, -0.063999996, -0.0244, -0.0104, -0.068399996, -0.0244, -0.0084999995, -0.0676, -0.027999999, -0.0077, -0.063999996, -0.0288, -0.0084999995, 0.0641, -0.030399999, -0.0041, 0.0685, -0.0286, 0.0104, 0.0685, -0.0286, -0.0041, 0.0641, -0.030399999, -0.0041, 0.0641, -0.030399999, 0.0104, 0.0685, -0.0286, 0.0104, 0.0641, -0.030399999, -0.0041, -0.063999996, -0.030599998, 0.0104, 0.0641, -0.030399999, 0.0104, 0.0685, -0.0286, -0.0041, 0.0641, -0.0286, -0.0084999995, 0.0641, -0.030399999, -0.0041, 0.0685, -0.0286, -0.0041, 0.0677, -0.0278, -0.0077, 0.0641, -0.0286, -0.0084999995, 0.0641, -0.0286, -0.0084999995, -0.063999996, -0.030599998, -0.0041, 0.0641, -0.030399999, -0.0041, 0.0641, -0.030399999, -0.0041, -0.063999996, -0.030599998, -0.0041, -0.063999996, -0.030599998, 0.0104, 0.0641, -0.0286, -0.0084999995, -0.063999996, -0.0288, -0.0084999995, -0.063999996, -0.030599998, -0.0041, -0.068399996, -0.0288, -0.0041, -0.063999996, -0.030599998, 0.0104, -0.063999996, -0.030599998, -0.0041, -0.063999996, -0.0288, -0.0084999995, -0.068399996, -0.0288, -0.0041, -0.063999996, -0.030599998, -0.0041, -0.068399996, -0.0288, -0.0041, -0.068399996, -0.0288, 0.0104, -0.063999996, -0.030599998, 0.0104, -0.063999996, -0.0288, -0.0084999995, -0.0676, -0.027999999, -0.0077, -0.068399996, -0.0288, -0.0041, -0.068399996, -0.0244, -0.0084999995, -0.0703, 0.0242, -0.0041, -0.070199996, -0.0244, -0.0041, -0.068399996, -0.0244, -0.0084999995, -0.0685, 0.0242, -0.0084999995, -0.0703, 0.0242, -0.0041, -0.0685, 0.0242, -0.0084999995, -0.0685, 0.0286, -0.0041, -0.0703, 0.0242, -0.0041, -0.0685, 0.0242, -0.0084999995, -0.0677, 0.0278, -0.0077, -0.0685, 0.0286, -0.0041, -0.0685, 0.0286, -0.0041, -0.0703, 0.0242, 0.0104, -0.0703, 0.0242, -0.0041, -0.0685, 0.0286, -0.0041, -0.0685, 0.0286, 0.0104, -0.0703, 0.0242, 0.0104, -0.070199996, -0.0244, -0.0041, -0.0703, 0.0242, -0.0041, -0.0703, 0.0242, 0.0104, -0.070199996, -0.0244, -0.0041, -0.0703, 0.0242, 0.0104, -0.070199996, -0.0244, 0.0104, -0.070199996, -0.0244, -0.0041, -0.070199996, -0.0244, 0.0104, -0.068399996, -0.0288, 0.0104, -0.070199996, -0.0244, -0.0041, -0.068399996, -0.0288, 0.0104, -0.068399996, -0.0288, -0.0041, -0.068399996, -0.0288, -0.0041, -0.068399996, -0.0244, -0.0084999995, -0.070199996, -0.0244, -0.0041, -0.068399996, -0.0288, -0.0041, -0.0676, -0.027999999, -0.0077, -0.068399996, -0.0244, -0.0084999995, 0.068399996, 0.0288, -0.0041, 0.063999996, 0.030599998, 0.0104, 0.063999996, 0.030599998, -0.0041, 0.068399996, 0.0288, -0.0041, 0.068399996, 0.0288, 0.0104, 0.063999996, 0.030599998, 0.0104, 0.063999996, 0.030599998, -0.0041, 0.063999996, 0.030599998, 0.0104, -0.0641, 0.030399999, 0.0104, 0.063999996, 0.0288, -0.0084999995, 0.068399996, 0.0288, -0.0041, 0.063999996, 0.030599998, -0.0041, 0.063999996, 0.0288, -0.0084999995, 0.0676, 0.027999999, -0.0077, 0.068399996, 0.0288, -0.0041, 0.063999996, 0.030599998, -0.0041, -0.0641, 0.0286, -0.0084999995, 0.063999996, 0.0288, -0.0084999995, 0.063999996, 0.030599998, -0.0041, -0.0641, 0.030399999, 0.0104, -0.0641, 0.030399999, -0.0041, 0.063999996, 0.030599998, -0.0041, -0.0641, 0.030399999, -0.0041, -0.0641, 0.0286, -0.0084999995, -0.0641, 0.030399999, -0.0041, -0.0641, 0.030399999, 0.0104, -0.0685, 0.0286, 0.0104, -0.0641, 0.030399999, -0.0041, -0.0685, 0.0286, 0.0104, -0.0685, 0.0286, -0.0041, -0.0685, 0.0286, -0.0041, -0.0641, 0.0286, -0.0084999995, -0.0641, 0.030399999, -0.0041, -0.0685, 0.0286, -0.0041, -0.0677, 0.0278, -0.0077, -0.0641, 0.0286, -0.0084999995)
+
 [sub_resource type="ArrayMesh" id="ArrayMesh_4dblr"]
 _surfaces = [{
 "aabb": AABB(-0.027081193, -0.027081339, -0.017037777, 0.054162383, 0.054162502, 0.037489414),
@@ -1115,6 +1120,12 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_yffrr")
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_onw5s"]
+data = PackedVector3Array(0.0703, -0.0242, -0.0041, 0.068399996, 0.0244, -0.0084999995, 0.0685, -0.0242, -0.0084999995, 0.0685, -0.0242, -0.0084999995, 0.0685, -0.0286, -0.0041, 0.0703, -0.0242, -0.0041, 0.0685, -0.0242, -0.0084999995, 0.0677, -0.0278, -0.0077, 0.0685, -0.0286, -0.0041, 0.0685, -0.0286, -0.0041, 0.0703, -0.0242, 0.0104, 0.0703, -0.0242, -0.0041, 0.0685, -0.0286, -0.0041, 0.0685, -0.0286, 0.0104, 0.0703, -0.0242, 0.0104, 0.070199996, 0.0244, -0.0041, 0.0703, -0.0242, -0.0041, 0.0703, -0.0242, 0.0104, 0.0703, -0.0242, -0.0041, 0.070199996, 0.0244, -0.0041, 0.068399996, 0.0244, -0.0084999995, 0.070199996, 0.0244, -0.0041, 0.0703, -0.0242, 0.0104, 0.070199996, 0.0244, 0.0104, 0.070199996, 0.0244, -0.0041, 0.070199996, 0.0244, 0.0104, 0.068399996, 0.0288, 0.0104, 0.070199996, 0.0244, -0.0041, 0.068399996, 0.0288, 0.0104, 0.068399996, 0.0288, -0.0041, 0.068399996, 0.0288, -0.0041, 0.068399996, 0.0244, -0.0084999995, 0.070199996, 0.0244, -0.0041, 0.068399996, 0.0288, -0.0041, 0.0676, 0.027999999, -0.0077, 0.068399996, 0.0244, -0.0084999995, 0.0685, -0.0242, -0.0084999995, 0.063999996, 0.0244, -0.0104, 0.0641, -0.0242, -0.0104, 0.0685, -0.0242, -0.0084999995, 0.068399996, 0.0244, -0.0084999995, 0.063999996, 0.0244, -0.0104, 0.068399996, 0.0244, -0.0084999995, 0.063999996, 0.0288, -0.0084999995, 0.063999996, 0.0244, -0.0104, 0.068399996, 0.0244, -0.0084999995, 0.0676, 0.027999999, -0.0077, 0.063999996, 0.0288, -0.0084999995, 0.063999996, 0.0288, -0.0084999995, -0.0641, 0.0242, -0.0104, 0.063999996, 0.0244, -0.0104, 0.0641, -0.0242, -0.0104, 0.063999996, 0.0244, -0.0104, -0.0641, 0.0242, -0.0104, 0.063999996, 0.0288, -0.0084999995, -0.0641, 0.0286, -0.0084999995, -0.0641, 0.0242, -0.0104, 0.0641, -0.0286, -0.0084999995, 0.0685, -0.0242, -0.0084999995, 0.0641, -0.0242, -0.0104, 0.0641, -0.0286, -0.0084999995, 0.0677, -0.0278, -0.0077, 0.0685, -0.0242, -0.0084999995, 0.0641, -0.0242, -0.0104, -0.063999996, -0.0288, -0.0084999995, 0.0641, -0.0286, -0.0084999995, -0.0641, 0.0286, -0.0084999995, -0.0685, 0.0242, -0.0084999995, -0.0641, 0.0242, -0.0104, -0.0641, 0.0286, -0.0084999995, -0.0677, 0.0278, -0.0077, -0.0685, 0.0242, -0.0084999995, 0.0641, -0.0242, -0.0104, -0.0641, 0.0242, -0.0104, -0.063999996, -0.0244, -0.0104, -0.063999996, -0.0244, -0.0104, -0.0641, 0.0242, -0.0104, -0.0685, 0.0242, -0.0084999995, 0.0641, -0.0242, -0.0104, -0.063999996, -0.0244, -0.0104, -0.063999996, -0.0288, -0.0084999995, -0.063999996, -0.0244, -0.0104, -0.0685, 0.0242, -0.0084999995, -0.068399996, -0.0244, -0.0084999995, -0.068399996, -0.0244, -0.0084999995, -0.063999996, -0.0288, -0.0084999995, -0.063999996, -0.0244, -0.0104, -0.068399996, -0.0244, -0.0084999995, -0.0676, -0.027999999, -0.0077, -0.063999996, -0.0288, -0.0084999995, 0.0641, -0.030399999, -0.0041, 0.0685, -0.0286, 0.0104, 0.0685, -0.0286, -0.0041, 0.0641, -0.030399999, -0.0041, 0.0641, -0.030399999, 0.0104, 0.0685, -0.0286, 0.0104, 0.0641, -0.030399999, -0.0041, -0.063999996, -0.030599998, 0.0104, 0.0641, -0.030399999, 0.0104, 0.0685, -0.0286, -0.0041, 0.0641, -0.0286, -0.0084999995, 0.0641, -0.030399999, -0.0041, 0.0685, -0.0286, -0.0041, 0.0677, -0.0278, -0.0077, 0.0641, -0.0286, -0.0084999995, 0.0641, -0.0286, -0.0084999995, -0.063999996, -0.030599998, -0.0041, 0.0641, -0.030399999, -0.0041, 0.0641, -0.030399999, -0.0041, -0.063999996, -0.030599998, -0.0041, -0.063999996, -0.030599998, 0.0104, 0.0641, -0.0286, -0.0084999995, -0.063999996, -0.0288, -0.0084999995, -0.063999996, -0.030599998, -0.0041, -0.068399996, -0.0288, -0.0041, -0.063999996, -0.030599998, 0.0104, -0.063999996, -0.030599998, -0.0041, -0.063999996, -0.0288, -0.0084999995, -0.068399996, -0.0288, -0.0041, -0.063999996, -0.030599998, -0.0041, -0.068399996, -0.0288, -0.0041, -0.068399996, -0.0288, 0.0104, -0.063999996, -0.030599998, 0.0104, -0.063999996, -0.0288, -0.0084999995, -0.0676, -0.027999999, -0.0077, -0.068399996, -0.0288, -0.0041, -0.068399996, -0.0244, -0.0084999995, -0.0703, 0.0242, -0.0041, -0.070199996, -0.0244, -0.0041, -0.068399996, -0.0244, -0.0084999995, -0.0685, 0.0242, -0.0084999995, -0.0703, 0.0242, -0.0041, -0.0685, 0.0242, -0.0084999995, -0.0685, 0.0286, -0.0041, -0.0703, 0.0242, -0.0041, -0.0685, 0.0242, -0.0084999995, -0.0677, 0.0278, -0.0077, -0.0685, 0.0286, -0.0041, -0.0685, 0.0286, -0.0041, -0.0703, 0.0242, 0.0104, -0.0703, 0.0242, -0.0041, -0.0685, 0.0286, -0.0041, -0.0685, 0.0286, 0.0104, -0.0703, 0.0242, 0.0104, -0.070199996, -0.0244, -0.0041, -0.0703, 0.0242, -0.0041, -0.0703, 0.0242, 0.0104, -0.070199996, -0.0244, -0.0041, -0.0703, 0.0242, 0.0104, -0.070199996, -0.0244, 0.0104, -0.070199996, -0.0244, -0.0041, -0.070199996, -0.0244, 0.0104, -0.068399996, -0.0288, 0.0104, -0.070199996, -0.0244, -0.0041, -0.068399996, -0.0288, 0.0104, -0.068399996, -0.0288, -0.0041, -0.068399996, -0.0288, -0.0041, -0.068399996, -0.0244, -0.0084999995, -0.070199996, -0.0244, -0.0041, -0.068399996, -0.0288, -0.0041, -0.0676, -0.027999999, -0.0077, -0.068399996, -0.0244, -0.0084999995, 0.068399996, 0.0288, -0.0041, 0.063999996, 0.030599998, 0.0104, 0.063999996, 0.030599998, -0.0041, 0.068399996, 0.0288, -0.0041, 0.068399996, 0.0288, 0.0104, 0.063999996, 0.030599998, 0.0104, 0.063999996, 0.030599998, -0.0041, 0.063999996, 0.030599998, 0.0104, -0.0641, 0.030399999, 0.0104, 0.063999996, 0.0288, -0.0084999995, 0.068399996, 0.0288, -0.0041, 0.063999996, 0.030599998, -0.0041, 0.063999996, 0.0288, -0.0084999995, 0.0676, 0.027999999, -0.0077, 0.068399996, 0.0288, -0.0041, 0.063999996, 0.030599998, -0.0041, -0.0641, 0.0286, -0.0084999995, 0.063999996, 0.0288, -0.0084999995, 0.063999996, 0.030599998, -0.0041, -0.0641, 0.030399999, 0.0104, -0.0641, 0.030399999, -0.0041, 0.063999996, 0.030599998, -0.0041, -0.0641, 0.030399999, -0.0041, -0.0641, 0.0286, -0.0084999995, -0.0641, 0.030399999, -0.0041, -0.0641, 0.030399999, 0.0104, -0.0685, 0.0286, 0.0104, -0.0641, 0.030399999, -0.0041, -0.0685, 0.0286, 0.0104, -0.0685, 0.0286, -0.0041, -0.0685, 0.0286, -0.0041, -0.0641, 0.0286, -0.0084999995, -0.0641, 0.030399999, -0.0041, -0.0685, 0.0286, -0.0041, -0.0677, 0.0278, -0.0077, -0.0641, 0.0286, -0.0084999995)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_xaonw"]
+data = PackedVector3Array(-0.0202, 0.0212, 0.1858, 0.0202, 0.0212, -0.1104, 0.0202, 0.0212, 0.1858, -0.0202, 0.0212, 0.1858, -0.0202, 0.0212, -0.1104, 0.0202, 0.0212, -0.1104, -0.0202, -0.0212, -0.1104, 0.0202, -0.0212, 0.1858, 0.0202, -0.0212, -0.1104, -0.0202, -0.0212, -0.1104, -0.0202, -0.0212, 0.1858, 0.0202, -0.0212, 0.1858, 0.0202, 0.0212, 0.1858, 0.0202, -0.0212, -0.1104, 0.0202, -0.0212, 0.1858, 0.0202, 0.0212, 0.1858, 0.0202, 0.0212, -0.1104, 0.0202, -0.0212, -0.1104, -0.0202, -0.0212, 0.1858, -0.0202, 0.0212, -0.1104, -0.0202, 0.0212, 0.1858, -0.0202, -0.0212, 0.1858, -0.0202, -0.0212, -0.1104, -0.0202, 0.0212, -0.1104, -0.0321, 0.022799999, -0.110199995, -0.0424, -0.033, -0.1204, -0.0424, 0.033, -0.120299995, -0.0321, 0.022799999, -0.110199995, -0.0321, -0.022799999, -0.110199995, -0.0424, -0.033, -0.1204, -0.0424, 0.033, -0.120299995, 0.0321, 0.022799999, -0.110199995, -0.0321, 0.022799999, -0.110199995, -0.0424, 0.033, -0.120299995, 0.0424, 0.033, -0.1204, 0.0321, 0.022799999, -0.110199995, 0.0424, 0.033, -0.1204, 0.0321, -0.022799999, -0.110199995, 0.0321, 0.022799999, -0.110199995, 0.0424, 0.033, -0.1204, 0.0424, -0.033, -0.120299995, 0.0321, -0.022799999, -0.110199995, 0.0424, -0.033, -0.120299995, -0.0321, -0.022799999, -0.110199995, 0.0321, -0.022799999, -0.110199995, 0.0424, -0.033, -0.120299995, -0.0424, -0.033, -0.1204, -0.0321, -0.022799999, -0.110199995, -0.0424, 0.033, -0.141, -0.032199997, -0.022799999, -0.1512, -0.032199997, 0.022799999, -0.1512, -0.0424, 0.033, -0.141, -0.0424, -0.033, -0.141, -0.032199997, -0.022799999, -0.1512, -0.032199997, 0.022799999, -0.1512, 0.0424, 0.033, -0.141, -0.0424, 0.033, -0.141, -0.032199997, 0.022799999, -0.1512, 0.032199997, 0.022799999, -0.1512, 0.0424, 0.033, -0.141, 0.032199997, 0.022799999, -0.1512, 0.0424, -0.033, -0.141, 0.0424, 0.033, -0.141, 0.032199997, 0.022799999, -0.1512, 0.032199997, -0.022799999, -0.1512, 0.0424, -0.033, -0.141, 0.032199997, -0.022799999, -0.1512, -0.0424, -0.033, -0.141, 0.0424, -0.033, -0.141, 0.032199997, -0.022799999, -0.1512, -0.032199997, -0.022799999, -0.1512, -0.0424, -0.033, -0.141, -0.032199997, 0.022799999, -0.1512, 0.032199997, -0.022799999, -0.1512, 0.032199997, 0.022799999, -0.1512, -0.032199997, 0.022799999, -0.1512, -0.032199997, -0.022799999, -0.1512, 0.032199997, -0.022799999, -0.1512, -0.0202, 0.0212, -0.1104, 0.0321, 0.022799999, -0.110199995, 0.0202, 0.0212, -0.1104, 0.0202, 0.0212, -0.1104, 0.0321, 0.022799999, -0.110199995, 0.0321, -0.022799999, -0.110199995, -0.0202, 0.0212, -0.1104, -0.0321, 0.022799999, -0.110199995, 0.0321, 0.022799999, -0.110199995, 0.0202, 0.0212, -0.1104, 0.0321, -0.022799999, -0.110199995, 0.0202, -0.0212, -0.1104, -0.0202, -0.0212, -0.1104, -0.0321, 0.022799999, -0.110199995, -0.0202, 0.0212, -0.1104, 0.0202, -0.0212, -0.1104, 0.0321, -0.022799999, -0.110199995, -0.0321, -0.022799999, -0.110199995, -0.0202, -0.0212, -0.1104, -0.0321, -0.022799999, -0.110199995, -0.0321, 0.022799999, -0.110199995, 0.0202, -0.0212, -0.1104, -0.0321, -0.022799999, -0.110199995, -0.0202, -0.0212, -0.1104, -0.0424, 0.033, -0.120299995, 0.0424, 0.033, -0.141, 0.0424, 0.033, -0.1204, -0.0424, 0.033, -0.120299995, -0.0424, 0.033, -0.141, 0.0424, 0.033, -0.141, 0.0424, 0.033, -0.1204, 0.0424, -0.033, -0.141, 0.0424, -0.033, -0.120299995, 0.0424, 0.033, -0.1204, 0.0424, 0.033, -0.141, 0.0424, -0.033, -0.141, 0.0424, -0.033, -0.120299995, -0.0424, -0.033, -0.141, -0.0424, -0.033, -0.1204, 0.0424, -0.033, -0.120299995, 0.0424, -0.033, -0.141, -0.0424, -0.033, -0.141, -0.0424, -0.033, -0.1204, -0.0424, 0.033, -0.141, -0.0424, 0.033, -0.120299995, -0.0424, -0.033, -0.1204, -0.0424, -0.033, -0.141, -0.0424, 0.033, -0.141)
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_ogel0"]
 _surfaces = [{
@@ -3599,9 +3610,15 @@ mesh = SubResource("ArrayMesh_lpwae")
 
 [node name="R_Boutons_GRP" type="Node3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP" unique_id=829047404]
 
-[node name="R_Bouton_001_HI" type="MeshInstance3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP" unique_id=2047324312]
+[node name="bouton_moteur_d" type="MeshInstance3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP" unique_id=2047324312]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2417986, -0.14094286, -0.6989854)
 mesh = SubResource("ArrayMesh_f7kln")
+
+[node name="InteractableAreaButton" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/bouton_moteur_d" unique_id=1000181397 instance=ExtResource("3_onw5s")]
+button = NodePath("../../boutton_moteur_d")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/bouton_moteur_d/InteractableAreaButton" unique_id=839969143]
+shape = SubResource("ConcavePolygonShape3D_4ne24")
 
 [node name="7" type="MeshInstance3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP" unique_id=635193632]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2510067, -0.5733405, -0.7204809)
@@ -3609,6 +3626,7 @@ mesh = SubResource("ArrayMesh_agurh")
 
 [node name="InteractableAreaButton" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/7" unique_id=153062173 instance=ExtResource("3_onw5s")]
 button = NodePath("..")
+duration = 0.5
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/7/InteractableAreaButton" unique_id=1058419253]
 shape = SubResource("ConcavePolygonShape3D_mtpqv")
@@ -3619,6 +3637,7 @@ mesh = SubResource("ArrayMesh_gdvhk")
 
 [node name="InteractableAreaButton" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/8" unique_id=557623310 instance=ExtResource("3_onw5s")]
 button = NodePath("..")
+duration = 0.5
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/8/InteractableAreaButton" unique_id=1524272077]
 shape = SubResource("ConcavePolygonShape3D_wwykf")
@@ -3629,6 +3648,7 @@ mesh = SubResource("ArrayMesh_dxi2v")
 
 [node name="InteractableAreaButton" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/9" unique_id=1139542044 instance=ExtResource("3_onw5s")]
 button = NodePath("..")
+duration = 0.5
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/9/InteractableAreaButton" unique_id=117702275]
 shape = SubResource("ConcavePolygonShape3D_m5bmf")
@@ -3639,6 +3659,7 @@ mesh = SubResource("ArrayMesh_iswcw")
 
 [node name="InteractableAreaButton" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/6" unique_id=1779859503 instance=ExtResource("3_onw5s")]
 button = NodePath("..")
+duration = 0.5
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/6/InteractableAreaButton" unique_id=239989094]
 shape = SubResource("ConcavePolygonShape3D_to0u6")
@@ -3649,6 +3670,7 @@ mesh = SubResource("ArrayMesh_u2m55")
 
 [node name="InteractableAreaButton" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/5" unique_id=753261771 instance=ExtResource("3_onw5s")]
 button = NodePath("..")
+duration = 0.5
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/5/InteractableAreaButton" unique_id=1517153862]
 shape = SubResource("ConcavePolygonShape3D_crn26")
@@ -3659,6 +3681,7 @@ mesh = SubResource("ArrayMesh_8epnd")
 
 [node name="InteractableAreaButton" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/4" unique_id=2098834462 instance=ExtResource("3_onw5s")]
 button = NodePath("../../5")
+duration = 0.5
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/4/InteractableAreaButton" unique_id=1693358953]
 shape = SubResource("ConcavePolygonShape3D_bkgh0")
@@ -3669,6 +3692,7 @@ mesh = SubResource("ArrayMesh_g7lkv")
 
 [node name="InteractableAreaButton" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/3" unique_id=730025476 instance=ExtResource("3_onw5s")]
 button = NodePath("..")
+duration = 0.5
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/3/InteractableAreaButton" unique_id=1553483890]
 shape = SubResource("ConcavePolygonShape3D_7forv")
@@ -3679,6 +3703,7 @@ mesh = SubResource("ArrayMesh_8m8el")
 
 [node name="InteractableAreaButton" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/2" unique_id=501772180 instance=ExtResource("3_onw5s")]
 button = NodePath("..")
+duration = 0.5
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/2/InteractableAreaButton" unique_id=492453294]
 shape = SubResource("ConcavePolygonShape3D_0xudi")
@@ -3689,6 +3714,7 @@ mesh = SubResource("ArrayMesh_ip2tx")
 
 [node name="InteractableAreaButton" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/1" unique_id=1808503093 instance=ExtResource("3_onw5s")]
 button = NodePath("..")
+duration = 0.5
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/1/InteractableAreaButton" unique_id=1274043536]
 shape = SubResource("ConcavePolygonShape3D_luu5d")
@@ -3699,16 +3725,32 @@ mesh = SubResource("ArrayMesh_kl2tb")
 
 [node name="InteractableAreaButton" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/0" unique_id=12984691 instance=ExtResource("3_onw5s")]
 button = NodePath("..")
+duration = 0.5
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/0/InteractableAreaButton" unique_id=769350680]
 shape = SubResource("ConcavePolygonShape3D_h4s8h")
 
-[node name="R_Bouton_012_HI" type="MeshInstance3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP" unique_id=98640915]
+[node name="boutton_moteur_d" type="MeshInstance3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP" unique_id=98640915]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2417986, -0.013175609, -0.6989854)
 mesh = SubResource("ArrayMesh_r8gm7")
 
-[node name="R_Levier_HI" type="MeshInstance3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP" unique_id=779859306]
+[node name="InteractableAreaButton" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/boutton_moteur_d" unique_id=1333502538 instance=ExtResource("3_onw5s")]
+button = NodePath("..")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/R_Boutons_GRP/boutton_moteur_d/InteractableAreaButton" unique_id=57893782]
+shape = SubResource("ConcavePolygonShape3D_onw5s")
+
+[node name="InteractableHinge" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP" unique_id=735279552 instance=ExtResource("4_isdoj")]
+
+[node name="levier" type="Node3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/InteractableHinge" unique_id=279385960]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0966306, -0.5247467, -0.81113106)
+
+[node name="InteractableHandle" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/InteractableHinge/levier" unique_id=1276365895 instance=ExtResource("5_0jkr4")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/InteractableHinge/levier/InteractableHandle" unique_id=2015035882]
+shape = SubResource("ConcavePolygonShape3D_xaonw")
+
+[node name="R_Levier_HI" type="MeshInstance3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP/InteractableHinge/levier/InteractableHandle" unique_id=779859306]
 mesh = SubResource("ArrayMesh_tnm45")
 
 [node name="R_PorteBoutons_GRP" type="Node3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_MeubledeCommande_GRP" unique_id=1473818451]
@@ -3934,6 +3976,7 @@ mesh = SubResource("ArrayMesh_wdvyg")
 
 [node name="InteractableAreaButton" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Boutons_GRP/heure" unique_id=30360370 instance=ExtResource("3_onw5s")]
 button = NodePath("..")
+displacement = Vector3(0, 0, -0.02)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Boutons_GRP/heure/InteractableAreaButton" unique_id=1572766081]
 shape = SubResource("ConcavePolygonShape3D_qbnna")
@@ -3944,6 +3987,7 @@ mesh = SubResource("ArrayMesh_lk36e")
 
 [node name="InteractableAreaButton" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Boutons_GRP/mois" unique_id=115921247 instance=ExtResource("3_onw5s")]
 button = NodePath("..")
+displacement = Vector3(0, 0, -0.02)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Boutons_GRP/mois/InteractableAreaButton" unique_id=1997078792]
 shape = SubResource("ConcavePolygonShape3D_4b5g4")
@@ -3954,6 +3998,7 @@ mesh = SubResource("ArrayMesh_2nifs")
 
 [node name="InteractableAreaButton" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Boutons_GRP/validation" unique_id=596153676 instance=ExtResource("3_onw5s")]
 button = NodePath("..")
+displacement = Vector3(0, 0, -0.02)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Boutons_GRP/validation/InteractableAreaButton" unique_id=714922188]
 shape = SubResource("ConcavePolygonShape3D_33mnf")

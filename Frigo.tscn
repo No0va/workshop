@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://cje5jaooco7dw"]
 
-[ext_resource type="Script" uid="uid://c8gx2wc7hsxf5" path="res://addons/godot-xr-tools/interactables/interactable_hinge.gd" id="1_gvltv"]
-[ext_resource type="Script" uid="uid://dlojnwxo25bky" path="res://addons/godot-xr-tools/interactables/interactable_handle.gd" id="2_sjhnu"]
+[ext_resource type="PackedScene" uid="uid://bnvxqb33lltmj" path="res://addons/godot-xr-tools/interactables/interactable_hinge.tscn" id="1_gvltv"]
+[ext_resource type="PackedScene" uid="uid://bddj5m7ull6g0" path="res://addons/godot-xr-tools/interactables/interactable_handle.tscn" id="2_sjhnu"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_teoiv"]
 resource_name = "standardSurface1"
@@ -366,39 +366,38 @@ _data = {
 
 [node name="MINI_FRIGO" type="Node3D" parent="MINI_FRIGO" unique_id=963643471]
 
-[node name="XRToolsInteractableHinge" type="Node3D" parent="MINI_FRIGO/MINI_FRIGO" unique_id=435020733]
-script = ExtResource("1_gvltv")
-metadata/_custom_type_script = "uid://c8gx2wc7hsxf5"
+[node name="InteractableHinge" parent="MINI_FRIGO/MINI_FRIGO" unique_id=530406222 instance=ExtResource("1_gvltv")]
 
-[node name="XRToolsInteractableHandle" type="RigidBody3D" parent="MINI_FRIGO/MINI_FRIGO/XRToolsInteractableHinge" unique_id=1303967587]
-script = ExtResource("2_sjhnu")
-metadata/_custom_type_script = "uid://dlojnwxo25bky"
+[node name="InteractableHandle" parent="MINI_FRIGO/MINI_FRIGO/InteractableHinge" unique_id=1849353233 instance=ExtResource("2_sjhnu")]
 
-[node name="Porte" type="Node3D" parent="MINI_FRIGO/MINI_FRIGO/XRToolsInteractableHinge/XRToolsInteractableHandle" unique_id=401672423]
+[node name="Porte" type="Node3D" parent="MINI_FRIGO/MINI_FRIGO/InteractableHinge/InteractableHandle" unique_id=401672423]
 
-[node name="post_it" type="MeshInstance3D" parent="MINI_FRIGO/MINI_FRIGO/XRToolsInteractableHinge/XRToolsInteractableHandle/Porte" unique_id=365849261]
+[node name="post_it" type="MeshInstance3D" parent="MINI_FRIGO/MINI_FRIGO/InteractableHinge/InteractableHandle/Porte" unique_id=365849261]
 transform = Transform3D(0, 10.567589, 0, -5.4389906, 0, -1.2299045, -1.2299045, 0, 5.4389906, 0.35453224, 0.73579746, -0.107542746)
 mesh = SubResource("ArrayMesh_x8yf7")
 
-[node name="scotch" type="MeshInstance3D" parent="MINI_FRIGO/MINI_FRIGO/XRToolsInteractableHinge/XRToolsInteractableHandle/Porte" unique_id=1806113216]
+[node name="scotch" type="MeshInstance3D" parent="MINI_FRIGO/MINI_FRIGO/InteractableHinge/InteractableHandle/Porte" unique_id=1806113216]
 transform = Transform3D(0, 1, 0, -0.5533245, 0, -0.1683558, -0.038964033, 0, 2.3908045, 0.35346237, 0.76155305, -0.09952659)
 mesh = SubResource("ArrayMesh_15da1")
 
-[node name="porte" type="MeshInstance3D" parent="MINI_FRIGO/MINI_FRIGO/XRToolsInteractableHinge/XRToolsInteractableHandle/Porte" unique_id=1755238767]
+[node name="porte" type="MeshInstance3D" parent="MINI_FRIGO/MINI_FRIGO/InteractableHinge/InteractableHandle/Porte" unique_id=1755238767]
 transform = Transform3D(42.5377, 0, 0, 0, 80.60124, 0, 0, 0, 54.20457, 0.017902743, 0.4, 3.87042e-15)
 mesh = SubResource("ArrayMesh_g52eb")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="MINI_FRIGO/MINI_FRIGO/XRToolsInteractableHinge/XRToolsInteractableHandle" unique_id=373557348]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MINI_FRIGO/MINI_FRIGO/InteractableHinge/InteractableHandle" unique_id=373557348]
 transform = Transform3D(42.5377, 0, 0, 0, 80.60124, 0, 0, 0, 54.20457, 0.017902743, 0.4, 3.87042e-15)
 shape = SubResource("ConvexPolygonShape3D_cji7q")
 
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="MINI_FRIGO/MINI_FRIGO/XRToolsInteractableHinge/XRToolsInteractableHandle" unique_id=1682459490]
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="MINI_FRIGO/MINI_FRIGO/InteractableHinge/InteractableHandle" unique_id=1682459490]
 transform = Transform3D(0, 1, 0, -0.5533245, 0, -0.1683558, -0.038964033, 0, 2.3908045, 0.35346237, 0.76155305, -0.09952659)
 shape = SubResource("ConvexPolygonShape3D_poqjl")
 
-[node name="CollisionShape3D3" type="CollisionShape3D" parent="MINI_FRIGO/MINI_FRIGO/XRToolsInteractableHinge/XRToolsInteractableHandle" unique_id=943160167]
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="MINI_FRIGO/MINI_FRIGO/InteractableHinge/InteractableHandle" unique_id=943160167]
 transform = Transform3D(0, 10.567589, 0, -5.4389906, 0, -1.2299045, -1.2299045, 0, 5.4389906, 0.35453224, 0.73579746, -0.107542746)
 shape = SubResource("ConvexPolygonShape3D_5t1jg")
+
+[node name="HingeJoint3D" type="HingeJoint3D" parent="MINI_FRIGO/MINI_FRIGO/InteractableHinge" unique_id=1212134237]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20052144, 0.066595405, -0.19020924)
 
 [node name="Mini_fridge" type="Node3D" parent="MINI_FRIGO/MINI_FRIGO" unique_id=1292102995]
 transform = Transform3D(42.155067, 0, 0, 0, 79.90259, 0, 0, 0, 53.056812, 0, 0.4, 0)
