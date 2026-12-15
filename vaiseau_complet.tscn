@@ -3635,14 +3635,17 @@ mesh = SubResource("ArrayMesh_blifh")
 
 [node name="SnapZone_r" parent="PourNosGDDAmour 1/disjoncteur/snapzone" unique_id=1392451160 instance=ExtResource("4_qsvuy")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -2.15805, 1.6615742, 0.41197836)
+cartouche = null
 grab_distance = 0.05
 
 [node name="SnapZone_v" parent="PourNosGDDAmour 1/disjoncteur/snapzone" unique_id=115789820 instance=ExtResource("4_qsvuy")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -2.1580505, 1.6615742, 0.60128427)
+cartouche = null
 grab_distance = 0.05
 
 [node name="SnapZone_b" parent="PourNosGDDAmour 1/disjoncteur/snapzone" unique_id=1681020606 instance=ExtResource("4_qsvuy")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -2.15805, 1.6615742, 0.23473954)
+cartouche = null
 grab_distance = 0.05
 
 [node name="Prise_v" type="MeshInstance3D" parent="PourNosGDDAmour 1/disjoncteur" unique_id=532623971]
@@ -3910,8 +3913,9 @@ mesh = SubResource("ArrayMesh_b8pyp")
 transform = Transform3D(0.3420201, 0, -0.9396927, 0, 1, 0, 0.9396927, 0, 0.3420201, 5.150386, 1.150154, -1.2070234)
 mesh = SubResource("ArrayMesh_4h43d")
 
-[node name="SnapZone" parent="PourNosGDDAmour 1/periscope/Console" unique_id=2058220978 instance=ExtResource("4_qsvuy")]
+[node name="Fente" parent="PourNosGDDAmour 1/periscope/Console" unique_id=2058220978 instance=ExtResource("4_qsvuy")]
 transform = Transform3D(0.99990374, 0, 0.013959885, 0, 1, 0, -0.013959885, 0, 0.99990374, 0.021533966, 0.07387483, -6.198883e-05)
+cartouche = null
 grab_distance = 0.095
 
 [node name="Contour_Disque" type="MeshInstance3D" parent="PourNosGDDAmour 1/periscope" unique_id=485573698]
@@ -3963,6 +3967,7 @@ transform = Transform3D(0.17364764, 0, 0.9848079, 0, 1, 0, -0.9848079, 0, 0.1736
 mesh = SubResource("ArrayMesh_8sx22")
 
 [node name="Flèche Gauche" parent="PourNosGDDAmour 1/periscope/fleche/Flech_Gauche" unique_id=2059196014 instance=ExtResource("4_3yge0")]
+unique_name_in_owner = true
 button = NodePath("..")
 duration = 0.5
 
@@ -3974,6 +3979,7 @@ transform = Transform3D(-0.17364812, 0, -0.9848078, 0, 1, 0, 0.9848078, 0, -0.17
 mesh = SubResource("ArrayMesh_tktnd")
 
 [node name="Fleche Droite" parent="PourNosGDDAmour 1/periscope/fleche/Fleche_Droite" unique_id=518195148 instance=ExtResource("4_3yge0")]
+unique_name_in_owner = true
 button = NodePath("..")
 duration = 0.5
 
@@ -4230,7 +4236,6 @@ transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0,
 shape = SubResource("ConcavePolygonShape3D_hk67u")
 
 [node name="InteractableHinge" parent="mini_frigo/MINI_FRIGO_LOW" unique_id=937831948 instance=ExtResource("44_2j5gq")]
-transform = Transform3D(0.99999964, 0, 0, 0, 0.99999964, 0, 0, 0, 0.99999964, 0, 0, 0)
 
 [node name="HingeJoint3D" type="HingeJoint3D" parent="mini_frigo/MINI_FRIGO_LOW/InteractableHinge" unique_id=640968682]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.56141996, 0.55848026, -1.2956626)
@@ -4238,7 +4243,6 @@ node_a = NodePath("../../Base/StaticBody3D")
 node_b = NodePath("../../InteractableHandle")
 
 [node name="InteractableHandle" parent="mini_frigo/MINI_FRIGO_LOW" unique_id=1225319705 instance=ExtResource("45_qurwl")]
-transform = Transform3D(0.9999996, 0, 0, 0, 0.9999996, 0, 0, 0, 0.9999996, 0, 0, 0)
 enabled = false
 release_mode = 1
 
@@ -4350,5 +4354,7 @@ transform = Transform3D(-0.006675929, 0, 0.0074452646, 0, 0.01, 0, -0.0074452646
 [connection signal="has_picked_up" from="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_v" to="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_r" method="_on_snap_zone_v_has_picked_up"]
 [connection signal="has_dropped" from="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_b" to="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_r" method="_on_snap_zone_b_has_dropped"]
 [connection signal="has_picked_up" from="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_b" to="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_r" method="_on_snap_zone_b_has_picked_up"]
+[connection signal="fente_rempli" from="PourNosGDDAmour 1/periscope/Console/Fente" to="PourNosGDDAmour 1/periscope/fleche/Flech_Gauche/Flèche Gauche" method="_on_fente_fente_rempli"]
+[connection signal="has_picked_up" from="PourNosGDDAmour 1/periscope/Console/Fente" to="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_r" method="_on_snap_zone_has_picked_up"]
 [connection signal="button_pressed" from="PourNosGDDAmour 1/periscope/fleche/Flech_Gauche/Flèche Gauche" to="PourNosGDDAmour 1/periscope/fleche/Fleche_Droite/Fleche Droite" method="_on_flèche_gauche_button_pressed"]
 [connection signal="button_pressed" from="PourNosGDDAmour 1/periscope/fleche/Fleche_Droite/Fleche Droite" to="PourNosGDDAmour 1/periscope/fleche/Flech_Gauche/Flèche Gauche" method="_on_fleche_droite_button_pressed"]

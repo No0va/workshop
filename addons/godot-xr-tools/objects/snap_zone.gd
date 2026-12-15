@@ -15,6 +15,7 @@ signal highlight_updated(pickable, enable)
 # Signal emitted when the highlight state changes
 signal close_highlight_updated(pickable, enable)
 
+signal fente_rempli
 
 ## Enumeration of snap mode
 enum SnapMode {
@@ -25,6 +26,9 @@ enum SnapMode {
 var v_snap = false
 var r_snap = false
 var b_snap = false
+
+@export var cartouche = false
+
 
 ## Enable or disable snap-zone
 @export var enabled : bool = true: set = _set_enabled
@@ -357,3 +361,6 @@ func _on_snap_zone_v_has_dropped() -> void:
 
 func _on_snap_zone_b_has_dropped() -> void:
 	b_snap = false
+
+func _on_snap_zone_has_picked_up(what: Variant) -> void:
+	fente_rempli.emit()
