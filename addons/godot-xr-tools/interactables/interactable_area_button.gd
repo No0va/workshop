@@ -136,7 +136,8 @@ func _on_button_pressed_2(button: Variant) -> void:
 		print(mois_selectionee) 
 
 
+func _on_flèche_gauche_button_pressed(button: Variant) -> void:
+	print("LFI")
 
-
-func _on_button_pressed(button: Variant) -> void:
-	print("ok")
+func _on_fleche_droite_button_pressed(button: Variant) -> void:
+	print("RN c'est caca")
