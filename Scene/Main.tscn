@@ -147,6 +147,7 @@ mesh = SubResource("PlaneMesh_kd4pp")
 
 [node name="Lumiere_Ambiance_01" type="AreaLight3D" parent="." unique_id=1200058537]
 transform = Transform3D(0.6327645, 0.0029494495, -0.77433866, 0.773883, -0.036922585, 0.63225144, -0.026725793, -0.9993138, -0.02564583, -1.9497765, 1.7856987, -0.51416695)
+visible = false
 light_color = Color(0.86, 0.72455, 0.47300002, 1)
 light_energy = 0.1
 light_indirect_energy = 3.667
@@ -158,6 +159,7 @@ area_size = Vector2(0.968561, 0.019632459)
 
 [node name="Lumiere_Ambiance_02" type="AreaLight3D" parent="." unique_id=430519077]
 transform = Transform3D(0.99954563, -0.027072184, 0.013255874, -0.009718861, -0.70571613, -0.708428, 0.02853358, 0.7079773, -0.70565856, 1.2564495, 1.4592285, -7.7476068)
+visible = false
 light_color = Color(0.85882354, 0.7254902, 0.4745098, 1)
 light_energy = 0.209
 light_indirect_energy = 3.667
@@ -168,6 +170,7 @@ area_size = Vector2(3.5011787, 0.012149811)
 
 [node name="Lumiere_Ambiance_05" type="AreaLight3D" parent="." unique_id=1170052913]
 transform = Transform3D(0.99954563, -0.027072184, 0.013255873, -0.009718861, -0.70571613, -0.708428, 0.02853358, 0.7079773, -0.70565856, 1.6531129, 1.9927082, -8.104084)
+visible = false
 light_energy = 0.094
 light_indirect_energy = 3.667
 light_volumetric_fog_energy = 1.911
@@ -178,6 +181,7 @@ area_size = Vector2(3.5011787, 0.012149811)
 
 [node name="Lumiere_Ext" type="SpotLight3D" parent="." unique_id=1372832712]
 transform = Transform3D(0.98646176, 0.09028085, 0.13690373, 0.028209217, -0.9157941, 0.40065643, 0.16154721, -0.39137027, -0.90594256, 0.5041053, 6.457589, -14.422405)
+visible = false
 light_energy = 0.415
 shadow_bias = 8.463
 shadow_normal_bias = 2.992
@@ -190,6 +194,7 @@ spot_angle_attenuation = 1.148699
 
 [node name="Lumiere_Ambiance_04" type="AreaLight3D" parent="." unique_id=1394861054]
 transform = Transform3D(-0.99369913, -0.00912461, -0.11170853, -0.1113998, -0.029277252, 0.99334437, -0.012334398, 0.99952966, 0.028076302, -2.5948954, 2.7491388, -4.0500903)
+visible = false
 light_color = Color(0.315, 0.58275, 0.63, 1)
 light_energy = 1.876
 light_indirect_energy = 3.667
@@ -201,6 +206,7 @@ area_size = Vector2(2.938169, 2.5951886)
 
 [node name="Lumiere_Ambiance_03" type="AreaLight3D" parent="." unique_id=1004406161]
 transform = Transform3D(0.03575368, 0.9938034, -0.10524547, 0.003549927, 0.105185844, 0.9944463, 0.99935436, -0.035928726, 0.00023285155, -2.8668456, 2.6016257, 1.5189176)
+visible = false
 light_color = Color(0.315, 0.58275, 0.63, 1)
 light_energy = 0.309
 light_indirect_energy = 3.667
@@ -212,6 +218,7 @@ area_size = Vector2(1.7586634, 3.9090707)
 
 [node name="Lumiere_Ambiance_06" type="AreaLight3D" parent="." unique_id=1417734374]
 transform = Transform3D(0.03592789, 0.9992282, -0.015883906, 0.0003380169, 0.015882015, 0.9998738, 0.99935436, -0.035928726, 0.00023285132, 3.88665, 3.1632555, -1.22155)
+visible = false
 light_color = Color(0.315, 0.58275, 0.63, 1)
 light_energy = 0.244
 light_indirect_energy = 3.667
@@ -223,6 +230,7 @@ area_size = Vector2(1.7586634, 1.3537054)
 
 [node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=61235733]
 transform = Transform3D(1, 0, 0, 0, -0.64743435, 0.7621213, 0, -0.7621213, -0.64743435, 1.2994974, 5.3830953, -8.359028)
+visible = false
 light_energy = 4.361
 light_indirect_energy = 2.431
 light_specular = 0.11
@@ -231,6 +239,7 @@ spot_angle = 43.59375
 
 [node name="AreaLight3D" type="AreaLight3D" parent="." unique_id=1430779290]
 transform = Transform3D(-0.9996754, 6.9529824e-06, 0.025478313, 0.025478315, 0.00027280947, 0.99967533, 0, 1, -0.00027289806, 1.1935198, 3.1530657, 2.002286)
+visible = false
 light_color = Color(0.81893855, 0.6232643, 0.2296235, 1)
 light_energy = 12.003
 light_indirect_energy = 2.691
@@ -241,6 +250,7 @@ area_size = Vector2(7.1463256, 10.363541)
 
 [node name="SpotLight3D2" type="SpotLight3D" parent="." unique_id=53626891]
 transform = Transform3D(-0.38473994, -0.8041523, 0.45311624, -0.16726388, 0.54351693, 0.8225644, -0.90774333, 0.24068338, -0.34361833, 6.7793765, 6.956675, -4.8815765)
+visible = false
 light_color = Color(0.9806201, 0.9103165, 0.8798658, 1)
 light_energy = 2.756
 light_indirect_energy = 1.325
@@ -250,6 +260,7 @@ spot_angle = 35.04
 
 [node name="SpotLight3D3" type="SpotLight3D" parent="." unique_id=1962122214]
 transform = Transform3D(-0.06091166, -0.8859963, -0.45967433, -0.41508046, -0.39633596, 0.81891763, -0.9077434, 0.24068345, -0.34361824, 4.3401585, 4.216167, -4.4259863)
+visible = false
 light_color = Color(0.934315, 0.920853, 0.9348763, 1)
 light_energy = 0.35
 light_indirect_energy = 1.325
@@ -260,10 +271,12 @@ spot_angle_attenuation = 1.0717726
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1385841565]
 transform = Transform3D(1, 0, 0, 0, -0.8741654, 0.48562822, 0, -0.4856282, -0.87416553, -0.03400743, 3.416343, -1.2266941)
+visible = false
 light_energy = 0.475
 
 [node name="SpotLight3D4" type="SpotLight3D" parent="." unique_id=1457054981]
 transform = Transform3D(1, 0, 0, 0, -0.018830184, 0.9998227, 0, -0.9998227, -0.018830184, 0.65535617, 2.779397, -1.2175109)
+visible = false
 light_energy = 16.0
 spot_range = 7.956
 spot_attenuation = 1.24

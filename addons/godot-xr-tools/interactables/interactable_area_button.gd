@@ -137,6 +137,19 @@ func _on_button_pressed_2(button: Variant) -> void:
 func _on_button_pressed(button: Variant) -> void:
 	print("ok")
 
-func _on_fente_fente_rempli() -> void:
-	pass
-	
+
+func _on_button_v_button_pressed(button: Variant) -> void:
+	if AutolaodVariable.v_snap == true:
+		$"../../../../../Lumiere_Ambiance_01".show()
+		$"../../../../../Lumiere_Ambiance_02".show()
+		$"../../../../../Lumiere_Ambiance_05".show()
+		$"../../../../../Lumiere_Ext".show()
+		$"../../../../../Lumiere_Ambiance_04".show()
+		$"../../../../../Lumiere_Ambiance_03".show()
+		$"../../../../../Lumiere_Ambiance_06".show()
+		$"../../../../../SpotLight3D".show()
+		$"../../../../../AreaLight3D".show()
+		$"../../../../../SpotLight3D2".show()
+		$"../../../../../SpotLight3D3".show()
+		$"../../../../../DirectionalLight3D".show()
+		$"../../../../../SpotLight3D4".show()
