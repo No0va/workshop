@@ -3692,16 +3692,19 @@ mesh = SubResource("ArrayMesh_blifh")
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -2.15805, 1.6615742, 0.41197836)
 cartouche = null
 grab_distance = 0.05
+snap_require = "tuyau"
 
 [node name="SnapZone_v" parent="PourNosGDDAmour 1/disjoncteur/snapzone" unique_id=115789820 instance=ExtResource("4_qsvuy")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -2.1580505, 1.6615742, 0.60128427)
 cartouche = null
 grab_distance = 0.05
+snap_require = "tuyau"
 
 [node name="SnapZone_b" parent="PourNosGDDAmour 1/disjoncteur/snapzone" unique_id=1681020606 instance=ExtResource("4_qsvuy")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -2.15805, 1.6615742, 0.23473954)
 cartouche = null
 grab_distance = 0.05
+snap_require = "tuyau"
 
 [node name="Prise_v" type="MeshInstance3D" parent="PourNosGDDAmour 1/disjoncteur" unique_id=532623971]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -2.3523493, 1.6615742, 0.4184271)
@@ -4237,7 +4240,7 @@ mesh = SubResource("ArrayMesh_0c34q")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1584446, 0.46720552, -1.4621948)
 mesh = SubResource("ArrayMesh_6sy6x")
 
-[node name="clef" type="Node3D" parent="." unique_id=206938380]
+[node name="clef" type="Node3D" parent="." unique_id=206938380 groups=["clef"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9981507, 1.1567343, 1.6639645)
 
 [node name="PickableObject" parent="clef" unique_id=1702070520 instance=ExtResource("25_qsmi4")]
@@ -4329,16 +4332,16 @@ mesh = SubResource("ArrayMesh_nmyix")
 [node name="Untitled_001" type="Node3D" parent="mini_frigo/MINI_FRIGO_LOW/Congel" unique_id=395602809]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.23061, 0.06198035, -77.08846)
 
-[node name="page_1" parent="mini_frigo/MINI_FRIGO_LOW" unique_id=1743493180 instance=ExtResource("29_7jlxs")]
+[node name="page_1" parent="mini_frigo/MINI_FRIGO_LOW" unique_id=1743493180 groups=["page"] instance=ExtResource("29_7jlxs")]
 transform = Transform3D(-2.1855694e-08, -0.49999982, -2.1855694e-08, 0.23567194, -2.9577164e-08, 0.44097453, -0.44097453, 8.974065e-09, 0.23567194, 1.5601368, 3.4220362, -0.2342143)
 
-[node name="page_2" parent="mini_frigo/MINI_FRIGO_LOW" unique_id=1552550639 instance=ExtResource("20_12wja")]
+[node name="page_2" parent="mini_frigo/MINI_FRIGO_LOW" unique_id=1552550639 groups=["page"] instance=ExtResource("20_12wja")]
 transform = Transform3D(-2.1855685e-08, -0.49999964, -2.1855685e-08, 0.20578893, -2.8914023e-08, 0.45568705, -0.45568705, 1.0923395e-08, 0.20578893, -2.308198, 11.573148, 0.17479396)
 
-[node name="page_3" parent="mini_frigo/MINI_FRIGO_LOW" unique_id=240686525 instance=ExtResource("51_x2cvd")]
+[node name="page_3" parent="mini_frigo/MINI_FRIGO_LOW" unique_id=240686525 groups=["page"] instance=ExtResource("51_x2cvd")]
 transform = Transform3D(-2.1855694e-08, -0.49999967, -2.1855694e-08, 0.23502837, -2.9564028e-08, 0.44131795, -0.44131795, 9.017195e-09, 0.23502837, -0.073625565, 0.054174423, -1.2711232)
 
-[node name="page_4" parent="mini_frigo/MINI_FRIGO_LOW" unique_id=310701840 instance=ExtResource("52_hk67u")]
+[node name="page_4" parent="mini_frigo/MINI_FRIGO_LOW" unique_id=310701840 groups=["page"] instance=ExtResource("52_hk67u")]
 transform = Transform3D(-0.4733976, 0.09135527, 0.13247077, -0.09686618, -0.4904626, -0.007925047, 0.12849617, -0.03316723, 0.4820667, 15.597014, 0.45197773, -0.77319)
 
 [node name="table_cuisine" type="Node3D" parent="." unique_id=428840637]
