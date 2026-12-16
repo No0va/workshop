@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://ce7vysyvondf8" path="res://addons/godot-xr-tools/objects/snap_zone.tscn" id="4_4ne24"]
 [ext_resource type="PackedScene" uid="uid://bnvxqb33lltmj" path="res://addons/godot-xr-tools/interactables/interactable_hinge.tscn" id="4_isdoj"]
 [ext_resource type="PackedScene" uid="uid://bddj5m7ull6g0" path="res://addons/godot-xr-tools/interactables/interactable_handle.tscn" id="5_0jkr4"]
+[ext_resource type="Texture2D" uid="uid://ch0ny2nytvr4r" path="res://Sans-titre-2026-10-09-1414.png" id="7_0jkr4"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_an7ix"]
 resource_name = "MTL_Commande"
@@ -4031,6 +4032,10 @@ mesh = SubResource("ArrayMesh_2m4pr")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3015525, 0.89953995, 0.049169768)
 mesh = SubResource("ArrayMesh_0fd7y")
 
+[node name="Sprite3D" type="Sprite3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_Ecran_004_HI3" unique_id=897953872]
+transform = Transform3D(0.004636851, -0.023469938, 0.018101431, -0.029632982, -0.003287023, 0.0033288852, -0.00062096363, -0.018394493, -0.023690863, 0.12596685, 0.03129506, -0.18342602)
+texture = ExtResource("7_0jkr4")
+
 [node name="C_Ecran_Enigme_001_HI" type="MeshInstance3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP" unique_id=2116438010]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.92960745, 0.26926503, 0.41970187)
 mesh = SubResource("ArrayMesh_de4wx")
@@ -4038,6 +4043,14 @@ mesh = SubResource("ArrayMesh_de4wx")
 [node name="C_PetitEcran_001_HI" type="MeshInstance3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP" unique_id=1115723034]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7765059, 0.15845776, -0.07149131)
 mesh = SubResource("ArrayMesh_ldian")
+
+[node name="jour" type="Label3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_PetitEcran_001_HI" unique_id=2080382600]
+transform = Transform3D(0.9997777, -0.018178504, 0.010687228, -0.021060703, -0.8353097, 0.5493763, -0.0010596886, -0.5494793, -0.8355069, -0.07655755, 0, -0.03366041)
+text = "rg"
+
+[node name="mois" type="Label3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_PetitEcran_001_HI" unique_id=1740014414]
+transform = Transform3D(0.99992675, -0.008862194, -0.008231242, -0.0021677157, -0.8008291, 0.5988885, -0.0118992645, -0.5988277, -0.80078983, 0.072118685, -0.003949642, -0.03417635)
+text = "rg"
 
 [node name="C_Radar_001_HI" type="MeshInstance3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP" unique_id=1644234407]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11388934, -0.09145021, -0.059972852)

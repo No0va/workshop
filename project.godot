@@ -33,7 +33,6 @@ enabled=PackedStringArray("res://addons/godot-xr-tools/plugin.cfg")
 
 tuyau=""
 page=""
-clef=""
 
 [physics]
 
