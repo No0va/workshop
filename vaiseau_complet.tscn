@@ -3967,7 +3967,6 @@ transform = Transform3D(0.17364764, 0, 0.9848079, 0, 1, 0, -0.9848079, 0, 0.1736
 mesh = SubResource("ArrayMesh_8sx22")
 
 [node name="Flèche Gauche" parent="PourNosGDDAmour 1/periscope/fleche/Flech_Gauche" unique_id=2059196014 instance=ExtResource("4_3yge0")]
-unique_name_in_owner = true
 button = NodePath("..")
 duration = 0.5
 
@@ -3979,7 +3978,6 @@ transform = Transform3D(-0.17364812, 0, -0.9848078, 0, 1, 0, 0.9848078, 0, -0.17
 mesh = SubResource("ArrayMesh_tktnd")
 
 [node name="Fleche Droite" parent="PourNosGDDAmour 1/periscope/fleche/Fleche_Droite" unique_id=518195148 instance=ExtResource("4_3yge0")]
-unique_name_in_owner = true
 button = NodePath("..")
 duration = 0.5
 
@@ -4217,7 +4215,7 @@ mesh = SubResource("ArrayMesh_kxb8p")
 mesh = SubResource("ArrayMesh_itay1")
 
 [node name="manuel" parent="." unique_id=1267723906 instance=ExtResource("40_loqhq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.8233752, 1.0855014, 1.2589791)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.8233752, 1.2928262, 1.2589791)
 
 [node name="mini_frigo" type="Node3D" parent="." unique_id=1677111059]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4973035, 1.0360239, -3.4470472)

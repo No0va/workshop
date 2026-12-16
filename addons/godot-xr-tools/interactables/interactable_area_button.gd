@@ -137,7 +137,6 @@ func _on_button_pressed_2(button: Variant) -> void:
 func _on_button_pressed(button: Variant) -> void:
 	print("ok")
 
-
 func _on_fente_fente_rempli() -> void:
 	pass
 	
