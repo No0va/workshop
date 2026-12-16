@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://dyx84kc12j6v6"]
 
 [ext_resource type="Texture2D" uid="uid://huaflw76c26t" path="res://asset/PourNosGDDAmour 1_MTL_BorneElectrique_BaseColor.png" id="1_kcs8a"]
+[ext_resource type="Script" uid="uid://ccecmn4te323e" path="res://Autolaod_Variable.gd" id="1_mmley"]
 [ext_resource type="Texture2D" uid="uid://dv7j3yy3okaey" path="res://asset/PourNosGDDAmour 1_MTL_BorneElectrique_Metallic.exr-MTL_BorneElectrique_Roughness.png" id="2_3yge0"]
 [ext_resource type="Texture2D" uid="uid://c5x6hbtrofab" path="res://asset/PourNosGDDAmour 1_MTL_BorneElectrique_Normal.png" id="3_qsvuy"]
 [ext_resource type="PackedScene" uid="uid://cme66uldrjl2i" path="res://addons/godot-xr-tools/interactables/interactable_area_button.tscn" id="4_3yge0"]
@@ -38,18 +39,33 @@
 [ext_resource type="Texture2D" uid="uid://b5d7wl8jmxary" path="res://asset/PourNosGDDAmour 1_MTL_MoulureMur_Normal.exr.png" id="28_loqhq"]
 [ext_resource type="PackedScene" uid="uid://2b57yyysxjx6" path="res://page_1.tscn" id="29_7jlxs"]
 [ext_resource type="Texture2D" uid="uid://bnoy7gsuwsnrf" path="res://asset/Amac_MTL_Periscope_Normal.exr.png" id="29_seg7h"]
+[ext_resource type="Texture2D" uid="uid://dfi1b6e4vp40n" path="res://Constellation/Balance.jpg" id="31_hk67u"]
+[ext_resource type="Texture2D" uid="uid://wcuargbgajma" path="res://Constellation/aquarius.jpg" id="32_dbx3x"]
 [ext_resource type="Texture2D" uid="uid://qvu6h8rgjatg" path="res://asset/Export_Siege_cle 1_Export_Siege_cle_MTL_SIEGE_Cle_BaseColor_ACES - ACEScg.png" id="33_dcvxs"]
+[ext_resource type="Texture2D" uid="uid://4lwsv3qbrbjw" path="res://Constellation/Virgo.jpg" id="33_h1hlo"]
+[ext_resource type="Texture2D" uid="uid://boj8xkgmo327g" path="res://Constellation/Capricorne.jpg" id="34_at3mb"]
 [ext_resource type="Texture2D" uid="uid://bsbkyvnrvf28r" path="res://asset/Export_Siege_cle 1_Export_Siege_cle_MTL_SIEGE_Cle_Emissive_ACES - ACEScg.png" id="34_c7bjx"]
 [ext_resource type="Texture2D" uid="uid://bx0r33w8em2q2" path="res://asset/Export_Siege_cle 1_Export_Siege_cle_MTL_SIEGE_Cle_Metallic_Utility - Raw.1012-Export_Siege_cle_MTL_SIEGE_Cle_Roughness_Utility - Raw.png" id="35_qb606"]
+[ext_resource type="Texture2D" uid="uid://i5f2ng1281s6" path="res://Vacance/Chat.png" id="35_qmuac"]
+[ext_resource type="Texture2D" uid="uid://cbhvb0itbo8da" path="res://Vacance/Dauphin.png" id="36_mmley"]
 [ext_resource type="Texture2D" uid="uid://c82mqjcn77vxy" path="res://asset/Export_Siege_cle 1_Export_Siege_cle_MTL_SIEGE_Cle_Normal_Utility - Raw.png" id="36_ux7ej"]
 [ext_resource type="PackedScene" uid="uid://cy1ut6qpou0jx" path="res://tableau_de_bord.tscn" id="37_c7bjx"]
+[ext_resource type="Texture2D" uid="uid://bonk2xwch88kp" path="res://Vacance/Jonkler.jpg" id="37_tn4j8"]
 [ext_resource type="Texture2D" uid="uid://xq1kr6cp2kjc" path="res://asset/Clotilde_WSVR_Cadres_1_Cadres_BaseColor_ACES - ACEScg.png" id="38_24g1d"]
+[ext_resource type="Texture2D" uid="uid://ddsk3i6qp3gy" path="res://Vacance/Piscine.png" id="38_l0vhq"]
+[ext_resource type="Texture2D" uid="uid://bnv1xmikt6b3n" path="res://Vacance/Ride_Poisson.png" id="39_cit7u"]
 [ext_resource type="Texture2D" uid="uid://euh5n0b71blc" path="res://asset/Clotilde_WSVR_Cadres_1_Cadres_Roughness_Utility - Raw.png" id="39_khsql"]
+[ext_resource type="Texture2D" uid="uid://cn8jb843rex6n" path="res://Chien/Chien_1.png" id="40_28y6t"]
+[ext_resource type="Texture2D" uid="uid://b7et0xtw00p8p" path="res://Chien/Chien_2.png" id="41_dyf8w"]
 [ext_resource type="Texture2D" uid="uid://kn5biwnvfyxd" path="res://asset/Clotilde_WSVR_Mini_Frigo_1_Mini_Frigo_BaseColor_ACES - ACEScg.png" id="41_o4cof"]
+[ext_resource type="Texture2D" uid="uid://64jifm6e078n" path="res://Chien/Chien_3.png" id="42_biunj"]
 [ext_resource type="Texture2D" uid="uid://bk5reolbj2ois" path="res://asset/Clotilde_WSVR_Mini_Frigo_1_Mini_Frigo_Metallic_Utility - Raw-Mini_Frigo_Roughness_Utility - Raw.png" id="42_ca8n6"]
 [ext_resource type="Texture2D" uid="uid://cqou7sskx74" path="res://asset/Clotilde_WSVR_Mini_Frigo_1_Mini_Frigo_Normal_Utility - Raw.png" id="43_21p43"]
+[ext_resource type="Texture2D" uid="uid://xpnqro03lryn" path="res://Chien/Chien_4.png" id="43_rb4xc"]
 [ext_resource type="PackedScene" uid="uid://bnvxqb33lltmj" path="res://addons/godot-xr-tools/interactables/interactable_hinge.tscn" id="44_2j5gq"]
 [ext_resource type="Texture2D" uid="uid://v44euh5hst01" path="res://asset/Clotilde_WSVR_Table_cuisine_1_Table_cuisine_BaseColor_ACES - ACEScg.png" id="44_mormy"]
+[ext_resource type="Texture2D" uid="uid://dsguax0csnoga" path="res://Chien/Chien_5.png" id="44_oo3a5"]
+[ext_resource type="Texture2D" uid="uid://plmg51fbrop4" path="res://Waiting/Waiting.jpg" id="45_1dhti"]
 [ext_resource type="Texture2D" uid="uid://6ppp3uqqvl20" path="res://asset/Clotilde_WSVR_Table_cuisine_1_Table_cuisine_Metallic_Utility - Raw-Table_cuisine_Roughness_Utility - Raw.png" id="45_2j5gq"]
 [ext_resource type="PackedScene" uid="uid://bddj5m7ull6g0" path="res://addons/godot-xr-tools/interactables/interactable_handle.tscn" id="45_qurwl"]
 [ext_resource type="PackedScene" uid="uid://bn2iut4kn6ts3" path="res://asset/Clotilde_WSVR_Poubelle_1.glb" id="46_qurwl"]
@@ -2197,8 +2213,8 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_gii1g")
 
-[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_x37p7"]
-data = PackedVector3Array(-0.0087, 0.0061999997, 0.014599999, -0.0101, 0.0058, -0.0311, -0.0087, 0.0061999997, -0.0297, -0.0087, 0.0061999997, 0.014599999, -0.0101, 0.0058, 0.0132, -0.0101, 0.0058, -0.0311, 0.0087, 0.0061999997, -0.0297, 0.0101, 0.0058, 0.0132, 0.0087, 0.0061999997, 0.014599999, 0.0087, 0.0061999997, -0.0297, 0.0101, 0.0058, -0.0311, 0.0101, 0.0058, 0.0132, 0, 0.0061999997, -0.0297, 0.0101, 0.0058, -0.0311, 0.0087, 0.0061999997, -0.0297, 0, 0.0061999997, -0.0297, 0, 0.0058, -0.0311, 0.0101, 0.0058, -0.0311, -0.0087, 0.0061999997, -0.0297, 0, 0.0058, -0.0311, 0, 0.0061999997, -0.0297, -0.0087, 0.0061999997, -0.0297, -0.0101, 0.0058, -0.0311, 0, 0.0058, -0.0311, 0, 0.0058, 0.0402, 0.018199999, 0.0061999997, 0.014599999, 0.0209, 0.0058, 0.0132, 0, 0.0058, 0.0402, 0, 0.0061999997, 0.0379, 0.018199999, 0.0061999997, 0.014599999, -0.018199999, 0.0061999997, 0.014599999, -0.0101, 0.0058, 0.0132, -0.0087, 0.0061999997, 0.014599999, -0.018199999, 0.0061999997, 0.014599999, -0.0209, 0.0058, 0.0132, -0.0101, 0.0058, 0.0132, 0.0209, 0.0058, 0.0132, 0.0087, 0.0061999997, 0.014599999, 0.0101, 0.0058, 0.0132, 0.0209, 0.0058, 0.0132, 0.018199999, 0.0061999997, 0.014599999, 0.0087, 0.0061999997, 0.014599999, 0, 0.0061999997, 0.0379, -0.0209, 0.0058, 0.0132, -0.018199999, 0.0061999997, 0.014599999, 0, 0.0061999997, 0.0379, 0, 0.0058, 0.0402, -0.0209, 0.0058, 0.0132, -0.0101, 0.0058, 0.0132, -0.021399999, 0, 0.013499999, -0.0103, 0, 0.013499999, -0.0101, 0.0058, 0.0132, -0.0209, 0.0058, 0.0132, -0.021399999, 0, 0.013499999, -0.0103, 0, 0.013499999, -0.0101, 0.0058, -0.0311, -0.0101, 0.0058, 0.0132, -0.0103, 0, 0.013499999, -0.0103, 0, -0.0317, -0.0101, 0.0058, -0.0311, 0, 0.0061999997, 0.0379, -0.0087, 0.0061999997, 0.014599999, 0, 0.0061999997, 0.0255, 0, 0.0061999997, 0.0379, -0.018199999, 0.0061999997, 0.014599999, -0.0087, 0.0061999997, 0.014599999, 0.0087, 0.0061999997, 0.014599999, 0, 0.0061999997, 0.0379, 0, 0.0061999997, 0.0255, -0.0087, 0.0061999997, 0.014599999, 0.0087, 0.0061999997, 0.014599999, 0, 0.0061999997, 0.0255, 0.0087, 0.0061999997, 0.014599999, 0.018199999, 0.0061999997, 0.014599999, 0, 0.0061999997, 0.0379, -0.0087, 0.0061999997, 0.014599999, 0, 0.0061999997, 0.0058999998, 0.0087, 0.0061999997, 0.014599999, 0.0087, 0.0061999997, -0.0297, 0.0087, 0.0061999997, 0.014599999, 0, 0.0061999997, 0.0058999998, 0.0087, 0.0061999997, -0.0297, 0, 0.0061999997, 0.0058999998, 0, 0.0061999997, -0.0297, 0, 0.0061999997, -0.0297, 0, 0.0061999997, 0.0058999998, -0.0087, 0.0061999997, 0.014599999, 0, 0.0061999997, -0.0297, -0.0087, 0.0061999997, 0.014599999, -0.0087, 0.0061999997, -0.0297, -0.0103, 0, -0.0317, 0, 0.0058, -0.0311, -0.0101, 0.0058, -0.0311, -0.0103, 0, -0.0317, 0, 0, -0.0317, 0, 0.0058, -0.0311, 0, 0, -0.0317, 0.0101, 0.0058, -0.0311, 0, 0.0058, -0.0311, 0, 0, -0.0317, 0.0103, 0, -0.0317, 0.0101, 0.0058, -0.0311, 0.0103, 0, -0.0317, 0.0101, 0.0058, 0.0132, 0.0101, 0.0058, -0.0311, 0.0103, 0, -0.0317, 0.0103, 0, 0.013499999, 0.0101, 0.0058, 0.0132, 0.0103, 0, 0.013499999, 0.0209, 0.0058, 0.0132, 0.0101, 0.0058, 0.0132, 0.0103, 0, 0.013499999, 0.021399999, 0, 0.013499999, 0.0209, 0.0058, 0.0132, 0, 0.0058, 0.0402, 0.021399999, 0, 0.013499999, 0, 0, 0.040999997, 0, 0.0058, 0.0402, 0.0209, 0.0058, 0.0132, 0.021399999, 0, 0.013499999, 0, 0, 0.040999997, -0.0209, 0.0058, 0.0132, 0, 0.0058, 0.0402, 0, 0, 0.040999997, -0.021399999, 0, 0.013499999, -0.0209, 0.0058, 0.0132)
+[sub_resource type="BoxShape3D" id="BoxShape3D_mmley"]
+size = Vector3(0.07785034, 0.014282227, 0.028686523)
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_asd53"]
 _surfaces = [{
@@ -2233,9 +2249,6 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_asd53")
-
-[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_6jdhp"]
-data = PackedVector3Array(-0.0087, 0.0061999997, 0.014599999, -0.0101, 0.0058, -0.0311, -0.0087, 0.0061999997, -0.0297, -0.0087, 0.0061999997, 0.014599999, -0.0101, 0.0058, 0.0132, -0.0101, 0.0058, -0.0311, 0.0087, 0.0061999997, -0.0297, 0.0101, 0.0058, 0.0132, 0.0087, 0.0061999997, 0.014599999, 0.0087, 0.0061999997, -0.0297, 0.0101, 0.0058, -0.0311, 0.0101, 0.0058, 0.0132, 0, 0.0061999997, -0.0297, 0.0101, 0.0058, -0.0311, 0.0087, 0.0061999997, -0.0297, 0, 0.0061999997, -0.0297, 0, 0.0058, -0.0311, 0.0101, 0.0058, -0.0311, -0.0087, 0.0061999997, -0.0297, 0, 0.0058, -0.0311, 0, 0.0061999997, -0.0297, -0.0087, 0.0061999997, -0.0297, -0.0101, 0.0058, -0.0311, 0, 0.0058, -0.0311, 0, 0.0058, 0.0402, 0.018199999, 0.0061999997, 0.014599999, 0.0209, 0.0058, 0.0132, 0, 0.0058, 0.0402, 0, 0.0061999997, 0.0379, 0.018199999, 0.0061999997, 0.014599999, -0.018199999, 0.0061999997, 0.014599999, -0.0101, 0.0058, 0.0132, -0.0087, 0.0061999997, 0.014599999, -0.018199999, 0.0061999997, 0.014599999, -0.0209, 0.0058, 0.0132, -0.0101, 0.0058, 0.0132, 0.0209, 0.0058, 0.0132, 0.0087, 0.0061999997, 0.014599999, 0.0101, 0.0058, 0.0132, 0.0209, 0.0058, 0.0132, 0.018199999, 0.0061999997, 0.014599999, 0.0087, 0.0061999997, 0.014599999, 0, 0.0061999997, 0.0379, -0.0209, 0.0058, 0.0132, -0.018199999, 0.0061999997, 0.014599999, 0, 0.0061999997, 0.0379, 0, 0.0058, 0.0402, -0.0209, 0.0058, 0.0132, -0.0101, 0.0058, 0.0132, -0.021399999, 0, 0.013499999, -0.0103, 0, 0.013499999, -0.0101, 0.0058, 0.0132, -0.0209, 0.0058, 0.0132, -0.021399999, 0, 0.013499999, -0.0103, 0, 0.013499999, -0.0101, 0.0058, -0.0311, -0.0101, 0.0058, 0.0132, -0.0103, 0, 0.013499999, -0.0103, 0, -0.0317, -0.0101, 0.0058, -0.0311, 0, 0.0061999997, 0.0379, -0.0087, 0.0061999997, 0.014599999, 0, 0.0061999997, 0.0255, 0, 0.0061999997, 0.0379, -0.018199999, 0.0061999997, 0.014599999, -0.0087, 0.0061999997, 0.014599999, 0.0087, 0.0061999997, 0.014599999, 0, 0.0061999997, 0.0379, 0, 0.0061999997, 0.0255, -0.0087, 0.0061999997, 0.014599999, 0.0087, 0.0061999997, 0.014599999, 0, 0.0061999997, 0.0255, 0.0087, 0.0061999997, 0.014599999, 0.018199999, 0.0061999997, 0.014599999, 0, 0.0061999997, 0.0379, -0.0087, 0.0061999997, 0.014599999, 0, 0.0061999997, 0.0058999998, 0.0087, 0.0061999997, 0.014599999, 0.0087, 0.0061999997, -0.0297, 0.0087, 0.0061999997, 0.014599999, 0, 0.0061999997, 0.0058999998, 0.0087, 0.0061999997, -0.0297, 0, 0.0061999997, 0.0058999998, 0, 0.0061999997, -0.0297, 0, 0.0061999997, -0.0297, 0, 0.0061999997, 0.0058999998, -0.0087, 0.0061999997, 0.014599999, 0, 0.0061999997, -0.0297, -0.0087, 0.0061999997, 0.014599999, -0.0087, 0.0061999997, -0.0297, -0.0103, 0, -0.0317, 0, 0.0058, -0.0311, -0.0101, 0.0058, -0.0311, -0.0103, 0, -0.0317, 0, 0, -0.0317, 0, 0.0058, -0.0311, 0, 0, -0.0317, 0.0101, 0.0058, -0.0311, 0, 0.0058, -0.0311, 0, 0, -0.0317, 0.0103, 0, -0.0317, 0.0101, 0.0058, -0.0311, 0.0103, 0, -0.0317, 0.0101, 0.0058, 0.0132, 0.0101, 0.0058, -0.0311, 0.0103, 0, -0.0317, 0.0103, 0, 0.013499999, 0.0101, 0.0058, 0.0132, 0.0103, 0, 0.013499999, 0.0209, 0.0058, 0.0132, 0.0101, 0.0058, 0.0132, 0.0103, 0, 0.013499999, 0.021399999, 0, 0.013499999, 0.0209, 0.0058, 0.0132, 0, 0.0058, 0.0402, 0.021399999, 0, 0.013499999, 0, 0, 0.040999997, 0, 0.0058, 0.0402, 0.0209, 0.0058, 0.0132, 0.021399999, 0, 0.013499999, 0, 0, 0.040999997, -0.0209, 0.0058, 0.0132, 0, 0.0058, 0.0402, 0, 0, 0.040999997, -0.021399999, 0, 0.013499999, -0.0209, 0.0058, 0.0132)
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_putdg"]
 _surfaces = [{
@@ -3663,6 +3676,7 @@ shadow_mesh = SubResource("ArrayMesh_ybgiw")
 
 [node name="PourNosGDDAmour 1" type="Node3D" parent="." unique_id=1826930847]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5177387, -1.1920929e-07, -1.8638616)
+script = ExtResource("1_mmley")
 
 [node name="disjoncteur" type="Node3D" parent="PourNosGDDAmour 1" unique_id=585438381]
 
@@ -3836,9 +3850,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.915099, 0, 1.7062569)
 [node name="cable2" parent="PourNosGDDAmour 1/disjoncteur" unique_id=1236345267 instance=ExtResource("4_qsmi4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.6412373, 0, 2.2460039)
 
-[node name="cable3" parent="PourNosGDDAmour 1/disjoncteur" unique_id=1385190094 instance=ExtResource("4_qsmi4")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.0944657, 0, 2.6477902)
-
 [node name="table_bureau" type="Node3D" parent="PourNosGDDAmour 1" unique_id=305037712]
 
 [node name="Pieds_Table" type="MeshInstance3D" parent="PourNosGDDAmour 1/table_bureau" unique_id=54012297]
@@ -3963,10 +3974,26 @@ mesh = SubResource("ArrayMesh_dtoil")
 transform = Transform3D(0.80856806, -0.35817653, 0.46682686, 0.31019005, 0.9336539, 0.17908826, -0.49999994, 0, 0.86602557, -0.16694665, -0.0640198, -0.5865052)
 mesh = SubResource("ArrayMesh_4h43d")
 
-[node name="Fente" parent="PourNosGDDAmour 1/periscope/Mannette_Cable_Fin/Console" unique_id=2058220978 instance=ExtResource("4_qsvuy")]
+[node name="FenteChien" parent="PourNosGDDAmour 1/periscope/Mannette_Cable_Fin/Console" unique_id=2058220978 instance=ExtResource("4_qsvuy")]
 transform = Transform3D(0.99990374, 0, 0.013959885, 0, 1, 0, -0.013959885, 0, 0.99990374, 0.021533966, 0.07387483, -6.198883e-05)
+visible = false
 cartouche = null
 grab_distance = 0.095
+snap_require = "cart_chien"
+
+[node name="Fenteconst" parent="PourNosGDDAmour 1/periscope/Mannette_Cable_Fin/Console" unique_id=1273811002 instance=ExtResource("4_qsvuy")]
+transform = Transform3D(0.99961257, 0, 0.027917057, 1.110223e-15, 1, 0, -0.027917057, 0, 0.99961257, 0.022, 0.074, 0)
+visible = false
+cartouche = null
+grab_distance = 0.095
+snap_require = "cart_const"
+
+[node name="Fentevac" parent="PourNosGDDAmour 1/periscope/Mannette_Cable_Fin/Console" unique_id=516947626 instance=ExtResource("4_qsvuy")]
+transform = Transform3D(0.9984459, 0, 0.055812478, 2.4424907e-15, 1, -8.881784e-16, -0.055812478, 0, 0.9984459, 0.022, 0.074, -0.001)
+visible = false
+cartouche = null
+grab_distance = 0.095
+snap_require = "cart_vac"
 
 [node name="Cable" type="MeshInstance3D" parent="PourNosGDDAmour 1/periscope" unique_id=1392641884]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 4.476403, 2.7418137e-06, -1.1954072)
@@ -4003,29 +4030,52 @@ shape = SubResource("ConvexPolygonShape3D_7jlxs")
 
 [node name="cartouche" type="Node3D" parent="PourNosGDDAmour 1/periscope" unique_id=1961400629]
 
-[node name="PickableObject" parent="PourNosGDDAmour 1/periscope/cartouche" unique_id=850163676 instance=ExtResource("25_qsmi4")]
-transform = Transform3D(0.3420201, 0, -0.9396927, 0, 1, 0, 0.9396927, 0, 0.3420201, 3.3535123, 1.5403124, 1.5007689)
+[node name="Cartouche Chien" parent="PourNosGDDAmour 1/periscope/cartouche" unique_id=1686542075 groups=["cart_chien"] instance=ExtResource("25_qsmi4")]
+transform = Transform3D(-0.8660256, 0, 0.5000002, 0, 1, 0, -0.5000002, 0, -0.8660256, -2.521676, 1.16303, 2.1451154)
 
-[node name="Cartouche_Console" type="MeshInstance3D" parent="PourNosGDDAmour 1/periscope/cartouche/PickableObject" unique_id=1336660958]
+[node name="Cartouche_Chien" type="MeshInstance3D" parent="PourNosGDDAmour 1/periscope/cartouche/Cartouche Chien" unique_id=1602437922]
 mesh = SubResource("ArrayMesh_hm8dn")
 
-[node name="GrabPointSnap" parent="PourNosGDDAmour 1/periscope/cartouche/PickableObject" unique_id=327990544 instance=ExtResource("26_8rlwm")]
+[node name="GrabPointSnap" parent="PourNosGDDAmour 1/periscope/cartouche/Cartouche Chien" unique_id=327990544 instance=ExtResource("26_8rlwm")]
 
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="PourNosGDDAmour 1/periscope/cartouche/PickableObject" unique_id=1370943128]
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="PourNosGDDAmour 1/periscope/cartouche/Cartouche Chien" unique_id=994474218]
+shape = SubResource("ConcavePolygonShape3D_8rlwm")
+
+[node name="Cartouche Constellation" parent="PourNosGDDAmour 1/periscope/cartouche" unique_id=850163676 groups=["cart_const"] instance=ExtResource("25_qsmi4")]
+transform = Transform3D(0.3420201, 0, -0.9396927, 0, 1, 0, 0.9396927, 0, 0.3420201, 3.3535123, 1.5403124, 1.5007689)
+
+[node name="Cartouche_Constellation" type="MeshInstance3D" parent="PourNosGDDAmour 1/periscope/cartouche/Cartouche Constellation" unique_id=1336660958]
+mesh = SubResource("ArrayMesh_hm8dn")
+
+[node name="GrabPointSnap" parent="PourNosGDDAmour 1/periscope/cartouche/Cartouche Constellation" unique_id=1023763971 instance=ExtResource("26_8rlwm")]
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="PourNosGDDAmour 1/periscope/cartouche/Cartouche Constellation" unique_id=1370943128]
+shape = SubResource("ConcavePolygonShape3D_8rlwm")
+
+[node name="Cartouche Vacance" parent="PourNosGDDAmour 1/periscope/cartouche" unique_id=358228881 groups=["cart_vac"] instance=ExtResource("25_qsmi4")]
+transform = Transform3D(-0.7660446, 0, -0.6427877, 0, 1, 0, 0.6427877, 0, -0.7660446, 2.7736816, 1.3516712, 3.2125304)
+
+[node name="Cartouche_Vacance" type="MeshInstance3D" parent="PourNosGDDAmour 1/periscope/cartouche/Cartouche Vacance" unique_id=570551730]
+mesh = SubResource("ArrayMesh_hm8dn")
+
+[node name="GrabPointSnap" parent="PourNosGDDAmour 1/periscope/cartouche/Cartouche Vacance" unique_id=605147883 instance=ExtResource("26_8rlwm")]
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="PourNosGDDAmour 1/periscope/cartouche/Cartouche Vacance" unique_id=1792362586]
 shape = SubResource("ConcavePolygonShape3D_8rlwm")
 
 [node name="fleche" type="Node3D" parent="PourNosGDDAmour 1/periscope" unique_id=1736926414]
 
 [node name="Flech_Gauche" type="MeshInstance3D" parent="PourNosGDDAmour 1/periscope/fleche" unique_id=660782637]
-transform = Transform3D(0.17364764, 0, 0.9848079, 0, 1, 0, -0.9848079, 0, 0.17364764, 4.622508, 1.1640071, -1.4815049)
+transform = Transform3D(0.17364764, 0, 0.9848079, 0, 1, 0, -0.9848079, 0, 0.17364764, 4.620277, 1.1640071, -1.4815049)
 mesh = SubResource("ArrayMesh_8sx22")
 
 [node name="Flèche Gauche" parent="PourNosGDDAmour 1/periscope/fleche/Flech_Gauche" unique_id=2059196014 instance=ExtResource("4_3yge0")]
 button = NodePath("..")
-duration = 0.5
+duration = 1.0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="PourNosGDDAmour 1/periscope/fleche/Flech_Gauche/Flèche Gauche" unique_id=380044325]
-shape = SubResource("ConcavePolygonShape3D_x37p7")
+transform = Transform3D(0.032594085, 0, 0.999469, 0, 1, 0, -0.999469, 0, 0.032594085, 0.0033607483, 0.012119174, 0.00633502)
+shape = SubResource("BoxShape3D_mmley")
 
 [node name="Fleche_Droite" type="MeshInstance3D" parent="PourNosGDDAmour 1/periscope/fleche" unique_id=2063319703]
 transform = Transform3D(-0.17364812, 0, -0.9848078, 0, 1, 0, 0.9848078, 0, -0.17364812, 4.528808, 1.1640071, -1.4980268)
@@ -4033,10 +4083,11 @@ mesh = SubResource("ArrayMesh_tktnd")
 
 [node name="Fleche Droite" parent="PourNosGDDAmour 1/periscope/fleche/Fleche_Droite" unique_id=518195148 instance=ExtResource("4_3yge0")]
 button = NodePath("..")
-duration = 0.5
+duration = 1.0
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="PourNosGDDAmour 1/periscope/fleche/Fleche_Droite/Fleche Droite" unique_id=1569136122]
-shape = SubResource("ConcavePolygonShape3D_6jdhp")
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="PourNosGDDAmour 1/periscope/fleche/Fleche_Droite/Fleche Droite" unique_id=1039801092]
+transform = Transform3D(0.056503005, 0, -0.9984036, 0, 1, 0, 0.9984036, 0, 0.056503005, -0.00036907196, 0.011318207, 0.0065562725)
+shape = SubResource("BoxShape3D_mmley")
 
 [node name="Manette_Fleche" type="MeshInstance3D" parent="PourNosGDDAmour 1/periscope/fleche" unique_id=1524150511]
 transform = Transform3D(-0.17364812, 0, -0.9848078, 0, 1, 0, 0.9848078, 0, -0.17364812, 4.541743, 1.1501299, -1.1327846)
@@ -4050,13 +4101,115 @@ transform = Transform3D(-0.17331481, -0.010754297, -0.98480785, -0.061931558, 0.
 mesh = SubResource("ArrayMesh_mbfdn")
 
 [node name="Macintosh_001" type="MeshInstance3D" parent="PourNosGDDAmour 1/periscope/Amac" unique_id=654917510]
-transform = Transform3D(-0.17331481, -0.010754297, -0.98480785, -0.061931558, 0.9980804, 0, 0.9829174, 0.060990676, -0.17364812, 4.5417433, 1.1501299, -1.1194804)
+transform = Transform3D(-0.1811641, -0.010665559, -1.2500193, -0.064736396, 0.9898448, 0, 1.0274329, 0.060487416, -0.22041205, 4.5417433, 1.1501299, -1.1107912)
 mesh = SubResource("ArrayMesh_6r324")
 
-[node name="Grande Ourse" type="Sprite3D" parent="PourNosGDDAmour 1/periscope/Amac/Macintosh_001" unique_id=1475069911]
-transform = Transform3D(0.00063564535, -0.0020785725, -0.11153111, -0.00036265556, 0.085419916, -0.0025204457, 0.077208154, 0.00063455984, 0.0012762137, -0.2744491, 0.4827205, -0.0068409443)
+[node name="Constellation" type="Node3D" parent="PourNosGDDAmour 1/periscope/Amac/Macintosh_001" unique_id=1473599]
+transform = Transform3D(1, 0, 1.4901161e-08, 0, 1, 9.313226e-10, -1.4901161e-08, 9.313226e-10, 1.0000001, -0.008170128, -0.00053429604, 0.001188755)
+
+[node name="Grande Ourse" type="Sprite3D" parent="PourNosGDDAmour 1/periscope/Amac/Macintosh_001/Constellation" unique_id=1475069911]
+transform = Transform3D(0.00043424126, -0.0020095715, -0.11760592, -0.00024774284, 0.08258457, -0.002657726, 0.052743625, 0.0006134963, 0.0013457397, -0.25135136, 0.47553045, -0.0023565292)
+visible = false
 modulate = Color(0.40392157, 0.8980392, 0.3764706, 0.5411765)
 texture = ExtResource("22_qurwl")
+
+[node name="Balance" type="Sprite3D" parent="PourNosGDDAmour 1/periscope/Amac/Macintosh_001/Constellation" unique_id=1072214283]
+transform = Transform3D(-0.0007131584, -0.0028499975, -1.1124481, -0.00094121305, 0.068686485, -0.04594386, 0.05958791, 0.0010508294, -0.014039263, -0.2557447, 0.48619598, 0.0011267662)
+visible = false
+modulate = Color(0.22745098, 0.4745098, 0.2784314, 0.68235296)
+texture = ExtResource("31_hk67u")
+
+[node name="Aquarius" type="Sprite3D" parent="PourNosGDDAmour 1/periscope/Amac/Macintosh_001/Constellation" unique_id=143790586]
+transform = Transform3D(0.00010830723, -0.0021308456, 1.1800289, -0.00036523602, 0.07862747, 0.03198915, -0.06650832, -0.00043525815, 0.0017459989, -0.25360012, 0.48757523, 0.0022382736)
+visible = false
+modulate = Color(0.20392157, 0.56078434, 0.3019608, 0.6666667)
+texture = ExtResource("32_dbx3x")
+
+[node name="Virgo" type="Sprite3D" parent="PourNosGDDAmour 1/periscope/Amac/Macintosh_001/Constellation" unique_id=1682883406]
+transform = Transform3D(-3.2788143e-05, 0.0006056848, 11.261461, 0.00042989082, 0.029414942, -0.23166865, 0.030661473, -0.00041176644, 0.015292525, -0.26167965, 0.483939, -0.0013711452)
+visible = false
+modulate = Color(0.25490198, 0.5254902, 0.25490198, 0.5686275)
+texture = ExtResource("33_h1hlo")
+
+[node name="Capricorne" type="Sprite3D" parent="PourNosGDDAmour 1/periscope/Amac/Macintosh_001/Constellation" unique_id=611531983]
+transform = Transform3D(-0.00049552694, 0.0014745775, 5.504545, 0.00048252294, 0.10710151, -0.07539612, 0.05803468, -0.0008779012, 0.047626376, -0.25558925, 0.48621744, 0.002367258)
+visible = false
+modulate = Color(0.23529412, 0.5176471, 0.2784314, 0.5411765)
+texture = ExtResource("34_at3mb")
+
+[node name="Vacance" type="Node3D" parent="PourNosGDDAmour 1/periscope/Amac/Macintosh_001" unique_id=672239967]
+transform = Transform3D(1, 0, 1.4901161e-08, 0, 1, 9.313226e-10, -1.4901161e-08, 9.313226e-10, 1.0000001, -0.008170128, -0.00053429604, 0.001188755)
+
+[node name="Chat" type="Sprite3D" parent="PourNosGDDAmour 1/periscope/Amac/Macintosh_001/Vacance" unique_id=1593691479]
+transform = Transform3D(0.0010001287, -0.0010044356, -1.4345044, -0.0012145718, 0.13084678, -0.011156052, 0.10979686, 0.0014565908, 0.012943119, -0.24803138, 0.45310903, -0.00593853)
+visible = false
+modulate = Color(0.3647059, 0.5568628, 0.23529412, 0.627451)
+texture = ExtResource("35_qmuac")
+
+[node name="Dauphin" type="Sprite3D" parent="PourNosGDDAmour 1/periscope/Amac/Macintosh_001/Vacance" unique_id=1003538726]
+transform = Transform3D(-2.390705e-05, -0.0025806224, -1.2690606, 0.00035855133, 0.066629246, -0.049153134, 0.06821988, -0.00035109307, -0.00018639863, -0.24583817, 0.46403325, 0.0014910698)
+visible = false
+modulate = Color(0.25726196, 0.4877494, 0.23495868, 0.6156863)
+texture = ExtResource("36_mmley")
+
+[node name="Jonkler" type="Sprite3D" parent="PourNosGDDAmour 1/periscope/Amac/Macintosh_001/Vacance" unique_id=1250881364]
+transform = Transform3D(0.0020197183, -0.0007560281, 0.6991901, 0.0007886775, 0.07589976, 0.0066881403, -0.06275545, 0.00092953804, 0.02258636, -0.24984598, 0.4601773, -0.00042557716)
+visible = false
+modulate = Color(0.31764707, 0.5137255, 0.20392157, 0.5764706)
+texture = ExtResource("37_tn4j8")
+
+[node name="Piscine" type="Sprite3D" parent="PourNosGDDAmour 1/periscope/Amac/Macintosh_001/Vacance" unique_id=1138386958]
+transform = Transform3D(3.0489638e-05, -0.0016090481, -2.0377238, -9.342097e-06, 0.04089128, -0.080183685, 0.040431518, 1.0665179e-05, 0.0015180707, -0.24809003, 0.4940499, 0.00036644936)
+visible = false
+modulate = Color(0.33333334, 0.65882355, 0.37254903, 0.49019608)
+texture = ExtResource("38_l0vhq")
+
+[node name="Poisson" type="Sprite3D" parent="PourNosGDDAmour 1/periscope/Amac/Macintosh_001/Vacance" unique_id=486349240]
+transform = Transform3D(0.00044141244, -0.00047226856, -1.2084899, 0.00024366548, 0.04312451, -0.01315622, 0.04042218, -0.00025478966, 0.0132755935, -0.24424028, 0.46259224, -0.0013744831)
+visible = false
+modulate = Color(0.26666668, 0.5803922, 0.3254902, 0.8039216)
+texture = ExtResource("39_cit7u")
+
+[node name="Chien" type="Node3D" parent="PourNosGDDAmour 1/periscope/Amac/Macintosh_001" unique_id=998059706]
+transform = Transform3D(1, 0, -1.4901161e-08, 7.450581e-09, 0.99999994, 0, -1.4901161e-08, 9.313226e-10, 1.0000002, -0.008170128, -0.00053429604, 0.001188755)
+
+[node name="C_1" type="Sprite3D" parent="PourNosGDDAmour 1/periscope/Amac/Macintosh_001/Chien" unique_id=1190574475]
+transform = Transform3D(-0.00090568606, -0.00049594, -1.0489658, 0.00013281993, 0.08301641, -0.006297514, 0.06510846, -0.00017624896, -0.014578968, -0.24988317, 0.4756987, -0.0021231174)
+visible = false
+modulate = Color(0.2627451, 0.5411765, 0.21568628, 0.654902)
+texture = ExtResource("40_28y6t")
+
+[node name="C_2" type="Sprite3D" parent="PourNosGDDAmour 1/periscope/Amac/Macintosh_001/Chien" unique_id=2057143991]
+transform = Transform3D(-0.00026933337, -0.00065126835, 7.9085746, -0.0003697961, 0.020749975, 0.24762404, 0.03665138, 0.00020457563, 0.06061697, -0.24946904, 0.4877317, 0.0039925575)
+visible = false
+modulate = Color(0.26666668, 0.6627451, 0.19215687, 0.49411765)
+texture = ExtResource("41_dyf8w")
+
+[node name="C_3" type="Sprite3D" parent="PourNosGDDAmour 1/periscope/Amac/Macintosh_001/Chien" unique_id=297162948]
+transform = Transform3D(-7.2657596e-05, -0.0012082441, -1.1703452, -0.00017956657, 0.0297225, -0.04753229, 0.019562306, 0.00026834488, -0.004783392, -0.24422383, 0.48112714, 0.0077939034)
+visible = false
+modulate = Color(0.2, 0.59607846, 0.25882354, 0.49411765)
+texture = ExtResource("42_biunj")
+
+[node name="C_4" type="Sprite3D" parent="PourNosGDDAmour 1/periscope/Amac/Macintosh_001/Chien" unique_id=1465077897]
+transform = Transform3D(-0.00012296997, -0.00042741233, -1.0777287, -0.00020613632, 0.07812576, -0.005886078, 0.05243603, 0.00030613696, -0.002550736, -0.2442329, 0.47401, 0.0054016113)
+visible = false
+modulate = Color(0.34117648, 0.5882353, 0.21568628, 0.5254902)
+texture = ExtResource("43_rb4xc")
+
+[node name="C_5" type="Sprite3D" parent="PourNosGDDAmour 1/periscope/Amac/Macintosh_001/Chien" unique_id=592025813]
+transform = Transform3D(0.00010852702, -0.0031404297, -1.1315601, -0.0005986135, 0.07257484, -0.048979424, 0.061249275, 0.00071487913, 0.0015262216, -0.2425232, 0.47089243, 0.0009801388)
+visible = false
+modulate = Color(0.2622197, 0.5058693, 0.14008898, 0.5411765)
+texture = ExtResource("44_oo3a5")
+
+[node name="Waiting Screen" type="Node3D" parent="PourNosGDDAmour 1/periscope/Amac/Macintosh_001" unique_id=166485905]
+
+[node name="Waiting_Screen" type="Sprite3D" parent="PourNosGDDAmour 1/periscope/Amac/Macintosh_001/Waiting Screen" unique_id=1318774148]
+transform = Transform3D(0.00031195953, -0.0008158656, -1.3625015, -0.0003966544, 0.089032, -0.012555093, 0.049188007, 0.00072313857, 0.008540139, -0.25486302, 0.4757173, -0.0053453445)
+visible = false
+modulate = Color(0.19607843, 0.41568628, 0.11764706, 0.6156863)
+texture = ExtResource("45_1dhti")
 
 [node name="environement_salle" type="Node3D" parent="PourNosGDDAmour 1" unique_id=1268573308]
 
@@ -4336,7 +4489,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.23061, 0.06198035, -77.088
 transform = Transform3D(-2.1855694e-08, -0.49999982, -2.1855694e-08, 0.23567194, -2.9577164e-08, 0.44097453, -0.44097453, 8.974065e-09, 0.23567194, 1.5601368, 3.4220362, -0.2342143)
 
 [node name="page_2" parent="mini_frigo/MINI_FRIGO_LOW" unique_id=1552550639 groups=["page"] instance=ExtResource("20_12wja")]
-transform = Transform3D(-2.1855685e-08, -0.49999964, -2.1855685e-08, 0.20578893, -2.8914023e-08, 0.45568705, -0.45568705, 1.0923395e-08, 0.20578893, -2.308198, 11.573148, 0.17479396)
+transform = Transform3D(-2.1855685e-08, -0.49999952, -2.1855685e-08, 0.20578893, -2.8914016e-08, 0.45568705, -0.45568705, 1.0923395e-08, 0.20578893, -1.8470354, 11.363171, 0.17479396)
 
 [node name="page_3" parent="mini_frigo/MINI_FRIGO_LOW" unique_id=240686525 groups=["page"] instance=ExtResource("51_x2cvd")]
 transform = Transform3D(-2.1855694e-08, -0.49999967, -2.1855694e-08, 0.23502837, -2.9564028e-08, 0.44131795, -0.44131795, 9.017195e-09, 0.23502837, -0.073625565, 0.054174423, -1.2711232)
@@ -4423,7 +4576,7 @@ transform = Transform3D(0.9304213, 0, 0, 0, 0, -0.9304213, 0, 0.9304213, 0, 0, 0
 mesh = SubResource("ArrayMesh_so6xu")
 
 [node name="Node3D2" parent="." unique_id=1791299964 instance=ExtResource("59_2j5gq")]
-transform = Transform3D(-0.9959461, 0, -0.089951925, 0, 1, 0, 0.089951925, 0, -0.9959461, 2.8724785, 1.0855016, 0.7596412)
+transform = Transform3D(-0.9959461, 0, -0.089951925, 0, 1, 0, 0.089951925, 0, -0.9959461, 3.3128736, 1.0855016, -0.06270379)
 
 [node name="radio 1" parent="." unique_id=572278055 instance=ExtResource("55_o4cof")]
 transform = Transform3D(-0.006675929, 0, 0.0074452646, 0, 0.01, 0, -0.0074452646, 0, -0.006675929, 3.7768056, 1.0390633, 1.3879173)
@@ -4435,7 +4588,13 @@ transform = Transform3D(-0.006675929, 0, 0.0074452646, 0, 0.01, 0, -0.0074452646
 [connection signal="has_dropped" from="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_b" to="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_r" method="_on_snap_zone_b_has_dropped"]
 [connection signal="has_picked_up" from="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_b" to="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_r" method="_on_snap_zone_b_has_picked_up"]
 [connection signal="button_pressed" from="PourNosGDDAmour 1/disjoncteur/button_v/Button_v" to="PourNosGDDAmour 1/disjoncteur/button_r/Button_r" method="_on_button_v_button_pressed"]
-[connection signal="fente_rempli" from="PourNosGDDAmour 1/periscope/Mannette_Cable_Fin/Console/Fente" to="PourNosGDDAmour 1/periscope/fleche/Flech_Gauche/Flèche Gauche" method="_on_fente_fente_rempli"]
-[connection signal="has_picked_up" from="PourNosGDDAmour 1/periscope/Mannette_Cable_Fin/Console/Fente" to="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_r" method="_on_snap_zone_has_picked_up"]
-[connection signal="button_pressed" from="PourNosGDDAmour 1/periscope/fleche/Flech_Gauche/Flèche Gauche" to="PourNosGDDAmour 1/periscope/fleche/Fleche_Droite/Fleche Droite" method="_on_flèche_gauche_button_pressed"]
-[connection signal="button_pressed" from="PourNosGDDAmour 1/periscope/fleche/Fleche_Droite/Fleche Droite" to="PourNosGDDAmour 1/periscope/fleche/Flech_Gauche/Flèche Gauche" method="_on_fleche_droite_button_pressed"]
+[connection signal="button_pressed" from="PourNosGDDAmour 1/disjoncteur/button_r/Button_r" to="PourNosGDDAmour 1/disjoncteur/button_b/Button_b" method="_on_button_r_button_pressed"]
+[connection signal="button_pressed" from="PourNosGDDAmour 1/disjoncteur/button_b/Button_b" to="PourNosGDDAmour 1/disjoncteur/button_v/Button_v" method="_on_button_b_button_pressed"]
+[connection signal="has_dropped" from="PourNosGDDAmour 1/periscope/Mannette_Cable_Fin/Console/FenteChien" to="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_r" method="_on_fente_chien_has_dropped"]
+[connection signal="has_picked_up" from="PourNosGDDAmour 1/periscope/Mannette_Cable_Fin/Console/FenteChien" to="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_r" method="_on_fente_chien_has_picked_up"]
+[connection signal="has_dropped" from="PourNosGDDAmour 1/periscope/Mannette_Cable_Fin/Console/Fenteconst" to="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_r" method="_on_fenteconst_has_dropped"]
+[connection signal="has_picked_up" from="PourNosGDDAmour 1/periscope/Mannette_Cable_Fin/Console/Fenteconst" to="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_r" method="_on_fenteconst_has_picked_up"]
+[connection signal="has_dropped" from="PourNosGDDAmour 1/periscope/Mannette_Cable_Fin/Console/Fentevac" to="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_r" method="_on_fentevac_has_dropped"]
+[connection signal="has_picked_up" from="PourNosGDDAmour 1/periscope/Mannette_Cable_Fin/Console/Fentevac" to="PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_r" method="_on_fentevac_has_picked_up"]
+[connection signal="button_pressed" from="PourNosGDDAmour 1/periscope/fleche/Flech_Gauche/Flèche Gauche" to="PourNosGDDAmour 1/disjoncteur/button_v/Button_v" method="_on_flèche_gauche_button_pressed"]
+[connection signal="button_pressed" from="PourNosGDDAmour 1/periscope/fleche/Fleche_Droite/Fleche Droite" to="PourNosGDDAmour 1/disjoncteur/button_v/Button_v" method="_on_fleche_droite_button_pressed"]

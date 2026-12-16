@@ -153,3 +153,88 @@ func _on_button_v_button_pressed(button: Variant) -> void:
 		$"../../../../../SpotLight3D3".show()
 		$"../../../../../DirectionalLight3D".show()
 		$"../../../../../SpotLight3D4".show()
+
+func _on_button_r_button_pressed(button: Variant) -> void:
+	if AutolaodVariable.r_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Waiting Screen/Waiting_Screen".show()
+		$"../../../periscope/Mannette_Cable_Fin/Console/FenteChien".show()
+		$"../../../periscope/Mannette_Cable_Fin/Console/Fenteconst".show()
+		$"../../../periscope/Mannette_Cable_Fin/Console/Fentevac".show()
+
+func _on_button_b_button_pressed(button: Variant) -> void:
+	if AutolaodVariable.b_snap == true:
+		pass
+
+func _on_flèche_gauche_button_pressed(button: Variant) -> void:
+	if AutolaodVariable.chien_compteur == 0 and AutolaodVariable.chien_snap == true :
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_1".show()
+		$"../../../periscope/Amac/Macintosh_001/Waiting Screen/Waiting_Screen".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_3".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_4".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_5".hide()
+	elif AutolaodVariable.chien_compteur == 1 and AutolaodVariable.chien_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_2".show()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_1".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_3".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_4".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_5".hide()
+		AutolaodVariable.chien_compteur -= 1
+	elif AutolaodVariable.chien_compteur == 2 and AutolaodVariable.chien_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_3".show()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_1".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_4".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_5".hide()
+		AutolaodVariable.chien_compteur -= 1
+	elif AutolaodVariable.chien_compteur == 3 and AutolaodVariable.chien_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_4".show()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_3".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_1".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_5".hide()
+		AutolaodVariable.chien_compteur -= 1
+	elif AutolaodVariable.chien_compteur == 4 and AutolaodVariable.chien_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_5".show()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_4".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_3".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_1".hide()
+		AutolaodVariable.chien_compteur -= 1
+
+func _on_fleche_droite_button_pressed(button: Variant) -> void:
+	if AutolaodVariable.chien_compteur == 0 and AutolaodVariable.chien_snap == true :
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_1".show()
+		$"../../../periscope/Amac/Macintosh_001/Waiting Screen/Waiting_Screen".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_3".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_4".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_5".hide()
+		AutolaodVariable.chien_compteur += 1 
+	elif AutolaodVariable.chien_compteur == 1 and AutolaodVariable.chien_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_2".show()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_1".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_3".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_4".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_5".hide()
+		AutolaodVariable.chien_compteur += 1
+	elif AutolaodVariable.chien_compteur == 2 and AutolaodVariable.chien_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_3".show()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_1".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_4".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_5".hide()
+		AutolaodVariable.chien_compteur += 1
+	elif AutolaodVariable.chien_compteur == 3 and AutolaodVariable.chien_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_4".show()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_3".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_1".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_5".hide()
+		AutolaodVariable.chien_compteur += 1
+	elif AutolaodVariable.chien_compteur == 4 and AutolaodVariable.chien_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_5".show()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_4".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_3".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_1".hide()
