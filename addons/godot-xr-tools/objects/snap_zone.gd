@@ -15,7 +15,6 @@ signal highlight_updated(pickable, enable)
 # Signal emitted when the highlight state changes
 signal close_highlight_updated(pickable, enable)
 
-signal fente_rempli
 
 ## Enumeration of snap mode
 enum SnapMode {
@@ -351,12 +350,60 @@ func _on_snap_zone_b_has_picked_up(what: Variant) -> void:
 
 func _on_snap_zone_r_has_dropped() -> void:
 	AutolaodVariable.r_snap = false
+	$"../../../periscope/Amac/Macintosh_001/Waiting Screen/Waiting_Screen".hide()
+	$"../../../periscope/Mannette_Cable_Fin/Console/Fenteconst".hide()
+	$"../../../periscope/Mannette_Cable_Fin/Console/Fentevac".hide()
+	$"../../../periscope/Mannette_Cable_Fin/Console/FenteChien".hide()
 
 func _on_snap_zone_v_has_dropped() -> void:
 	AutolaodVariable.v_snap = false
+	$"../../../../../Lumiere_Ambiance_01".hide()
+	$"../../../../../Lumiere_Ambiance_02".hide()
+	$"../../../../../Lumiere_Ambiance_05".hide()
+	$"../../../../../Lumiere_Ext".hide()
+	$"../../../../../Lumiere_Ambiance_04".hide()
+	$"../../../../../Lumiere_Ambiance_03".hide()
+	$"../../../../../Lumiere_Ambiance_06".hide()
+	$"../../../../../SpotLight3D".hide()
+	$"../../../../../AreaLight3D".hide()
+	$"../../../../../SpotLight3D2".hide()
+	$"../../../../../SpotLight3D3".hide()
+	$"../../../../../DirectionalLight3D".hide()
+	$"../../../../../SpotLight3D4".hide()
+
 
 func _on_snap_zone_b_has_dropped() -> void:
 	AutolaodVariable.b_snap = false
 
-func _on_snap_zone_has_picked_up(what: Variant) -> void:
-	fente_rempli.emit()
+func _on_fente_chien_has_picked_up(what: Variant) -> void:
+	AutolaodVariable.chien_snap = true
+	$"../../../periscope/Mannette_Cable_Fin/Console/Fenteconst".hide()
+	$"../../../periscope/Mannette_Cable_Fin/Console/Fentevac".hide()
+	$"../../../periscope/Amac/Macintosh_001/Waiting Screen/Waiting_Screen".hide()
+	
+func _on_fenteconst_has_picked_up(what: Variant) -> void:
+	$"../../../periscope/Mannette_Cable_Fin/Console/FenteChien".hide()
+	$"../../../periscope/Mannette_Cable_Fin/Console/Fentevac".hide()
+	$"../../../periscope/Amac/Macintosh_001/Waiting Screen/Waiting_Screen".hide()
+
+func _on_fentevac_has_picked_up(what: Variant) -> void:
+	$"../../../periscope/Mannette_Cable_Fin/Console/FenteChien".hide()
+	$"../../../periscope/Mannette_Cable_Fin/Console/Fentevac".hide()
+	$"../../../periscope/Amac/Macintosh_001/Waiting Screen/Waiting_Screen".hide()
+
+func _on_fente_chien_has_dropped() -> void:
+	AutolaodVariable.chien_snap = false
+	$"../../../periscope/Mannette_Cable_Fin/Console/Fenteconst".show()
+	$"../../../periscope/Mannette_Cable_Fin/Console/Fentevac".show()
+	$"../../../periscope/Amac/Macintosh_001/Waiting Screen/Waiting_Screen".show()
+	
+func _on_fenteconst_has_dropped() -> void:
+	$"../../../periscope/Mannette_Cable_Fin/Console/FenteChien".show()
+	$"../../../periscope/Mannette_Cable_Fin/Console/Fentevac".show()
+
+	$"../../../periscope/Amac/Macintosh_001/Waiting Screen/Waiting_Screen".show()
+	
+func _on_fentevac_has_dropped() -> void:
+	$"../../../periscope/Mannette_Cable_Fin/Console/FenteChien".show()
+	$"../../../periscope/Mannette_Cable_Fin/Console/Fentevac".show()
+	$"../../../periscope/Amac/Macintosh_001/Waiting Screen/Waiting_Screen".show()
