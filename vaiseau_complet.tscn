@@ -3956,7 +3956,7 @@ transform = Transform3D(-0.17331481, -0.010754297, -0.98480785, -0.061931558, 0.
 mesh = SubResource("ArrayMesh_6k8id")
 
 [node name="Macintosh_001" type="MeshInstance3D" parent="PourNosGDDAmour 1/periscope/MACINTOSHSEPARE" unique_id=1577268136]
-transform = Transform3D(-0.17331481, -0.010754297, -0.98480785, -0.061931558, 0.9980804, 0, 0.9829174, 0.060990676, -0.17364812, 4.5417433, 1.1501299, -1.1027346)
+transform = Transform3D(-0.18053323, -0.010782089, -1.2178713, -0.06451096, 1.0006597, 0, 1.0238552, 0.061148297, -0.21474348, 4.5088067, 1.1501299, -1.1027346)
 mesh = SubResource("ArrayMesh_l8ky6")
 
 [node name="Grande Ourse" type="Sprite3D" parent="PourNosGDDAmour 1/periscope/MACINTOSHSEPARE/Macintosh_001" unique_id=1475069911]
