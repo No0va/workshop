@@ -23,10 +23,6 @@ enum SnapMode {
 	RANGE,		## Snap whenever an object is in range
 }
 
-var v_snap = false
-var r_snap = false
-var b_snap = false
-
 @export var cartouche = false
 
 
@@ -345,22 +341,22 @@ func _on_target_dropped(target: Node3D) -> void:
 		pick_up_object(target)
 
 func _on_snap_zone_r_has_picked_up(what: Variant) -> void:
-	r_snap = true
+	AutolaodVariable.r_snap = true
 
 func _on_snap_zone_v_has_picked_up(what: Variant) -> void:
-	v_snap = true
+	AutolaodVariable.v_snap = true
 
 func _on_snap_zone_b_has_picked_up(what: Variant) -> void:
-	b_snap = true
+	AutolaodVariable.b_snap = true
 
 func _on_snap_zone_r_has_dropped() -> void:
-	r_snap = false
+	AutolaodVariable.r_snap = false
 
 func _on_snap_zone_v_has_dropped() -> void:
-	v_snap = false
+	AutolaodVariable.v_snap = false
 
 func _on_snap_zone_b_has_dropped() -> void:
-	b_snap = false
+	AutolaodVariable.b_snap = false
 
 func _on_snap_zone_has_picked_up(what: Variant) -> void:
 	fente_rempli.emit()
