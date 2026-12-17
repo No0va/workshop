@@ -3772,10 +3772,10 @@ shadow_mesh = SubResource("ArrayMesh_ybgiw")
 size = Vector3(16.03698, 12.952224, 6.017001)
 
 [node name="Node3D" type="Node3D" unique_id=1250687821]
+script = ExtResource("1_mmley")
 
 [node name="PourNosGDDAmour 1" type="Node3D" parent="." unique_id=1826930847]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5177387, -1.1920929e-07, -1.8638616)
-script = ExtResource("1_mmley")
 
 [node name="disjoncteur" type="Node3D" parent="PourNosGDDAmour 1" unique_id=585438381]
 

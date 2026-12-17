@@ -3132,12 +3132,12 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_wb6n8")
 
+[sub_resource type="Curve3D" id="Curve3D_0jkr4"]
+
 [sub_resource type="SphereMesh" id="SphereMesh_cyesr"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0jkr4"]
 albedo_color = Color(0.7529412, 0.05490196, 0.019607844, 1)
-
-[sub_resource type="Curve3D" id="Curve3D_0jkr4"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_gv1f7"]
 _surfaces = [{
@@ -4072,6 +4072,24 @@ mesh = SubResource("ArrayMesh_fbfjg")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.105128124, 0.0322094, -0.046787817)
 mesh = SubResource("ArrayMesh_5g7tq")
 
+[node name="Date" type="Label3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_Ecran_004_HI" unique_id=145557742]
+transform = Transform3D(0.99952906, -0.028902309, -0.0103272665, -0.012044162, -0.6788555, 0.73417306, -0.02823002, -0.73370296, -0.67888373, -0.118768096, 0.26501313, -0.017810233)
+visible = false
+pixel_size = 0.003
+modulate = Color(0.16470589, 0.34509805, 0.07450981, 0.56078434)
+text = "Date : 12/06/2351"
+font_size = 9
+outline_size = 4
+
+[node name="Heure Atomique" type="Label3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_Ecran_004_HI" unique_id=545659450]
+transform = Transform3D(0.9989279, -0.019508468, -0.04199783, 0.017471587, -0.6811272, 0.7319566, -0.042885233, -0.7319052, -0.6800555, -0.07099915, 0.28414676, 0.010110577)
+visible = false
+pixel_size = 0.003
+modulate = Color(0.16470589, 0.34509805, 0.07450981, 0.56078434)
+text = "Heure Locale : 04 : 37 AM"
+font_size = 9
+outline_size = 4
+
 [node name="C_Ecran_004_HI1" type="MeshInstance3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP" unique_id=809671186]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6122697, 0.026217941, -0.05392571)
 mesh = SubResource("ArrayMesh_x35u8")
@@ -4086,16 +4104,13 @@ mesh = SubResource("ArrayMesh_0fd7y")
 
 [node name="Grille" type="Decal" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_Ecran_004_HI3" unique_id=1282707708]
 transform = Transform3D(0.19554533, 0.061283145, 0.9787781, -0.9806931, 0.01413027, 0.19504313, -0.0018775377, -0.99802065, 0.06286307, 0.10004997, 0.026664495, -0.25904477)
+visible = false
 size = Vector3(0.5562017, 0.6298218, 0.5420027)
 texture_albedo = ExtResource("7_0jkr4")
 modulate = Color(0.21568628, 0.3254902, 0.039215688, 0.49411765)
 
-[node name="Balle" type="MeshInstance3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_Ecran_004_HI3/Grille" unique_id=2020555891]
-transform = Transform3D(0.02, 0, 0, 0, 0.02, 0, 0, 0, 0.02, -0.10461314, -1.2503005e-09, 0.22256628)
-mesh = SubResource("SphereMesh_cyesr")
-surface_material_override/0 = SubResource("StandardMaterial3D_0jkr4")
-
 [node name="Janvier" type="Node3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_Ecran_004_HI3/Grille" unique_id=2016946612]
+transform = Transform3D(1, 0, 0, -9.313226e-10, 1, 2.3283064e-10, 0, -6.7520887e-09, 1, 0, 0, 0)
 
 [node name="1_01" type="Path3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_Ecran_004_HI3/Grille/Janvier" unique_id=789138649]
 unique_name_in_owner = true
@@ -4104,12 +4119,22 @@ curve = SubResource("Curve3D_0jkr4")
 debug_custom_color = Color(0.7755548, 0.14238846, 0.35945618, 1)
 
 [node name="1_02" type="Path3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_Ecran_004_HI3/Grille/Janvier" unique_id=1821888697]
-transform = Transform3D(1, -9.313226e-10, 0, -1.8626451e-09, 1, 2.3283064e-10, 0, -1.44355e-08, 1, -0.13090777, -0.21007967, 0.13149941)
+transform = Transform3D(1, -2.7939677e-09, 0, -4.656613e-09, 1, 2.3283064e-10, 0, -3.7252903e-08, 1, -0.1309079, -0.21007943, 0.13149941)
 curve = SubResource("Curve3D_0jkr4")
 
 [node name="1_03" type="Path3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_Ecran_004_HI3/Grille/Janvier" unique_id=1230884218]
 transform = Transform3D(1, -1.8626451e-09, 0, -3.7252903e-09, 1, 2.3283064e-10, 0, -2.9802322e-08, 1, -0.13025904, -0.19207096, 0.10222651)
 curve = SubResource("Curve3D_0jkr4")
+
+[node name="10_06" type="Path3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_Ecran_004_HI3/Grille" unique_id=717398665]
+transform = Transform3D(1, -3.7252903e-09, 0, -5.5879354e-09, 1, 2.3283064e-10, 0, -4.4936314e-08, 1, -0.0076618195, -0.0679127, -0.063431025)
+curve = SubResource("Curve3D_0jkr4")
+debug_custom_color = Color(0.7755548, 0.14238846, 0.35945618, 1)
+
+[node name="Balle" type="MeshInstance3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_Ecran_004_HI3/Grille" unique_id=2020555891]
+transform = Transform3D(0.02, 0, 0, 0, 0.02, 0, 0, 0, 0.02, -0.13068518, -0.239458, 0.15907782)
+mesh = SubResource("SphereMesh_cyesr")
+surface_material_override/0 = SubResource("StandardMaterial3D_0jkr4")
 
 [node name="C_Ecran_Enigme_001_HI" type="MeshInstance3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP" unique_id=2116438010]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.92960745, 0.26926503, 0.41970187)
@@ -4120,14 +4145,20 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7765059, 0.15845776, -0.07
 mesh = SubResource("ArrayMesh_ldian")
 
 [node name="Heure" type="Label3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_PetitEcran_001_HI" unique_id=2080382600]
-unique_name_in_owner = true
-transform = Transform3D(0.9997777, -0.018178504, 0.010687228, -0.021060703, -0.8353097, 0.5493763, -0.0010596886, -0.5494793, -0.8355069, -0.07655755, 0, -0.03366041)
-text = "rg"
+transform = Transform3D(0.9997777, -0.018178504, 0.010687228, -0.021060703, -0.8353097, 0.5493763, -0.0010596886, -0.5494793, -0.8355069, -0.058901396, 0.0045028976, -0.0068217353)
+visible = false
+modulate = Color(0.16470589, 0.34509805, 0.07450981, 0.56078434)
+text = "01 :"
+font_size = 16
+outline_size = 6
 
 [node name="Mois" type="Label3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_PetitEcran_001_HI" unique_id=1740014414]
-unique_name_in_owner = true
-transform = Transform3D(0.99992675, -0.008862194, -0.008231242, -0.0021677157, -0.8008291, 0.5988885, -0.0118992645, -0.5988277, -0.80078983, 0.072118685, -0.003949642, -0.03417635)
-text = "rg"
+transform = Transform3D(0.99992675, -0.008862194, -0.008231242, -0.0021677157, -0.8008291, 0.5988885, -0.0118992645, -0.5988277, -0.80078983, 0.083526924, 0.0034557614, -0.0061388277)
+visible = false
+modulate = Color(0.16470589, 0.34509805, 0.07450981, 0.56078434)
+text = "01"
+font_size = 16
+outline_size = 6
 
 [node name="C_Radar_001_HI" type="MeshInstance3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP" unique_id=1644234407]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11388934, -0.09145021, -0.059972852)

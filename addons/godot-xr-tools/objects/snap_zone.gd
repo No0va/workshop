@@ -366,6 +366,11 @@ func _on_snap_zone_v_has_dropped() -> void:
 
 func _on_snap_zone_b_has_dropped() -> void:
 	AutolaodVariable.b_snap = false
+	$"../../../../../Tableau de Bord/Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_Ecran_004_HI/Date".hide()
+	$"../../../../../Tableau de Bord/Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_Ecran_004_HI/Heure Atomique".hide()
+	$"../../../../../Tableau de Bord/Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_Ecran_004_HI3/Grille".hide()
+	$"../../../../../Tableau de Bord/Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_PetitEcran_001_HI/Heure".hide()
+	$"../../../../../Tableau de Bord/Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_PetitEcran_001_HI/Mois".hide()
 
 func _on_fente_chien_has_picked_up(what: Variant) -> void:
 	AutolaodVariable.chien_snap = true

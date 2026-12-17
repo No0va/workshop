@@ -155,7 +155,11 @@ func _on_button_r_button_pressed(button: Variant) -> void:
 
 func _on_button_b_button_pressed(button: Variant) -> void:
 	if AutolaodVariable.b_snap == true:
-		pass
+		$"../../../../../Tableau de Bord/Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_Ecran_004_HI/Date".show()
+		$"../../../../../Tableau de Bord/Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_Ecran_004_HI/Heure Atomique".show()
+		$"../../../../../Tableau de Bord/Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_Ecran_004_HI3/Grille".show()
+		$"../../../../../Tableau de Bord/Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_PetitEcran_001_HI/Heure".show()
+		$"../../../../../Tableau de Bord/Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_PetitEcran_001_HI/Mois".show()
 
 func _on_flèche_gauche_button_pressed(button: Variant) -> void:
 	if AutolaodVariable.chien_compteur == 0 and AutolaodVariable.chien_snap == true :
@@ -374,7 +378,7 @@ func _on_fleche_droite_button_pressed(button: Variant) -> void:
 		$"../../../periscope/Amac/Macintosh_001/Vacance/Chat2".hide()
 
 func _on_button_mois_button_pressed(button: Variant) -> void:
-	print("jfiajfpoaj")
+	pass
 
 func _on_button_heure_button_pressed(button: Variant) -> void:
-	AutolaodVariable.balle.global_position = %"1_01".global_position
+	pass
