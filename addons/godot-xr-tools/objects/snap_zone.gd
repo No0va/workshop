@@ -351,9 +351,7 @@ func _on_snap_zone_b_has_picked_up(what: Variant) -> void:
 func _on_snap_zone_r_has_dropped() -> void:
 	AutolaodVariable.r_snap = false
 	$"../../../periscope/Amac/Macintosh_001/Waiting Screen/Waiting_Screen".hide()
-	$"../../../periscope/Mannette_Cable_Fin/Console/Fc".hide()
-	$"../../../periscope/Mannette_Cable_Fin/Console/FenteCenteconst".hide()
-	$"../../../periscope/Mannette_Cable_Fin/Console/Fentevahien".hide()
+	
 
 func _on_snap_zone_v_has_dropped() -> void:
 	AutolaodVariable.v_snap = false
@@ -403,7 +401,7 @@ func _on_fente_chien_has_dropped() -> void:
 	$"../../../periscope/Amac/Macintosh_001/Chien/C_7".hide()
 	$"../../../periscope/Amac/Macintosh_001/Chien/C_8".hide()
 	$"../../../periscope/Amac/Macintosh_001/Chien/C_9".hide()
-	$"../../../periscope/Amac/Macintosh_001/Chien/C_5".hide()
+	$"../../../periscope/Amac/Macintosh_001/Chien/C_10".hide()
 	
 func _on_fenteconst_has_dropped() -> void:
 	AutolaodVariable.const_snap = false

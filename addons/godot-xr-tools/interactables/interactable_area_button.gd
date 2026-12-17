@@ -125,19 +125,6 @@ func _get_configuration_warnings() -> PackedStringArray:
 	return warnings
 
 
-func _on_button_pressed_2(button: Variant) -> void:
-	var mois : Array = ["janv", "fevr", "avr", "mai", "juin", "juil", "aout", "sept", "oct", "nov","dec"]
-	var heure : Array = ["01","02","03","04","05","06","07","08","09","10","11","12"]
-	var mois_selectionee = mois[0]
-	for i in range(mois):
-		self.text = str(mois_selectionee)
-		mois_selectionee = mois[i+1]
-		print(mois_selectionee) 
-
-func _on_button_pressed(button: Variant) -> void:
-	print("ok")
-
-
 func _on_button_v_button_pressed(button: Variant) -> void:
 	if AutolaodVariable.v_snap == true:
 		$"../../../../../Lumiere_Ambiance_05".show()
@@ -299,8 +286,8 @@ func _on_fleche_droite_button_pressed(button: Variant) -> void:
 		$"../../../periscope/Amac/Macintosh_001/Chien/C_10".hide()
 		AutolaodVariable.chien_compteur += 1
 	elif AutolaodVariable.chien_compteur == 4 and AutolaodVariable.chien_snap == true:
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_5".show()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_10".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_10".show()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_9".hide()
 		$"../../../periscope/Amac/Macintosh_001/Chien/C_8".hide()
 		$"../../../periscope/Amac/Macintosh_001/Chien/C_7".hide()
 		$"../../../periscope/Amac/Macintosh_001/Chien/C_6".hide()
@@ -378,9 +365,7 @@ func _on_fleche_droite_button_pressed(button: Variant) -> void:
 		$"../../../periscope/Amac/Macintosh_001/Vacance/Chat2".hide()
 
 func _on_button_mois_button_pressed(button: Variant) -> void:
-	var balle = $"Tableau de Bord/Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_Ecran_004_HI3/Grille/Balle"
-	balle.position = balle.position + Vector3(0.005, 0.0, 0.035)
+	pass
 
 func _on_button_heure_button_pressed(button: Variant) -> void:
-	var balle = $"Tableau de Bord/Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_Ecran_004_HI3/Grille/Balle"
-	balle.position = balle.position + Vector3(0.045, 0.030, 0)
+	pass
