@@ -378,7 +378,9 @@ func _on_fleche_droite_button_pressed(button: Variant) -> void:
 		$"../../../periscope/Amac/Macintosh_001/Vacance/Chat2".hide()
 
 func _on_button_mois_button_pressed(button: Variant) -> void:
-	pass
+	var balle = $"Tableau de Bord/Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_Ecran_004_HI3/Grille/Balle"
+	balle.position = balle.position + Vector3(0.005, 0.0, 0.035)
 
 func _on_button_heure_button_pressed(button: Variant) -> void:
-	pass
+	var balle = $"Tableau de Bord/Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_Ecran_004_HI3/Grille/Balle"
+	balle.position = balle.position + Vector3(0.045, 0.030, 0)

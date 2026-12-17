@@ -11,3 +11,5 @@ var vac_snap = false
 var chien_compteur : int = 0
 var const_compteur : int = 0
 var vac_compteur : int = 0
+
+var y_cord = Vector3(0.0, 0.0, 0.0)

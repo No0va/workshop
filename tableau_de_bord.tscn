@@ -4104,7 +4104,6 @@ mesh = SubResource("ArrayMesh_0fd7y")
 
 [node name="Grille" type="Decal" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_Ecran_004_HI3" unique_id=1282707708]
 transform = Transform3D(0.19554533, 0.061283145, 0.9787781, -0.9806931, 0.01413027, 0.19504313, -0.0018775377, -0.99802065, 0.06286307, 0.10004997, 0.026664495, -0.25904477)
-visible = false
 size = Vector3(0.5562017, 0.6298218, 0.5420027)
 texture_albedo = ExtResource("7_0jkr4")
 modulate = Color(0.21568628, 0.3254902, 0.039215688, 0.49411765)
@@ -4132,7 +4131,7 @@ curve = SubResource("Curve3D_0jkr4")
 debug_custom_color = Color(0.7755548, 0.14238846, 0.35945618, 1)
 
 [node name="Balle" type="MeshInstance3D" parent="Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_Ecran_004_HI3/Grille" unique_id=2020555891]
-transform = Transform3D(0.02, 0, 0, 0, 0.02, 0, 0, 0, 0.02, -0.13068518, -0.239458, 0.15907782)
+transform = Transform3D(0.02, 0, 0, 0, 0.02, 0, 0, 0, 0.02, -0.13068518, -0.2097804, 0.12160835)
 mesh = SubResource("SphereMesh_cyesr")
 surface_material_override/0 = SubResource("StandardMaterial3D_0jkr4")
 
