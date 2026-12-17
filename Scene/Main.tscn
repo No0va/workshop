@@ -8195,7 +8195,7 @@ mesh = SubResource("ArrayMesh_6sy6x")
 [node name="clef" type="Node3D" parent="Node3D3" unique_id=206938380 groups=["clef"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9981507, 1.1567343, 1.6639645)
 
-[node name="PickableObject" parent="Node3D3/clef" unique_id=1702070520 instance=ExtResource("40_itaqs")]
+[node name="PickableObject" parent="Node3D3/clef" unique_id=1702070520 groups=["clef"] instance=ExtResource("40_itaqs")]
 
 [node name="C_Cle_Enigme_001_HI" type="MeshInstance3D" parent="Node3D3/clef/PickableObject" unique_id=1737767826 groups=["clef"]]
 transform = Transform3D(0.57709116, -0.8166797, 0, 0, 0, -1, 0.8166797, 0.57709116, 0, -0.035853624, -0.056614876, 0.115954876)
