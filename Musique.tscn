@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c3vw26nuclux8"]
+
+[ext_resource type="AudioStream" uid="uid://cm47oqakqveng" path="res://David_Bowie_Ground_Control.mp3" id="1_bc44u"]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" unique_id=581011684]
+stream = ExtResource("1_bc44u")
+volume_db = 10.0
+parameters/looping = true
