@@ -70,6 +70,7 @@
 [ext_resource type="Texture2D" uid="uid://bw67tph3nesrb" path="res://asset/PourNosGDDAmour 1_MTL_MoulureMur_Metallic.exr.001-MTL_MoulureMur_Roughness.exr.png" id="68_wqsam"]
 [ext_resource type="Texture2D" uid="uid://b5d7wl8jmxary" path="res://asset/PourNosGDDAmour 1_MTL_MoulureMur_Normal.exr.png" id="69_w7dlw"]
 [ext_resource type="Texture2D" uid="uid://qvu6h8rgjatg" path="res://asset/Export_Siege_cle 1_Export_Siege_cle_MTL_SIEGE_Cle_BaseColor_ACES - ACEScg.png" id="70_efjfh"]
+[ext_resource type="PackedScene" uid="uid://p0vknopftmn8" path="res://asset/Export_HorlogeAtomique 1.glb" id="70_lwpbm"]
 [ext_resource type="Texture2D" uid="uid://bsbkyvnrvf28r" path="res://asset/Export_Siege_cle 1_Export_Siege_cle_MTL_SIEGE_Cle_Emissive_ACES - ACEScg.png" id="71_lao8r"]
 [ext_resource type="Texture2D" uid="uid://bx0r33w8em2q2" path="res://asset/Export_Siege_cle 1_Export_Siege_cle_MTL_SIEGE_Cle_Metallic_Utility - Raw.1012-Export_Siege_cle_MTL_SIEGE_Cle_Roughness_Utility - Raw.png" id="72_l36ib"]
 [ext_resource type="Texture2D" uid="uid://c82mqjcn77vxy" path="res://asset/Export_Siege_cle 1_Export_Siege_cle_MTL_SIEGE_Cle_Normal_Utility - Raw.png" id="73_wawq3"]
@@ -2806,6 +2807,9 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_t3uka")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hghb4"]
+size = Vector3(0.8387451, 2.4257813, 2.4814453)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i8hos"]
 resource_name = "MTL_SIEGE_Cle"
@@ -8128,6 +8132,15 @@ shape = SubResource("ConvexPolygonShape3D_oo3a5")
 [node name="Plafond" type="MeshInstance3D" parent="Node3D3/PourNosGDDAmour 1/environement_salle" unique_id=1079691049]
 mesh = SubResource("ArrayMesh_3y72t")
 
+[node name="Export_HorlogeAtomique 1" parent="Node3D3/PourNosGDDAmour 1/environement_salle" unique_id=735631996 instance=ExtResource("70_lwpbm")]
+transform = Transform3D(-0.0032414459, 0, -0.99999475, 0, 1, 0, 0.99999475, 0, -0.0032414459, 5.0507746, 0.08543527, -4.101664)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Node3D3/PourNosGDDAmour 1/environement_salle/Export_HorlogeAtomique 1" unique_id=630350033]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Node3D3/PourNosGDDAmour 1/environement_salle/Export_HorlogeAtomique 1/StaticBody3D" unique_id=1274228736]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.08062744, 0.7128906, 0.6723647)
+shape = SubResource("BoxShape3D_hghb4")
+
 [node name="Export_Siege_cle 1" type="Node3D" parent="Node3D3" unique_id=1533400138]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.105519205, -0.28569198, -6.228459)
 
@@ -8209,7 +8222,7 @@ shape = SubResource("BoxShape3D_gr8nu")
 transform = Transform3D(0.9937277, 0, -0.111826956, 0, 1, 0, 0.111826956, 0, 0.9937277, -0.047405124, 0, 0.20901811)
 
 [node name="cadre" type="Node3D" parent="Node3D3" unique_id=1467793112]
-transform = Transform3D(-0.9999782, 0, -0.0066116154, 0, 1, 0, 0.0066116154, 0, -0.9999782, 3.5667791, 1.7048584, 0.102552414)
+transform = Transform3D(-0.9999782, 0, -0.0066116154, 0, 1, 0, 0.0066116154, 0, -0.9999782, 3.667691, 1.7048584, 0.102552414)
 
 [node name="CADRES_LOW" type="Node3D" parent="Node3D3/cadre" unique_id=1617819506]
 transform = Transform3D(0.01, 0, 0, 0, 0, -0.01, 0, 0.01, 0, 0, 0, 0)
