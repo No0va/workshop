@@ -140,19 +140,11 @@ func _on_button_pressed(button: Variant) -> void:
 
 func _on_button_v_button_pressed(button: Variant) -> void:
 	if AutolaodVariable.v_snap == true:
-		$"../../../../../Lumiere_Ambiance_01".show()
-		$"../../../../../Lumiere_Ambiance_02".show()
 		$"../../../../../Lumiere_Ambiance_05".show()
 		$"../../../../../Lumiere_Ext".show()
-		$"../../../../../Lumiere_Ambiance_04".show()
-		$"../../../../../Lumiere_Ambiance_03".show()
-		$"../../../../../Lumiere_Ambiance_06".show()
 		$"../../../../../SpotLight3D".show()
 		$"../../../../../AreaLight3D".show()
-		$"../../../../../SpotLight3D2".show()
-		$"../../../../../SpotLight3D3".show()
 		$"../../../../../DirectionalLight3D".show()
-		$"../../../../../SpotLight3D4".show()
 
 func _on_button_r_button_pressed(button: Variant) -> void:
 	if AutolaodVariable.r_snap == true:
@@ -167,74 +159,222 @@ func _on_button_b_button_pressed(button: Variant) -> void:
 
 func _on_flèche_gauche_button_pressed(button: Variant) -> void:
 	if AutolaodVariable.chien_compteur == 0 and AutolaodVariable.chien_snap == true :
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_1".show()
-		$"../../../periscope/Amac/Macintosh_001/Waiting Screen/Waiting_Screen".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_2".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_3".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_4".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_5".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_6".show()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_7".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_8".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_9".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_10".hide()
 	elif AutolaodVariable.chien_compteur == 1 and AutolaodVariable.chien_snap == true:
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_2".show()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_1".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_3".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_4".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_5".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_7".show()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_6".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_8".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_9".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_10".hide()
 		AutolaodVariable.chien_compteur -= 1
 	elif AutolaodVariable.chien_compteur == 2 and AutolaodVariable.chien_snap == true:
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_3".show()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_2".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_1".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_4".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_5".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_8".show()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_7".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_6".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_9".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_10".hide()
 		AutolaodVariable.chien_compteur -= 1
 	elif AutolaodVariable.chien_compteur == 3 and AutolaodVariable.chien_snap == true:
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_4".show()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_3".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_2".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_1".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_5".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_9".show()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_8".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_7".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_6".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_10".hide()
 		AutolaodVariable.chien_compteur -= 1
 	elif AutolaodVariable.chien_compteur == 4 and AutolaodVariable.chien_snap == true:
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_5".show()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_4".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_3".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_2".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_1".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_10".show()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_9".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_8".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_7".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_6".hide()
 		AutolaodVariable.chien_compteur -= 1
+		
+		
+	if AutolaodVariable.const_compteur == 0 and AutolaodVariable.const_snap == true :
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Grande Ourse2".show()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Balance2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Aquarius2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Virgo2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Capricorne2".hide()
+	elif AutolaodVariable.const_compteur == 1 and AutolaodVariable.const_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Balance2".show()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Grande Ourse2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Aquarius2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Virgo2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Capricorne2".hide()
+		AutolaodVariable.const_compteur -= 1
+	elif AutolaodVariable.const_compteur == 2 and AutolaodVariable.const_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Aquarius2".show()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Balance2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Grande Ourse2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Virgo2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Capricorne2".hide()
+		AutolaodVariable.const_compteur -= 1
+	elif AutolaodVariable.const_compteur == 3 and AutolaodVariable.const_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Virgo2".show()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Aquarius2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Balance2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Grande Ourse2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Capricorne2".hide()
+		AutolaodVariable.const_compteur -= 1
+	elif AutolaodVariable.const_compteur == 4 and AutolaodVariable.const_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Capricorne2".show()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Virgo2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Aquarius2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Balance2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Grande Ourse2".hide()
+		AutolaodVariable.const_compteur -= 1
+		
+		
+	if AutolaodVariable.vac_compteur == 0 and AutolaodVariable.vac_snap == true :
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Chat2".show()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Dauphin2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Jonkler2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Piscine2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Poisson2".hide()
+	elif AutolaodVariable.vac_compteur == 1 and AutolaodVariable.vac_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Dauphin2".show()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Chat2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Jonkler2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Piscine2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Poisson2".hide()
+		AutolaodVariable.vac_compteur -= 1
+	elif AutolaodVariable.vac_compteur == 2 and AutolaodVariable.vac_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Jonkler2".show()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Dauphin2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Chat2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Piscine2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Poisson2".hide()
+		AutolaodVariable.vac_compteur -= 1
+	elif AutolaodVariable.vac_compteur == 3 and AutolaodVariable.vac_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Piscine2".show()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Jonkler2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Dauphin2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Chat2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Poisson2".hide()
+		AutolaodVariable.vac_compteur -= 1
+	elif AutolaodVariable.vac_compteur == 4 and AutolaodVariable.vac_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Poisson2".show()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Piscine2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Jonkler2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Dauphin2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Chat2".hide()
+		AutolaodVariable.vac_compteur -= 1
 
 func _on_fleche_droite_button_pressed(button: Variant) -> void:
 	if AutolaodVariable.chien_compteur == 0 and AutolaodVariable.chien_snap == true :
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_1".show()
-		$"../../../periscope/Amac/Macintosh_001/Waiting Screen/Waiting_Screen".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_2".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_3".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_4".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_5".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_6".show()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_7".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_8".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_9".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_10".hide()
 		AutolaodVariable.chien_compteur += 1 
 	elif AutolaodVariable.chien_compteur == 1 and AutolaodVariable.chien_snap == true:
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_2".show()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_1".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_3".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_4".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_5".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_7".show()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_6".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_8".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_9".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_10".hide()
 		AutolaodVariable.chien_compteur += 1
 	elif AutolaodVariable.chien_compteur == 2 and AutolaodVariable.chien_snap == true:
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_3".show()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_2".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_1".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_4".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_5".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_8".show()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_7".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_6".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_9".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_10".hide()
 		AutolaodVariable.chien_compteur += 1
 	elif AutolaodVariable.chien_compteur == 3 and AutolaodVariable.chien_snap == true:
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_4".show()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_3".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_2".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_1".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_5".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_9".show()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_8".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_7".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_6".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_10".hide()
 		AutolaodVariable.chien_compteur += 1
 	elif AutolaodVariable.chien_compteur == 4 and AutolaodVariable.chien_snap == true:
 		$"../../../periscope/Amac/Macintosh_001/Chien/C_5".show()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_4".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_3".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_2".hide()
-		$"../../../periscope/Amac/Macintosh_001/Chien/C_1".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_10".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_8".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_7".hide()
+		$"../../../periscope/Amac/Macintosh_001/Chien/C_6".hide()
+		
+		
+	if AutolaodVariable.const_compteur == 0 and AutolaodVariable.const_snap == true :
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Grande Ourse2".show()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Balance2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Aquarius2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Virgo2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Capricorne2".hide()
+		AutolaodVariable.const_compteur += 1 
+	elif AutolaodVariable.const_compteur == 1 and AutolaodVariable.const_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Balance2".show()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Grande Ourse2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Aquarius2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Virgo2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Capricorne2".hide()
+		AutolaodVariable.const_compteur += 1
+	elif AutolaodVariable.const_compteur == 2 and AutolaodVariable.const_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Aquarius2".show()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Balance2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Grande Ourse2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Virgo2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Capricorne2".hide()
+		AutolaodVariable.const_compteur += 1
+	elif AutolaodVariable.const_compteur == 3 and AutolaodVariable.const_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Virgo2".show()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Aquarius2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Balance2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Grande Ourse2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Capricorne2".hide()
+		AutolaodVariable.const_compteur += 1
+	elif AutolaodVariable.const_compteur == 4 and AutolaodVariable.const_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Capricorne2".show()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Virgo2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Aquarius2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Balance2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Constellation/Grande Ourse2".hide()
+		
+		
+	if AutolaodVariable.vac_compteur == 0 and AutolaodVariable.vac_snap == true :
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Chat2".show()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Dauphin2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Jonkler2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Piscine2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Poisson2".hide()
+		AutolaodVariable.vac_compteur += 1
+	elif AutolaodVariable.vac_compteur == 1 and AutolaodVariable.vac_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Dauphin2".show()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Chat2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Jonkler2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Piscine2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Poisson2".hide()
+		AutolaodVariable.vac_compteur += 1
+	elif AutolaodVariable.vac_compteur == 2 and AutolaodVariable.vac_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Jonkler2".show()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Dauphin2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Chat2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Piscine2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Poisson2".hide()
+		AutolaodVariable.vac_compteur += 1
+	elif AutolaodVariable.vac_compteur == 3 and AutolaodVariable.vac_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Piscine2".show()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Jonkler2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Dauphin2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Chat2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Poisson2".hide()
+		AutolaodVariable.vac_compteur += 1
+	elif AutolaodVariable.vac_compteur == 4 and AutolaodVariable.vac_snap == true:
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Poisson2".show()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Piscine2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Jonkler2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Dauphin2".hide()
+		$"../../../periscope/Amac/Macintosh_001/Vacance/Chat2".hide()
+
+func _on_button_mois_button_pressed(button: Variant) -> void:
+	print("jfiajfpoaj")
+
+func _on_button_heure_button_pressed(button: Variant) -> void:
+	AutolaodVariable.balle.global_position = %"1_01".global_position

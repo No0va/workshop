@@ -9,14 +9,7 @@ var const_snap = false
 var vac_snap = false
 
 var chien_compteur : int = 0
-#var iConstellation : Array[Sprite3D] = [%"Grande Ourse", %Balance, %Aquarius, %Virgo, %Capricorne]
-#var iVacance : Array[Sprite3D] = [%Chat, %Dauphin, %Jonkler, %Piscine, %Poisson]
-#var iChien : Array[Sprite3D] = [%C_1,  %C_2, %C_3, %C_4, %C_5]
+var const_compteur : int = 0
+var vac_compteur : int = 0
 
-#func _ready():
-	#ourse.set_visible(false)
-	#balance.visible = false
-	#aqua.visible = false
-	#virgo.visible = false
-	#capri.visible = false
-	
+@onready var balle : MeshInstance3D = $"Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/C_Ecrans_GRP/C_Ecran_004_HI3/Grille/Balle"

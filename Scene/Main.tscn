@@ -101,6 +101,13 @@ smooth_turn_speed = 4.0
 [node name="mONTRE" parent="Player/XROrigin3D/Main Droite/RightHand" unique_id=2145534395 instance=ExtResource("10_hmjy8")]
 transform = Transform3D(-0.0021987855, 0.008727276, 0, -0.008727276, -0.0021987855, 0, 0, 0, 0.008999998, -0.018851846, 0.0041663647, 0.120108426)
 
+[node name="Heure" type="Label3D" parent="Player/XROrigin3D/Main Droite/RightHand/mONTRE" unique_id=66033420]
+transform = Transform3D(0.00941124, 0.9497996, 0.31271756, 0.014847274, -0.31282997, 0.94969237, 0.9998448, -0.004294783, -0.017046038, 0.06793213, 7.172909, -1.5453644)
+text = "12:34
+"
+font_size = 150
+outline_size = 127
+
 [node name="PlayerBody" parent="Player/XROrigin3D" unique_id=1848365518 instance=ExtResource("10_iab34")]
 
 [node name="Radio" parent="." unique_id=457569223 instance=ExtResource("5_togfq")]
@@ -138,7 +145,7 @@ visible = false
 transform = Transform3D(-0.7594907, 0, 0.6505181, 0, 1, 0, -0.6505181, 0, -0.7594907, -1.4465582, -2.4255567, 0.520731)
 visible = false
 
-[node name="Node3D3" parent="." unique_id=1250687821 instance=ExtResource("18_hmjy8")]
+[node name="Node3D3" parent="." unique_id=1250687821 groups=["clef"] instance=ExtResource("18_hmjy8")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.86872846, 0.0076823235, 0.9802357)
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Node3D3" unique_id=357365499]

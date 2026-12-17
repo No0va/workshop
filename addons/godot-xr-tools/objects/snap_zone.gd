@@ -351,25 +351,17 @@ func _on_snap_zone_b_has_picked_up(what: Variant) -> void:
 func _on_snap_zone_r_has_dropped() -> void:
 	AutolaodVariable.r_snap = false
 	$"../../../periscope/Amac/Macintosh_001/Waiting Screen/Waiting_Screen".hide()
-	$"../../../periscope/Mannette_Cable_Fin/Console/Fenteconst".hide()
-	$"../../../periscope/Mannette_Cable_Fin/Console/Fentevac".hide()
-	$"../../../periscope/Mannette_Cable_Fin/Console/FenteChien".hide()
+	$"../../../periscope/Mannette_Cable_Fin/Console/Fc".hide()
+	$"../../../periscope/Mannette_Cable_Fin/Console/FenteCenteconst".hide()
+	$"../../../periscope/Mannette_Cable_Fin/Console/Fentevahien".hide()
 
 func _on_snap_zone_v_has_dropped() -> void:
 	AutolaodVariable.v_snap = false
-	$"../../../../../Lumiere_Ambiance_01".hide()
-	$"../../../../../Lumiere_Ambiance_02".hide()
-	$"../../../../../Lumiere_Ambiance_05".hide()
 	$"../../../../../Lumiere_Ext".hide()
-	$"../../../../../Lumiere_Ambiance_04".hide()
-	$"../../../../../Lumiere_Ambiance_03".hide()
-	$"../../../../../Lumiere_Ambiance_06".hide()
 	$"../../../../../SpotLight3D".hide()
 	$"../../../../../AreaLight3D".hide()
-	$"../../../../../SpotLight3D2".hide()
-	$"../../../../../SpotLight3D3".hide()
 	$"../../../../../DirectionalLight3D".hide()
-	$"../../../../../SpotLight3D4".hide()
+	$"../../../../../Lumiere_Ambiance_05".hide()
 
 
 func _on_snap_zone_b_has_dropped() -> void:
@@ -380,30 +372,53 @@ func _on_fente_chien_has_picked_up(what: Variant) -> void:
 	$"../../../periscope/Mannette_Cable_Fin/Console/Fenteconst".hide()
 	$"../../../periscope/Mannette_Cable_Fin/Console/Fentevac".hide()
 	$"../../../periscope/Amac/Macintosh_001/Waiting Screen/Waiting_Screen".hide()
+	$"../../../periscope/Amac/Macintosh_001/Chien/C_6".show()
 	
 func _on_fenteconst_has_picked_up(what: Variant) -> void:
+	AutolaodVariable.const_snap = true
 	$"../../../periscope/Mannette_Cable_Fin/Console/FenteChien".hide()
 	$"../../../periscope/Mannette_Cable_Fin/Console/Fentevac".hide()
 	$"../../../periscope/Amac/Macintosh_001/Waiting Screen/Waiting_Screen".hide()
+	$"../../../periscope/Amac/Macintosh_001/Constellation/Grande Ourse2".show()
 
 func _on_fentevac_has_picked_up(what: Variant) -> void:
+	AutolaodVariable.vac_snap = true
 	$"../../../periscope/Mannette_Cable_Fin/Console/FenteChien".hide()
 	$"../../../periscope/Mannette_Cable_Fin/Console/Fentevac".hide()
 	$"../../../periscope/Amac/Macintosh_001/Waiting Screen/Waiting_Screen".hide()
+	$"../../../periscope/Amac/Macintosh_001/Vacance/Chat2".show()
 
 func _on_fente_chien_has_dropped() -> void:
 	AutolaodVariable.chien_snap = false
+	AutolaodVariable.chien_compteur = 0
 	$"../../../periscope/Mannette_Cable_Fin/Console/Fenteconst".show()
 	$"../../../periscope/Mannette_Cable_Fin/Console/Fentevac".show()
 	$"../../../periscope/Amac/Macintosh_001/Waiting Screen/Waiting_Screen".show()
+	$"../../../periscope/Amac/Macintosh_001/Chien/C_6".hide()
+	$"../../../periscope/Amac/Macintosh_001/Chien/C_7".hide()
+	$"../../../periscope/Amac/Macintosh_001/Chien/C_8".hide()
+	$"../../../periscope/Amac/Macintosh_001/Chien/C_9".hide()
+	$"../../../periscope/Amac/Macintosh_001/Chien/C_5".hide()
 	
 func _on_fenteconst_has_dropped() -> void:
+	AutolaodVariable.const_snap = false
+	AutolaodVariable.const_compteur = 0
 	$"../../../periscope/Mannette_Cable_Fin/Console/FenteChien".show()
 	$"../../../periscope/Mannette_Cable_Fin/Console/Fentevac".show()
-
 	$"../../../periscope/Amac/Macintosh_001/Waiting Screen/Waiting_Screen".show()
+	$"../../../periscope/Amac/Macintosh_001/Constellation/Grande Ourse2".hide()
+	$"../../../periscope/Amac/Macintosh_001/Constellation/Balance2".hide()
+	$"../../../periscope/Amac/Macintosh_001/Constellation/Aquarius2".hide()
+	$"../../../periscope/Amac/Macintosh_001/Constellation/Virgo2".hide()
+	$"../../../periscope/Amac/Macintosh_001/Constellation/Capricorne2".hide()
 	
 func _on_fentevac_has_dropped() -> void:
+	AutolaodVariable.vac_snap = false
 	$"../../../periscope/Mannette_Cable_Fin/Console/FenteChien".show()
 	$"../../../periscope/Mannette_Cable_Fin/Console/Fentevac".show()
 	$"../../../periscope/Amac/Macintosh_001/Waiting Screen/Waiting_Screen".show()
+	$"../../../periscope/Amac/Macintosh_001/Vacance/Chat2".hide()
+	$"../../../periscope/Amac/Macintosh_001/Vacance/Dauphin2".hide()
+	$"../../../periscope/Amac/Macintosh_001/Vacance/Jonkler2".hide()
+	$"../../../periscope/Amac/Macintosh_001/Vacance/Piscine2".hide()
+	$"../../../periscope/Amac/Macintosh_001/Vacance/Poisson2".hide()
