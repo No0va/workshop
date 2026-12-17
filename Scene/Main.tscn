@@ -106,6 +106,7 @@
 [ext_resource type="Texture2D" uid="uid://c3ilq0emwrt3b" path="res://asset/CroqueMonsieur 1_croque_initialShadingGroup_Normal.png" id="101_1j0u6"]
 [ext_resource type="PackedScene" uid="uid://bku2b2o7b6npf" path="res://manuel.tscn" id="102_32qpx"]
 [ext_resource type="PackedScene" uid="uid://c7rik60lslynn" path="res://asset/radio 1.glb" id="103_7qcdg"]
+[ext_resource type="PackedScene" uid="uid://u07y1gk02vhr" path="res://asset/Espace.glb" id="107_rw7vj"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_4w0o7"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -8035,6 +8036,7 @@ mesh = SubResource("ArrayMesh_cerg2")
 mesh = SubResource("ArrayMesh_7q5uj")
 
 [node name="Espace_Exterieur" type="MeshInstance3D" parent="Node3D3/PourNosGDDAmour 1/environement_salle" unique_id=637648310]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -13.297327)
 mesh = SubResource("ArrayMesh_mj8w5")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Node3D3/PourNosGDDAmour 1/environement_salle/Espace_Exterieur" unique_id=1665193318]
@@ -9267,6 +9269,9 @@ shape = SubResource("BoxShape3D_ug3kg")
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="Tableau de Bord/StaticBody3D3" unique_id=1269389299]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.17214966, 0.81951904, 0.24228668)
 shape = SubResource("BoxShape3D_dic0i")
+
+[node name="Espace" parent="." unique_id=9604923 instance=ExtResource("107_rw7vj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.43476105, -0.055575848, -0.9518423)
 
 [connection signal="body_entered" from="Player/XROrigin3D/XRCamera3D/Area3D" to="croc_monsieur" method="_on_area_3d_body_entered"]
 [connection signal="has_dropped" from="Node3D3/PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_r" to="Node3D3/PourNosGDDAmour 1/disjoncteur/snapzone/SnapZone_v" method="_on_snap_zone_r_has_dropped"]
