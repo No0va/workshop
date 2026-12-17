@@ -5,4 +5,5 @@
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" unique_id=581011684]
 stream = ExtResource("1_bc44u")
 volume_db = 10.0
+autoplay = true
 parameters/looping = true
