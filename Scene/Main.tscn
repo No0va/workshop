@@ -9226,7 +9226,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1234434, -0.95477086, -1.00
 mesh = SubResource("ArrayMesh_mougs")
 
 [node name="SnapZone" parent="Tableau de Bord/Export_Cockpit 1/GEO/C_Consoledecommande_GRP/C_TableaudeBord_GRP/C_TableaudeBord_HI/serrure" unique_id=1829330993 instance=ExtResource("22_rw7vj")]
-transform = Transform3D(-0.004351177, 0.9570101, 0.29002243, -0.0069573047, 0.28998917, -0.9570048, -0.9999663, -0.006181869, 0.005396415, 1.126306, -0.8525336, -1.0003496)
+transform = Transform3D(-0.004351177, 0.9570101, 0.29002243, -0.0069573047, 0.28998917, -0.9570048, -0.9999663, -0.006181869, 0.005396415, 1.1564693, -0.85253334, -1.0085487)
 grab_distance = 0.05
 snap_require = "clef"
 
